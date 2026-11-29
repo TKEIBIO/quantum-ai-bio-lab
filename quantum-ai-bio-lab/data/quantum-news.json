@@ -1,6 +1,70 @@
 {
- "updated": "2026-11-28T03:42:33+00:00",
+ "updated": "2026-11-29T02:48:01+00:00",
  "items": [
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "The Investor’s Guide to Quantum Computing, Part 1",
+   "summary": "Explains fundamentals, modalities, architectures, and the vendor ecosystem. The post The Investor’s Guide to Quantum Computing, Part 1 appeared first on Quantum Computing Report .",
+   "url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-1/",
+   "date": "2026-11-28T23:32:54+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "The Investor’s Guide to Quantum Computing, Part 2",
+   "summary": "Reviews scaling quantum computing, addressable markets, and the GQI Quantum Market Model (QMM). The post The Investor’s Guide to Quantum Computing, Part 2 appeared first on Quantum Computing Report .",
+   "url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-2/",
+   "date": "2026-11-28T23:31:54+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "The Investor’s Guide to Quantum Computing, Part 3",
+   "summary": "Discusses the venture capital and private equity case, atypical ROI, and the challenger pathway. The post The Investor’s Guide to Quantum Computing, Part 3 appeared first on Quantum Computing Report .",
+   "url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-3/",
+   "date": "2026-11-28T23:31:22+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "The Investor’s Guide to Quantum Computing, Part 4",
+   "summary": "Provides an engineering and investment deep dive into qubit modalities. The post The Investor’s Guide to Quantum Computing, Part 4 appeared first on Quantum Computing Report .",
+   "url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-4/",
+   "date": "2026-11-28T23:30:02+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "BlueQubit Releases AI-Engineered State-Vector Simulator Outperforming NVIDIA cuStateVec Benchmarks",
+   "summary": "BlueQubit has developed bluesv, an AI-engineered quantum state-vector simulator that outperforms NVIDIA’s cuStateVec and Google's qsim in benchmark tests. It offers direct API compatibility with major quantum programming frameworks and will be released as…",
+   "url": "https://quantumcomputingreport.com/bluequbit-releases-ai-engineered-state-vector-simulator-outperforming-nvidia-custatevec-benchmarks/",
+   "date": "2026-11-28T04:44:48+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Researchers Propose Fault-Tolerant Quantum Processor Architecture Controlled by 20 or Fewer External Wires",
+   "summary": "Researchers have proposed a new fault-tolerant quantum processor architecture that uses 20 or fewer external wires, a significant reduction from current designs. This design features a fixed, clocked planar array where quantum data flows through hard-wired…",
+   "url": "https://quantumcomputingreport.com/researchers-propose-fault-tolerant-quantum-processor-architecture-controlled-by-20-or-fewer-external-wires/",
+   "date": "2026-11-28T04:17:13+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Algorithmiq and IBM Quantum Execute 40-Qubit Discrete-Time Quantum Walks on Biological Networks",
+   "summary": "Algorithmiq and IBM Quantum have successfully executed 40-qubit discrete-time quantum walks (DTQWs) on irregular protein-protein interaction networks, overcoming limitations of conventional dense encodings. They used a sparse single-excitation encoding and…",
+   "url": "https://quantumcomputingreport.com/algorithmiq-and-ibm-quantum-execute-40-qubit-discrete-time-quantum-walks-on-biological-networks/",
+   "date": "2026-11-28T04:02:59+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "QuTech Demonstrates Weight-Four Stabilizer Parity Checks in a Silicon Spin-Shuttling Processor",
+   "summary": "Researchers at QuTech have demonstrated significant advancements in quantum computing, showcasing weight-four X- and Z-type quantum error-correction parity checks and five-qubit Greenberger-Horne-Zeilinger (GHZ) entanglement in a silicon spin-shuttling…",
+   "url": "https://quantumcomputingreport.com/qutech-demonstrates-weight-four-stabilizer-parity-checks-in-a-silicon-spin-shuttling-processor/",
+   "date": "2026-11-28T03:47:47+00:00"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -16,70 +80,6 @@
    "summary": "QuTech is coordinating the next 3.5-year phase of the Quantum Internet Alliance (QIA), backed by €47.5 million ($52 million USD) from the European Commission. The program will integrate quantum repeaters, integrated photonics, control electronics, and network…",
    "url": "https://quantumcomputingreport.com/qutech-coordinates-e47-5-million-52-million-usd-european-quantum-internet-alliance-phase-to-build-full-stack-prototype/",
    "date": "2026-11-28T02:40:53+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Dutch HAIQ Consortium Awarded €7.4 Million ($8.1 Million USD) NWO Grant to Combine Human Intuition and AI for Quantum Control and Circuit Optimization",
-   "summary": "The Dutch HAIQ Consortium, led by Leiden University, secured a €7.4 million NWO grant for a project combining human intuition and AI to optimize quantum control and circuits. The 28-partner initiative will use human-in-the-loop gamification and machine…",
-   "url": "https://quantumcomputingreport.com/dutch-haiq-consortium-awarded-e7-4-million-8-1-million-usd-nwo-grant-to-combine-human-intuition-and-ai-for-quantum-control-and-circuit-optimization/",
-   "date": "2026-11-28T02:33:50+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "TU Delft Demonstrates First Hybrid HPC-Quantum Workflow Linking DelftBlue Supercomputer and Tuna-17 Processor",
-   "summary": "TU Delft and QuTech have successfully linked the DelftBlue supercomputer with QuTech's Tuna-17 quantum processor, demonstrating the first hybrid HPC-quantum workflow. This integration was tested with an electrical power-flow calculation, utilizing the Quantum…",
-   "url": "https://quantumcomputingreport.com/tu-delft-demonstrates-first-hybrid-hpc-quantum-workflow-linking-delftblue-supercomputer-and-tuna-17-processor/",
-   "date": "2026-11-28T02:19:12+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QuTech and TU Delft Researchers Awarded ERC Synergy Grant to Co-Integrate Spin Qubits and Cryo-CMOS Electronics",
-   "summary": "QuTech and TU Delft researchers received a six-year ERC Synergy Grant for their UniQ project to scale semiconductor spin-qubit processors. The project aims to overcome wiring and control bottlenecks by co-integrating spin qubits and cryo-CMOS electronics,…",
-   "url": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-erc-synergy-grant-to-co-integrate-spin-qubits-and-cryo-cmos-electronics/",
-   "date": "2026-11-28T02:12:48+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coupled Kitaev Chains",
-   "summary": "Researchers at QuTech have successfully demonstrated coherent control of a Majorana-based qubit using coupled Kitaev chains. This qubit, fabricated in an indium antimonide nanowire, operates at 20 mK and exhibits Rabi frequencies of approximately 113-117 MHz.…",
-   "url": "https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/",
-   "date": "2026-11-28T01:22:22+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QUTAC and VDMA Release Practical Guide on Post-Quantum Cryptography for Industrial Systems",
-   "summary": "QUTAC and VDMA have released a practical guide for introducing Post-Quantum Cryptography (PQC) to industrial systems, addressing the long operational lifespans of industrial technology. The guide outlines a five-step framework for manufacturers to adopt PQC,…",
-   "url": "https://quantumcomputingreport.com/qutac-and-vdma-release-practical-guide-on-post-quantum-cryptography-for-industrial-systems/",
-   "date": "2026-11-28T01:08:46+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Kvantify Research Proves Optimal Clifford Quantum Circuit Synthesis Is NP-Complete",
-   "summary": "Kvantify's research proves that finding the minimum-gate implementation of a Clifford quantum circuit is NP-complete, even under practical hardware cost models. This necessitates the use of heuristic and approximate optimization strategies in scalable quantum…",
-   "url": "https://quantumcomputingreport.com/kvantify-research-proves-optimal-clifford-quantum-circuit-synthesis-is-np-complete/",
-   "date": "2026-11-28T01:01:33+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Who’s News: Strategic Appointments at IonQ and Quantum Art",
-   "summary": "IonQ has formed the IonQ Federal Advisory Board, composed of eight members, to advise on its strategy for U.S. defense and intelligence missions. Concurrently, Quantum Art has strengthened its global commercial team by appointing Mark Solomon as Head of U.S.…",
-   "url": "https://quantumcomputingreport.com/whos-news-strategic-appointments-at-ionq-and-quantum-art/",
-   "date": "2026-11-28T00:43:10+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Equal1 and Qblox Selected for European Innovation Council STEP Scale Up Equity Program",
-   "summary": "Equal1 and Qblox have been selected by the European Innovation Council (EIC) for its STEP Scale Up program, entering the due-diligence phase for potential equity investments of up to €30 million each. This program aims to boost European deep-tech firms…",
-   "url": "https://quantumcomputingreport.com/equal1-and-qblox-selected-for-european-innovation-council-step-scale-up-equity-program/",
-   "date": "2026-11-28T00:15:16+00:00"
   },
   {
    "source": "tqi",
