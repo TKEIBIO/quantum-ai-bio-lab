@@ -1,6 +1,310 @@
 {
- "updated": "2026-11-30T03:08:01+00:00",
+ "updated": "2026-12-01T10:23:46+00:00",
  "items": [
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Falqon Systems to Lead €7.5 Million European QKD Project",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Falqon Systems, the Netherlands-based leader building the infrastructure for Quantum Secure Networks (QSN), announces the official start of the EMPRESS-Q Project (European Market-Ready Platforms for Reliable, Enhanced,…",
+   "url": "https://thequantuminsider.com/2026/12/01/falqon-systems-leads-7-5-million-european-qkd-project/",
+   "date": "2026-12-01T10:14:35+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "University of Virginia Researchers Use Machine Learning to Simulate Quantum Materials",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Simulating the behavior of a quantum material like a superconductor has presented physicists with a difficult dilemma: The calculations needed to understand what happens at the microscopic level are expensive, while…",
+   "url": "https://thequantuminsider.com/2026/12/01/university-virginia-machine-learning-quantum-materials/",
+   "date": "2026-12-01T10:07:14+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Q-CTRL Expands Fire Opal Into Fault-Tolerant Quantum Computing",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Q-CTRL, the global leader in quantum infrastructure software, today announced the launch of Fire Opal FTQC, a modular software suite that extends Q-CTRL’s leadership in using software to improve quantum computer performance…",
+   "url": "https://thequantuminsider.com/2026/12/01/q-ctrl-expands-fire-opal-into-fault-tolerant-quantum-computing/",
+   "date": "2026-12-01T10:05:00+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Quandela Announces $140 Million Funding Round",
+   "summary": "Insider Brief Quandela, a leader in photonic quantum computing, today announced that it has raised $140 million with participation from new investors ALC Capital, Firgun Ventures, Equans, Habert Dassault Finance, King William Street, 574 Invest, and others,…",
+   "url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+   "date": "2026-12-01T08:13:28+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Quantinuum to Join UBS Global Technology and AI Conference",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum Inc. (NASDAQ: QNT) (the &#8220;Company&#8221;), a leading quantum computing company, today announced that members of its management team will participate in the UBS 30th Annual Global Technology and AI…",
+   "url": "https://thequantuminsider.com/2026/12/01/quantinuum-ubs-global-technology-ai-conference/",
+   "date": "2026-12-01T07:58:21+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "IQM to Deliver 54-Qubit Quantum Computer to TÜBİTAK in Türkiye",
+   "summary": "Insider Brief PRESS RELEASE &#8212; IQM Quantum Computers (Nasdaq: IQMX), a global leader in superconducting quantum computers, today announced a purchase agreement with the Scientific and Technological Research Council of Türkiye (TÜBİTAK) to deliver the…",
+   "url": "https://thequantuminsider.com/2026/12/01/iqm-54-qubit-quantum-computer-tubitak-turkiye/",
+   "date": "2026-12-01T07:39:27+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Anthropic Publishes AI-Discovered Quasi-Polynomial Quantum Algorithm for Structured Lattices",
+   "summary": "Anthropic's AI has discovered a new quantum algorithm that could theoretically break some post-quantum cryptography standards like ML-KEM and ML-DSA. However, the algorithm is currently impractical due to its extremely high computational cost, posing no…",
+   "url": "https://quantumcomputingreport.com/anthropic-publishes-ai-discovered-quasi-polynomial-quantum-algorithm-for-structured-lattices/",
+   "date": "2026-12-01T05:20:23+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "UC Merced and MERL Extract Ground- and Excited-State Spin Energies Using Constant-Depth Trotter Circuits on IBM QPUs",
+   "summary": "Researchers from UC Merced and MERL successfully extracted ground- and excited-state eigenenergies of quantum spin models using constant-depth Trotterized circuits and discrete Fourier transform on IBM Quantum hardware. They benchmarked hardware executions…",
+   "url": "https://quantumcomputingreport.com/uc-merced-and-merl-extract-ground-and-excited-state-spin-energies-using-constant-depth-trotter-circuits-on-ibm-qpus/",
+   "date": "2026-12-01T02:22:29+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Team Qumbia Wins IBM QDC 2026 Developer Challenge Using Q-CTRL Fire Opal Error Suppression",
+   "summary": "Team Qumbia won the 2026 IBM Quantum Developer Conference challenge by leveraging Q-CTRL's Fire Opal for error suppression, executing complex circuits up to 56 qubits. This marks their third consecutive win, demonstrating Fire Opal's effectiveness in solving…",
+   "url": "https://quantumcomputingreport.com/team-qumbia-wins-ibm-qdc-2026-developer-challenge-using-q-ctrl-fire-opal-error-suppression/",
+   "date": "2026-12-01T01:54:20+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Q-CTRL Demonstrates Record-Fidelity Magic State Cultivation with Lattice-Surgery Escape on IBM Quantum Hardware",
+   "summary": "Q-CTRL has achieved a significant breakthrough in quantum computing by demonstrating record-fidelity magic state cultivation with lattice-surgery escape on an IBM Quantum Nighthawk processor. This advancement allows for the teleportation of a cultivated magic…",
+   "url": "https://quantumcomputingreport.com/q-ctrl-demonstrates-record-fidelity-magic-state-cultivation-with-lattice-surgery-escape-on-ibm-quantum-hardware/",
+   "date": "2026-12-01T01:40:37+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Anthropic Finds Theoretical Quantum Attack on Math Behind U.S. Security Standards",
+   "summary": "Insider Brief Well, unfortunately, like the Macy&#8217;s Thanksgiving Day Parade, the cryptographic apocalypse might need to be postponed. Anthropic did not find a P vs NP result, but did find a new way that a future quantum computer could attack the math…",
+   "url": "https://thequantuminsider.com/2026/11/30/anthropic-finds-theoretical-quantum-attack-on-math-behind-u-s-security-standards/",
+   "date": "2026-11-30T23:23:35+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Riverlane Introduces Directional qLDPC Codes That Cut Superconducting Qubit Overhead by Up to 70% on Standard Square Grids",
+   "summary": "Riverlane has developed directional qLDPC codes that significantly reduce the physical qubit overhead for quantum error correction on standard superconducting processors. These codes leverage the iSWAP gate to achieve non-local syndrome extraction with only…",
+   "url": "https://quantumcomputingreport.com/riverlane-introduces-directional-qldpc-codes-that-cut-superconducting-qubit-overhead-by-up-to-70-on-standard-square-grids/",
+   "date": "2026-11-30T23:05:50+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Riverlane Raises $140 Million Series D at Over $1.2 Billion Valuation to Scale Real-Time Quantum Error Correction",
+   "summary": "Riverlane, a quantum error correction developer, has secured $140 million in Series D funding, elevating its valuation to over $1.2 billion. This capital infusion, led by Planet First Partners and joined by NVIDIA, AMD Ventures, and others, will fuel the…",
+   "url": "https://quantumcomputingreport.com/riverlane-raises-140-million-series-d-at-over-1-2-billion-valuation-to-scale-real-time-quantum-error-correction/",
+   "date": "2026-11-30T22:57:14+00:00"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum limits of adiabatic drift filtering",
+   "summary": "The transverse adiabatic drift filter takes a charged particle's transverse kinetic energy down an exponential magnetic profile --- keV to sub-eV within a meter --- while a crossed electrostatic field holds the trajectory straight; its published theory is…",
+   "url": "http://arxiv.org/abs/2611.41911v1",
+   "date": "2026-11-30T18:59:53Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Dicke superradiance without entanglement: an exact spin-coherent-state diffusion",
+   "summary": "We give an alternative, constructive proof that, starting from the fully excited state, the atomic density matrix of the Dicke superradiance model is, at all times and for an arbitrary number of atoms $N=2j$, a statistical mixture of spin-$j$ coherent states,…",
+   "url": "http://arxiv.org/abs/2611.41890v1",
+   "date": "2026-11-30T18:54:14Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Communication Bandwidth Limits of Rydberg-Atom Receivers",
+   "summary": "Increasing communication bandwidth increases the integrated noise power, while nonlinear distortion limits the signal power that can be used to compensate for this increase. In Rydberg-atom receivers, electromagnetically induced transparency and Autler-Townes…",
+   "url": "http://arxiv.org/abs/2611.41889v1",
+   "date": "2026-11-30T18:54:09Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Encoding Gravitational Waves on Quantum Computers",
+   "summary": "State preparation is a bottleneck for analyzing gravitational-wave detections on quantum computers, as gravitational waves generated by colliding neutron stars comprise $\\mathcal{O}(10^{5})$ to $\\mathcal{O}(10^{7})$ frequency nodes. We report the first…",
+   "url": "http://arxiv.org/abs/2611.41854v1",
+   "date": "2026-11-30T18:41:57Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A Microscopic Approach to Gravitationally Induced Entanglement of Quantum Clocks",
+   "summary": "We investigate the dynamics of entanglement generation between two quantum clocks mediated by gravitational interactions within a quantum Boltzmann equation (QBE) framework. We model each clock as a two level system (characterized by spinor quantum field)…",
+   "url": "http://arxiv.org/abs/2611.41848v1",
+   "date": "2026-11-30T18:40:13Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "exa-dmrg: Toward exascale quantum chemistry with open-source DMRG, from a single CPU core to hundreds of GPUs",
+   "summary": "The density matrix renormalization group (DMRG) is the method of choice for large active spaces in strongly correlated molecules. We present exa-dmrg, an open-source DMRG program that scales to hundreds of GPUs or thousands of CPU cores. The accuracy of DMRG…",
+   "url": "http://arxiv.org/abs/2611.41837v1",
+   "date": "2026-11-30T18:35:17Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Observation of Curvature-Controlled Spatial Phase Separation in a Momentum-State Lattice",
+   "summary": "We demonstrate spatial control of quasiperiodic transport in a momentum-state lattice of $^{87}$Rb atoms. Programmable power-law hopping realizes the curved-spacetime Aubry-André-Harper model and suppresses wave-packet spreading at progressively weaker…",
+   "url": "http://arxiv.org/abs/2611.41835v1",
+   "date": "2026-11-30T18:33:41Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Dynamic range extension of an inverse weak value tiltmeter",
+   "summary": "We present an investigation into a practical method of extending the dynamic range of an inverse weak value tiltmeter. The investigation is done using a Mach-Zehnder-based, inverse weak value tiltmeter. The tilt information is mapped onto a relative…",
+   "url": "http://arxiv.org/abs/2611.41834v1",
+   "date": "2026-11-30T18:33:29Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Symmetry, circulant structure, and local unitary equivalence of chiral $W$ states",
+   "summary": "Endowed with projective $A_3$ permutation symmetry, chiral $W$ states are maximally entangled three-qubit states utilized in noiseless-subsystem encoding. Specifically, the chiral $W$ states $\\ket{W_{+}}$ and $\\ket{W_{-}}$ are the opposite-chirality,…",
+   "url": "http://arxiv.org/abs/2611.41831v1",
+   "date": "2026-11-30T18:32:10Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A quantum store-and-forward switch achieving order-of-magnitude throughput gains from combining logical ebits on atom-cavity arrays",
+   "summary": "Fault-tolerant application scale quantum (FASQ) computation requires a quantum error correcting code (QECC) to reach target fidelity, yet quantum networks are built to route physical entangled pairs (ebits), with each logical qubit costing a couple to over…",
+   "url": "http://arxiv.org/abs/2611.41826v1",
+   "date": "2026-11-30T18:29:17Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum Circuits for Exact Preparation of Colored Motzkin and Fredkin States",
+   "summary": "Motzkin and Fredkin states are ground states of local, frustration-free spin chains, yet they violate the area law of entanglement: their half-chain entanglement entropy grows as $\\log N$, $\\sqrt{N}$ or $N$ with the number of sites $N$ for the uncolored,…",
+   "url": "http://arxiv.org/abs/2611.41818v1",
+   "date": "2026-11-30T18:26:49Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Product Formulas for Hamiltonian Simulation: A Survey of Optimization Techniques",
+   "summary": "Product formula methods for Hamiltonian simulation, or Trotterization, have long become a standard approximation approach in quantum computing. Based on the fundamental Lie-Trotter-Suzuki formulas, Trotterization remains an active area of quantum algorithm…",
+   "url": "http://arxiv.org/abs/2611.41812v1",
+   "date": "2026-11-30T18:25:53Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "On the Lattice $φ^4$ Model: Lieb-Robinson Bounds and Digital Quantum Simulation",
+   "summary": "The lattice $φ^4$ model is a paradigmatic lattice boson model. Jordan-Lee-Preskill and Tong-Albert-McClean-Preskill-Su have proposed it as a natural candidate for using digital quantum simulation to understand quantum field theories. They also identified that…",
+   "url": "http://arxiv.org/abs/2611.41799v1",
+   "date": "2026-11-30T18:21:44Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "An Efficient Sequential Algorithm for Structured Quantum State Preparation",
+   "summary": "We develop an exact sequential algorithm for quantum state preparation based on two-dimensional norm-preserving representations of residual amplitude profiles. It uses a single memory qubit drawn from the register itself, yielding exact, ancilla-free…",
+   "url": "http://arxiv.org/abs/2611.41790v1",
+   "date": "2026-11-30T18:18:53Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Constructive Resurgence in Higher Genus: Quantum Geometry and Moduli Spaces of WKB Curves",
+   "summary": "Perturbative/nonperturbative (PNP) relations are concrete relations between the perturbative and nonperturbative contributions in a quantum mechanical system, which directly relate the leading nonperturbative effects to the leading terms from perturbation…",
+   "url": "http://arxiv.org/abs/2611.41773v1",
+   "date": "2026-11-30T18:09:40Z"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference",
+   "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (NASDAQ: LAES) (&#8220;SEALSQ&#8221; or &#8220;Company&#8221;), a company that focuses on developing and selling Semiconductors, PKI, and Post-Quantum technology hardware and software products, today announced…",
+   "url": "https://thequantuminsider.com/2026/11/30/sealsq-maxim-group-emerging-quantum-technology-conference/",
+   "date": "2026-11-30T17:41:40+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Comment on \"Quantum electron clouds near black holes: Black atoms and molecules\"",
+   "summary": "We revisit the curvature-dependent Schrödinger equation employed by Iseki, Sasaki, and Shiozawa [Phys. Rev. D \\textbf{113}, 025015 (2026)] to describe quantum electron clouds in black-hole geometries. Restoring the missing inverse-mass factor in the curvature…",
+   "url": "http://arxiv.org/abs/2611.41386v1",
+   "date": "2026-11-30T15:21:11Z"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Riverlane Raises $140 Million in Series D Funding",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Riverlane, the global leader in quantum error correction (QEC) products and technology, today announced that it has raised $140 million in Series D funding from a consortium of leading investors and strategic technology…",
+   "url": "https://thequantuminsider.com/2026/11/30/riverlane-raises-140-million-series-d-funding/",
+   "date": "2026-11-30T10:21:20+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Scalable Multi-GPU Multiset Tensor Network State for Quantum Dynamics",
+   "summary": "We present a scalable multi-GPU implementation of the time-dependent variational principle (TDVP) for multiset matrix product states (MPS) and tree tensor network states (TTNS) to simulate coupled electronic and vibrational dynamics. The multiset ansatze…",
+   "url": "http://arxiv.org/abs/2611.40851v1",
+   "date": "2026-11-30T10:15:01Z"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "French National Quantum Update: November 2026",
+   "summary": "Executive Summary France’s quantum sector made several steps to move plans forward for larger quantum computers in November, with Alice &#38; Bob raising its target for error-corrected qubits and a government-backed consortium taking on the wiring and…",
+   "url": "https://thequantuminsider.com/2026/11/30/french-national-quantum-update-november-2026/",
+   "date": "2026-11-30T09:25:58+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Quantum multiscale algorithms for the nonlinear dynamics of material defects",
+   "summary": "Simulating a crystal defect requires advancing both a local nonlinear core and many surrounding atoms because the two regions interact repeatedly. We present two quantum multiscale algorithms that couple a nonlinear atomistic core to a harmonic exterior while…",
+   "url": "http://arxiv.org/abs/2611.40325v1",
+   "date": "2026-11-30T03:04:51Z"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
+   "summary": "Two independent research teams in China have successfully demonstrated autonomous quantum error correction (AQEC) in 3D superconducting microwave cavities. They extended the coherence lifetime of a logical bosonic qubit beyond the best physical qubit in the…",
+   "url": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+   "date": "2026-11-30T01:29:30+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Scalable simulation of strongly interacting trapped ultracold bosons with an exact pair-correlated ansatz",
+   "summary": "Cold-atom experiments routinely realize strongly correlated phases with tunable interactions and trapping potentials, demanding scalable simulation methods which stay accurate in these regimes. We introduce a variational Monte Carlo method with a…",
+   "url": "http://arxiv.org/abs/2611.40167v1",
+   "date": "2026-11-29T23:50:28Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Variance-weighted measurement planning and rank-aware adaptive precision for quantum subspace eigensolvers",
+   "summary": "Quantum subspace eigensolvers must control the joint sampling uncertainty of the projected Hamiltonian and overlap, not merely the number of measurement settings. We integrate variance-weighted commuting-Pauli grouping, independent paid-pilot Ritz replanning,…",
+   "url": "http://arxiv.org/abs/2611.39733v1",
+   "date": "2026-11-29T14:55:02Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces",
+   "summary": "Accurate molecular ground-state calculations on quantum hardware remain challenging due to substantial qubit requirements and circuit complexity. Here, we develop a resource-efficient framework combining complete active-space (CAS) selection, molecular…",
+   "url": "http://arxiv.org/abs/2611.39639v1",
+   "date": "2026-11-29T12:53:16Z"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -26,260 +330,52 @@
    "date": "2026-11-29T03:39:13+00:00"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training",
-   "summary": "New research quantifies the viability of quantum-enhanced neural network training, finding that while isolated quantum solvers show promise, practical applications are hindered by the overhead of state preparation, readout, and classical gradient…",
-   "url": "https://quantumcomputingreport.com/fraunhofer-iks-and-munich-researchers-quantify-end-to-end-crossover-limits-for-quantum-enhanced-neural-network-training/",
-   "date": "2026-11-29T02:47:06+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "El Agente en acción: Closed-loop prediction of longer molecular qubit lifetimes",
+   "summary": "Energy transfer from an electron spin to vibrations of the surrounding crystal (phonons) limits how long a molecular qubit can retain quantum information. Over five weeks, a team of supervised agents tested ways to slow this loss at room temperature. A…",
+   "url": "http://arxiv.org/abs/2611.37922v1",
+   "date": "2026-11-27T18:54:23Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "University of Waterloo Delivers Quantum Photon Sources to Canadian Space Agency for QEYSSat Mission",
-   "summary": "The Institute for Quantum Computing (IQC) at the University of Waterloo has provided the Canadian Space Agency (CSA) with two quantum light sources for the QEYSSat mission. These sources, a Weak Coherent Pulse Source and an Entangled Photon Source, will…",
-   "url": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/",
-   "date": "2026-11-29T02:41:38+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Advancing Differentiable Quantum Architecture Search via Topological Constraints, Gate Memory and Surrogate Neural Networks",
+   "summary": "Quantum Architecture Search (QAS) uses classical optimisation to automatically design the parametrised circuits of Variational Quantum Algorithms. This is particularly relevant for near-term quantum hardware, where noise limits circuit depth and the optimal…",
+   "url": "http://arxiv.org/abs/2611.37440v1",
+   "date": "2026-11-27T13:28:29Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "U.S. Naval Research Laboratory and BlueQubit Demonstrate Multigrid Carleman Linearization Workflow for Nonlinear Fluid Dynamics on IBM Hardware",
-   "summary": "Researchers from the U.S. Naval Research Laboratory and BlueQubit successfully developed and benchmarked a variational quantum workflow to solve the nonlinear one-dimensional Burgers' equation. Their method utilizes Carleman linearization, achieving…",
-   "url": "https://quantumcomputingreport.com/u-s-naval-research-laboratory-and-bluequbit-demonstrate-multigrid-carleman-linearization-workflow-for-nonlinear-fluid-dynamics-on-ibm-hardware/",
-   "date": "2026-11-29T02:31:29+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Analytic-harmonic-librator representation of adiabatic 3D alignment of asymmetric-top molecules",
+   "summary": "Achieving 3D alignment of gas-phase molecules enables direct molecular-frame measurements by bypassing rotational averaging. Here, we analytically describe the adiabatic alignment during the laser pulse of asymmetric-top molecules in elliptically polarized…",
+   "url": "http://arxiv.org/abs/2611.37171v1",
+   "date": "2026-11-27T10:06:33Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Qedma, IBM, RIKEN, and BlueQubit Resolve Prethermal Floquet Dynamics on 74 Qubits Beyond Classical Convergence Limits",
-   "summary": "Researchers from Qedma, IBM, RIKEN, and BlueQubit successfully observed long-lived magnetization oscillations in a 74-qubit quantum system, surpassing classical simulation limits. They used error-mitigation techniques on IBM and Quantinuum quantum processors…",
-   "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/",
-   "date": "2026-11-29T02:21:34+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Framework for Solving Quadratic Unconstrained Optimization Problem on a Gate Architecture",
+   "summary": "One of the promising areas in quantum computing today is quantum optimization. Many applied optimization problems, such as the courier distribution problem, protein docking, portfolio optimization, and others, can be effectively solved using quantum…",
+   "url": "http://arxiv.org/abs/2611.37161v1",
+   "date": "2026-11-27T09:56:51Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Duke, Virginia Tech, IonQ, BlueQubit, and Caltech Probe Holographic Backreaction and Wormhole Signatures on Trapped-Ion Hardware",
-   "summary": "Researchers from multiple institutions, including Duke and Caltech, utilized IonQ's trapped-ion quantum processor to experimentally realize holographic quantum error-correcting codes. They observed entropy signatures analogous to gravitational backreaction…",
-   "url": "https://quantumcomputingreport.com/duke-virginia-tech-ionq-bluequbit-and-caltech-probe-holographic-backreaction-and-wormhole-signatures-on-trapped-ion-hardware/",
-   "date": "2026-11-29T02:07:46+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "NEP-EM26: A Neuroevolution Potential for Accurate and Efficient Detonation Velocity Prediction in CHNO Energetic Materials",
+   "summary": "Accurate and efficient prediction of detonation velocities across diverse energetic materials requires an interatomic potential capable of describing thermodynamic states ranging from unreacted materials under ambient conditions to detonation products at high…",
+   "url": "http://arxiv.org/abs/2611.36837v1",
+   "date": "2026-11-27T03:17:38Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "BlueQubit Selects Eight Research Teams for $150,000 Quantum Flywheel Grant Program",
-   "summary": "BlueQubit has awarded $150,000 in Quantum Flywheel compute grants to eight international research teams, supported by IBM, AWS, and NVIDIA. Over 160 proposals were submitted from 29 countries. The grants, ranging from $10,000 to $40,000 in AI tokens and cloud…",
-   "url": "https://quantumcomputingreport.com/bluequbit-selects-eight-research-teams-for-150000-quantum-flywheel-grant-program/",
-   "date": "2026-11-29T01:54:04+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "The Investor’s Guide to Quantum Computing, Part 1",
-   "summary": "Explains fundamentals, modalities, architectures, and the vendor ecosystem. The post The Investor’s Guide to Quantum Computing, Part 1 appeared first on Quantum Computing Report .",
-   "url": "https://quantumcomputingreport.com/the-investors-guide-to-quantum-computing-part-1/",
-   "date": "2026-11-28T23:32:54+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation",
-   "summary": "Insider Brief PRESS RELEASE &#8212; The ‘Gyeonggi Quantum Innovation Forum and 2026 Gyeonggi Quantum-Semiconductor Convergence Industry Networking Day’, hosted by Gyeonggi Province and the Gyeonggi Business and Science Accelerator and organised by…",
-   "url": "https://thequantuminsider.com/2026/11/27/gyeonggi-province-quantum-industry-development-forum/",
-   "date": "2026-11-27T16:07:06+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million",
-   "summary": "Insider Brief PRESS RELEASE &#8212; Equal1 today announced it has been selected to advance to the due-diligence phase with the European Innovation Council (EIC) Fund under the Strategic Technologies for Europe Platform (STEP) Scale Up program. The selection…",
-   "url": "https://thequantuminsider.com/2026/11/27/equal1-selected-to-advance-in-eic-step-scale-up-program-for-potential-equity-investment-of-up-to-e30-million/",
-   "date": "2026-11-27T15:13:24+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Guest Post: The Encryption Upgrade Needs a Backup Plan",
-   "summary": "Guest Post By Companies preparing for quantum computers may have to confront a threat that requires no quantum computer at all. For the operators of critical infrastructure, from electric utilities and water systems to hospitals and telecom networks, the…",
-   "url": "https://thequantuminsider.com/2026/11/27/encryption-upgrade-needs-backup-plan/",
-   "date": "2026-11-27T13:27:38+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Wellington Community Foundation Receives $20,000 Quantum Foundation Grant",
-   "summary": "Insider Brief The Wellington Community Foundation (WCF) received a $20,000 grant at the sixth annual Quantum in the Community Breakfast on Tuesday, Nov. 17, the Town-Crier reported. The foundation was one of the nonprofit organizations recognized at the…",
-   "url": "https://thequantuminsider.com/2026/11/27/wellington-community-foundation-20000-quantum-foundation-grant/",
-   "date": "2026-11-27T11:04:00+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security",
-   "summary": "Insider Brief Ethereum&#8217;s core developers are preparing to phase out the elliptic-curve cryptography that secures the network and switch to hash-based signatures, a change meant to protect against attacks powered by quantum computers or by advances in…",
-   "url": "https://thequantuminsider.com/2026/11/27/ethereum-shift-hash-based-signatures-post-quantum-security/",
-   "date": "2026-11-27T10:51:41+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Bank of England Urges Firms to Move Faster on Quantum Security",
-   "summary": "Insider Brief The Bank of England urged financial firms with the greatest impact on the stability of the U.K. financial system to move faster than the national timetable for adopting quantum-resistant cryptography, warning that delays at a single technology…",
-   "url": "https://thequantuminsider.com/2026/11/27/bank-of-england-urges-firms-to-move-faster-on-quantum-security/",
-   "date": "2026-11-27T09:12:21+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "SAP and planqc Expand Quantum Computing Partnership, Plan Hardware Tests in 2027",
-   "summary": "Insider Brief PRESS RELEASE &#8212; SAP and planqc are expanding their collaboration in quantum computing. At the Quantum Day Munich by SAP, the two companies demonstrated the first live integration of a planqc neutral-atom quantum computer into an SAP…",
-   "url": "https://thequantuminsider.com/2026/11/26/sap-and-planqc-expand-quantum-computing-partnership-plan-hardware-tests-in-2027/",
-   "date": "2026-11-26T14:30:00+00:00"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "ForSCF: Portable Multicore and Multi-GPU Fock Builds for Electronic Structure Calculations",
-   "summary": "The construction of the Fock matrix from electron repulsion integrals dominates the cost of Hartree--Fock calculations and limits the performance of the self-consistent field (SCF) step of density functional and post-Hartree--Fock methods. This work discusses…",
-   "url": "http://arxiv.org/abs/2611.36062v1",
-   "date": "2026-11-26T13:15:40Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Violation of Bell Inequality with Time-Energy Entangled Photons over a 10.2 km Free-Space Link",
-   "summary": "We report a statistically significant violation of the Bell--CHSH inequality using time--energy entangled photons distributed over a 10.2~km urban free-space link. Unlike previous field implementations, our setup employs active interferometric phase scanning…",
-   "url": "http://arxiv.org/abs/2611.36053v1",
-   "date": "2026-11-26T13:09:44Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Fermionization and Floquet dynamics of a voltage-biased Josephson junction coupled to a high-impedance transmission line",
-   "summary": "We investigate inelastic Cooper-pair tunneling through a dc-biased Josephson junction coupled to a finite multimode transmission line of characteristic impedance $Z$. At the two special impedance points $Z=R_Q/2$ and $Z=R_Q$, where $R_Q=h/(2e)^2$,…",
-   "url": "http://arxiv.org/abs/2611.36049v1",
-   "date": "2026-11-26T13:08:48Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Topological metamaterial platform for bosonic qubits",
-   "summary": "Topologically protected qubits promise easier scaling of quantum devices through lower error rates and resilience to specific types of disorder. At the same time, they are currently harder to engineer in comparison to unprotected qubits. Here, we propose a…",
-   "url": "http://arxiv.org/abs/2611.36029v1",
-   "date": "2026-11-26T12:50:36Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking",
-   "summary": "Parallel window decoding is a leading approach to scalable quantum error correction because it increases decoder throughput by processing decoding windows concurrently. However, dependencies between decoding windows can delay the decoder feedback required for…",
-   "url": "http://arxiv.org/abs/2611.36028v1",
-   "date": "2026-11-26T12:48:31Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Emergent Dynamical Scale Invariance in Long-Range Quantum Spin Chains",
-   "summary": "Universality is central to physics, exemplified by few-body phenomena in ultracold atomic gases. Quantum simulation opens a new setting in long-range quantum spin systems, where tunable magnon dispersions support distinct universality classes. Universal bound…",
-   "url": "http://arxiv.org/abs/2611.36025v1",
-   "date": "2026-11-26T12:46:24Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Efficient maximization of the heralding probability of non-Gaussian state preparation",
-   "summary": "The heralding probability sets the rate of non-Gaussian state preparation with Gaussian sources and photon-number-resolving detectors. Damping the heralding modes with a noiseless filter changes this probability but not the heralded state. We show that, for…",
-   "url": "http://arxiv.org/abs/2611.36011v1",
-   "date": "2026-11-26T12:36:00Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
-   "summary": "Insider Brief A Stanford physicist has proposed a quantum theory of gravity that uses the paths of light to get a finite answer for a calculation that can otherwise run to infinity. If the approach holds up, it could help reconcile quantum mechanics, which…",
-   "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
-   "date": "2026-11-26T12:32:21+00:00"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Sample based Krylov diagonalization of the nuclear shell model on a superconducting quantum computer",
-   "summary": "Among the most natural applications of quantum computers is the simulation of many-body quantum systems such as atomic nuclei. In this paper, we compute the ground state of nuclear Hamiltonians within the nuclear shell model by applying SqDRIFT, a stochastic…",
-   "url": "http://arxiv.org/abs/2611.35955v1",
-   "date": "2026-11-26T11:45:57Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Solving Virtual Backbone Problems with Digitized Cyclic Annealing on Near-Term Quantum Computers",
-   "summary": "Wireless multi-hop networks rely on a subset of nodes to relay traffic, broadcast control messages, and maintain global connectivity without requiring every device to forward packets. A \\emph{virtual backbone} formalizes this idea by selecting a sparse set of…",
-   "url": "http://arxiv.org/abs/2611.35930v1",
-   "date": "2026-11-26T11:20:49Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Dynamical quantum phase transitions from relative negativity of Wigner function",
-   "summary": "Dynamical quantum phase transitions (DQPTs), manifested as kinks in the dynamical rate function, have emerged as a central topic in nonequilibrium quantum physics. In ideally isolated spin-boson systems, DQPTs have been predicted in the feasible quantum Rabi…",
-   "url": "http://arxiv.org/abs/2611.35918v1",
-   "date": "2026-11-26T11:12:28Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Steering toward $\\mathbb{Z}_2$-symmetric states in monitored Clifford circuits with two-qubit feedback",
-   "summary": "Intermittent measurements and feedback controls on random quantum circuits can provide an alternative platform for studying nonequilibrium phase transitions. We present two-qubit gate controls conditioned on measurement outcomes, combining feedback toward two…",
-   "url": "http://arxiv.org/abs/2611.35879v1",
-   "date": "2026-11-26T10:39:05Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Measurement-Induced Integer-to-Half-Integer Entanglement Criticality in Non-Interacting Fermions with Random Long-Range Hopping",
-   "summary": "We study entanglement criticality of one-dimensional non-interacting fermions with random long-range hopping under continuous local-density monitoring via homodyne detection. To separate the heating and localizing effects of monitoring, we use the long-time…",
-   "url": "http://arxiv.org/abs/2611.35878v1",
-   "date": "2026-11-26T10:38:58Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Selective spin-caging in diffusive networks",
-   "summary": "We propose a semiclassical analogue of Aharonov-Bohm caging based on spin diffusion in spin-orbit-coupled semiconductor networks. We present a feasible rhombic design for one- and two-dimensional periodic networks where Rashba and Dresselhaus spin-orbit…",
-   "url": "http://arxiv.org/abs/2611.35842v1",
-   "date": "2026-11-26T09:59:50Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "On almost-quantum correlations and the composition of contextuality scenarios",
-   "summary": "Within the hypergraph framework for contextuality, probability normalisation and orthogonality of events play a central role in characterising physical behaviours and composing operational scenarios. Here, we revisit the interplay between these two notions…",
-   "url": "http://arxiv.org/abs/2611.35841v1",
-   "date": "2026-11-26T09:58:07Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Multimodal Generative Quantum Circuit Optimization with Verifier-Guided Reinforcement Learning",
-   "summary": "Quantum circuit optimization replaces a circuit with an equivalent one using fewer costly operations: two-qubit gates, which dominate error on noisy hardware, and non-Clifford $T$ gates, which dominate fault-tolerant overhead. We formulate this task as…",
-   "url": "http://arxiv.org/abs/2611.35822v1",
-   "date": "2026-11-26T09:42:03Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "European Quantum Community Reacts to New Quantum Strategy",
-   "summary": "The European Commission proposed a Quantum Act yesterday to commercialize European quantum research, strengthen supply chains and coordinate the transition to post-quantum cryptography. The proposal would bring EU and national programs together to fund…",
-   "url": "https://thequantuminsider.com/2026/11/26/european-quantum-community-reacts-to-new-quantum-strategy/",
-   "date": "2026-11-26T09:40:04+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Global Investors to Explore Australia’s Quantum Industry at 2027 Conference",
-   "summary": "Insider Brief PRESS RELEASE &#8212; The foundation behind Ozempic and an early Canva backer are expected to join a growing lineup of international investment heavyweights heading to Sydney to scout Australia’s quantum industry for investment opportunities.…",
-   "url": "https://thequantuminsider.com/2026/11/26/global-investors-explore-australia-quantum-industry-2027-conference/",
-   "date": "2026-11-26T09:21:40+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Objective Nonadiabatic Quantum Dynamics",
+   "summary": "Far-from-equilibrium behavior in driven matter emerges from the coupled evolution of electronic excitations, nuclear motion and macroscopic deformation. Describing this interplay across quantum, atomistic and macroscopic scales in spatially extended materials…",
+   "url": "http://arxiv.org/abs/2611.36422v1",
+   "date": "2026-11-26T17:18:06Z"
   },
   {
    "source": "arxiv-bio",
@@ -296,110 +392,6 @@
    "summary": "Efficient computation of excited states is essential for studying strongly correlated many-body systems and molecular electronic structure. In this work, we propose a framework for simultaneously simulating multiple excited states based on dynamical flows.…",
    "url": "http://arxiv.org/abs/2611.34871v1",
    "date": "2026-11-25T18:34:47Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum Algorithm for Direct Estimation of Energy-Level Differences via Quantum Dynamics Simulation",
-   "summary": "We present a quantum algorithm for the early fault-tolerant quantum computing (early-FTQC) era that estimates minute energy-level differences, such as energy gradients and molecular forces, at a lower sampling cost than existing phase-estimation methods. Such…",
-   "url": "http://arxiv.org/abs/2611.34266v1",
-   "date": "2026-11-25T12:27:31Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "TyxonQ: A Workflow Layer for Quantum Computing in Chemistry",
-   "summary": "Quantum computational chemistry is often framed around a hybrid quantum solver. In practical applications, however, bottlenecks to adoption also lie in the surrounding multiscale workflow. A molecular problem may combine classical molecular mechanics and…",
-   "url": "http://arxiv.org/abs/2611.33883v1",
-   "date": "2026-11-25T06:58:52Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Reducing T gates in product formulas with agent loops",
-   "summary": "Quantum chemistry calculations on a fault-tolerant quantum computer usually require many $\\text{T}$ gates. This cost depends on the simulation method and how precisely its rotations are implemented. In this paper, we used Nemotron 3.5 Lightning, a large…",
-   "url": "http://arxiv.org/abs/2611.33509v1",
-   "date": "2026-11-24T22:39:42Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Nitrogen-Vacancy Nuclear Magnetic Resonance Spectroscopy of $^{15}$N Spins in Potassium Nitrite Solution",
-   "summary": "Nitrogen is essential in agricultural fertilizers, yet its nanoscale interfacial dynamics remain largely unexplored. Although quadrupolar broadening complicates $^{14}$N nuclear magnetic resonance (NMR) detection, $^{15}$N (I=1/2) provides well-defined…",
-   "url": "http://arxiv.org/abs/2611.33360v1",
-   "date": "2026-11-24T19:48:53Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Geometric Control of Electronic Decoherence in a Chiral Spin-Orbit Coupled Helix",
-   "summary": "While chirality is known to impact chemical and optical properties of molecular systems, as well as their biological function, far less is known about its impact on quantum coherence. By considering a chiral helix as a paradigmatic model, we show that within…",
-   "url": "http://arxiv.org/abs/2611.31847v1",
-   "date": "2026-11-24T02:42:37Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "A Learned Atomic Bonding Scale beyond Electronegativity",
-   "summary": "Electronegativity organizes chemical bonding, but it does not fully capture how atomic electronic structure shapes molecular properties. It cannot distinguish elements that have similar electronegativity values but different valence shells. Here, we show that…",
-   "url": "http://arxiv.org/abs/2611.35019v1",
-   "date": "2026-11-23T17:52:56Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum Amplitude Estimation for Ligand and Pose Index Retrieval",
-   "summary": "Structure-based virtual screening spans a combinatorial configuration space, motivating a quantum screening framework that targets threshold-qualified configuration indices without reconstructing a complete interaction-score table. Quantum amplitude…",
-   "url": "http://arxiv.org/abs/2611.30028v1",
-   "date": "2026-11-23T04:31:32Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Spin-adapted state preparation for quantum chemistry",
-   "summary": "Quantum phase estimation for strongly-correlated molecules requires an initial state of high overlap with the true ground state, and preparing one is a significant fault-tolerant cost. Matrix product states (MPS) produced by the density matrix renormalisation…",
-   "url": "http://arxiv.org/abs/2611.30014v1",
-   "date": "2026-11-23T04:17:08Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Multiphoton Electronic Coherences in Molecules",
-   "summary": "We investigate multiphoton electronic coherences in a series of gas-phase atomic and molecular systems with increasing complexity. Our measurements are driven by pairs of phase-locked, deep-ultraviolet pulses with independent control of the relative phase and…",
-   "url": "http://arxiv.org/abs/2611.29997v1",
-   "date": "2026-11-23T03:59:13Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Nonempirical Determination of the Optimal TAO-DFT Fictitious Temperature for Molecular Systems in the Lowest Singlet State",
-   "summary": "Thermally-assisted-occupation density functional theory (TAO-DFT) [J.-D. Chai, J. Chem. Phys., 2012, ${\\bf 136}$, 154104] has been developed to investigate the ground-state properties of large electronic systems exhibiting varying multi-reference (MR)…",
-   "url": "http://arxiv.org/abs/2611.29414v1",
-   "date": "2026-11-22T11:34:19Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Systematically improvable semiclassical clustering for accurate and efficient quantum dynamics in large spin ensembles",
-   "summary": "Predicting the decoherence of spin qubits in realistic environments is key to identifying the interactions that limit their coherence---a prerequisite for designing better quantum technologies. While accurate methods for spin dynamics are limited to…",
-   "url": "http://arxiv.org/abs/2611.28958v1",
-   "date": "2026-11-21T17:48:32Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Where does a molecule begin? Threshold masses of three-particle Coulomb systems and a predictive theory of their Born-Oppenheimer offsets",
-   "summary": "The Born-Oppenheimer (BO) approximation serves as the foundational framework for the contemporary concept of molecular structure, which is central to chemistry and the molecular sciences. Its principal assumption is the treatment of nuclei as infinitely heavy…",
-   "url": "http://arxiv.org/abs/2611.28300v1",
-   "date": "2026-11-20T20:41:45Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Tackling Many-Body Coulomb Singularity by Randomization",
-   "summary": "Many-body Coulomb dynamics is central to quantum chemistry and molecular simulation, yet the Coulomb singularity undermines both the standard error analysis and performance of product formulas. Even for the simple hydrogen ground state, the celebrated Trotter…",
-   "url": "http://arxiv.org/abs/2611.27851v1",
-   "date": "2026-11-20T17:01:50Z"
   }
  ]
 }
