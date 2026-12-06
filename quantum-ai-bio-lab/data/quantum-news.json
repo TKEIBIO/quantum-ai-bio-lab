@@ -1,21 +1,149 @@
 {
- "updated": "2026-12-05T03:20:24+00:00",
+ "updated": "2026-12-06T02:57:38+00:00",
  "items": [
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "VTT Launches €500 Million ($541.4 Million USD) Kvanttinova Chip and Quantum Hub in Espoo Alongside Finnish EU Semiconductor Push",
-   "summary": "VTT is building the €500 million Kvanttinova Hub in Espoo, Finland, a 5,000-square-meter cleanroom for semiconductor, photonics, and quantum technology, set to open in 2029. This hub aims to provide industrial pilot-line capacity for specialized quantum and…",
-   "url": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push/",
-   "date": "2026-12-05T02:59:21+00:00"
+   "title": "IQM Selected to Lead £14 Million ($18.2 Million USD) UK ProQure Consortium for Superconducting Quantum Testbed",
+   "summary": "IQM Quantum Computers Plc will lead the FabriQ consortium, a nine-member group, in developing a superconducting quantum computing testbed in the UK. This initiative is part of the UK government's ProQure program and is valued at £14 million ($18.2 million…",
+   "url": "https://quantumcomputingreport.com/iqm-selected-to-lead-14-million-18-2-million-usd-uk-proqure-consortium-for-superconducting-quantum-testbed/",
+   "date": "2026-12-06T02:30:46+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "Sarborg Initiates Quantum-Enhanced Gene Regulatory Network Program Using D-Wave Annealing Systems",
-   "summary": "Sarborg Limited, an agentic AI and quantum computing signature intelligence company, has initiated a quantum-enhanced gene regulatory network inference program in collaboration with D-Wave Quantum Inc. The post Sarborg Initiates Quantum-Enhanced Gene…",
-   "url": "https://quantumcomputingreport.com/sarborg-initiates-quantum-enhanced-gene-regulatory-network-program-using-d-wave-annealing-systems/",
-   "date": "2026-12-05T00:13:04+00:00"
+   "title": "Quantinuum Awarded UK ProQure Contract to Build Trapped-Ion Development Testbed with Nu Quantum and Riverlane",
+   "summary": "Quantinuum, in collaboration with Nu Quantum and Riverlane, has been awarded a UK ProQure contract to develop a trapped-ion quantum computing testbed. This project, part of the UK's quantum technologies commitment, will expand Quantinuum's UK R&#038;D…",
+   "url": "https://quantumcomputingreport.com/quantinuum-awarded-uk-proqure-contract-to-build-trapped-ion-development-testbed-with-nu-quantum-and-riverlane/",
+   "date": "2026-12-06T02:11:21+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "planqc Announces First Stage of Series B Financing Co-Led by Scaleup Europe Fund, Artal Group, and Firgun Ventures",
+   "summary": "Planqc, a Munich-based quantum computing company, has secured its first Series B funding round co-led by Scaleup Europe Fund, Artal Group, and Firgun Ventures. This investment will fuel the company's manufacturing expansion and commercial growth into North…",
+   "url": "https://quantumcomputingreport.com/planqc-announces-first-stage-of-series-b-financing-co-led-by-scaleup-europe-fund-artal-group-and-firgun-ventures/",
+   "date": "2026-12-06T01:52:10+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Quantum Motion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Deploy Next-Generation Silicon Spin Quantum Computer at NQCC",
+   "summary": "Quantum Motion secured a £14 million ($18.2 million USD) contract to deploy a next-generation silicon quantum computer at the National Quantum Computing Centre (NQCC) in Harwell, UK, under the ProQure program. This project, involving partners like Phasecraft…",
+   "url": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/",
+   "date": "2026-12-06T01:37:18+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Rigetti Computing Research Shows QAOA Navigates Spin-Glass Optimization Landscapes Without Exploiting Classical Parisi Structure",
+   "summary": "Rigetti Computing's research demonstrates that the Quantum Approximate Optimization Algorithm (QAOA) can navigate complex spin-glass optimization landscapes without relying on classical Parisi structure, unlike specialized classical solvers. The study,…",
+   "url": "https://quantumcomputingreport.com/rigetti-computing-research-shows-qaoa-navigates-spin-glass-optimization-landscapes-without-exploiting-classical-parisi-structure/",
+   "date": "2026-12-06T01:25:14+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
+   "summary": "Rigetti UK Limited secured an £8.5 million ($11.04 million USD) contract from the UK government's ProQure program to deploy a 108-qubit quantum computing testbed. This project aims to advance hardware scaling, benchmarking, and real-time quantum error…",
+   "url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed/",
+   "date": "2026-12-06T01:10:58+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Oxford Quantum Circuits Selected for UK ProQure Program to Deploy Dual-Rail Superconducting Testbed at NQCC",
+   "summary": "Oxford Quantum Circuits (OQC) secured a contract under the UK's ProQure program to deploy a fault-tolerant quantum computing testbed at the National Quantum Computing Centre (NQCC). This project, in collaboration with Riverlane and Phasecraft, will integrate…",
+   "url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/",
+   "date": "2026-12-06T00:55:53+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Diraq Expands into the UK with £14 Million ($18.2 Million USD) ProQure Contract to Deploy Two Silicon Spin Quantum Computers",
+   "summary": "Diraq has secured a £14 million (US$18.2 million) contract from Innovate UK to deploy two silicon spin quantum computing testbeds in the UK. This expansion includes establishing a new research and engineering laboratory at the University of Cambridge. Diraq's…",
+   "url": "https://quantumcomputingreport.com/diraq-expands-into-the-uk-with-14-million-18-2-million-usd-proqure-contract-to-deploy-two-silicon-spin-quantum-computers/",
+   "date": "2026-12-06T00:26:51+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Turing Quantum and Xi’an University of Science and Technology Establish Joint Lab for Mine Ventilation Modeling",
+   "summary": "Turing Quantum and Xi'an University of Science and Technology have formed a joint lab to apply quantum-classical computing to mine ventilation modeling. They've developed a hybrid workflow using Quantum Newton’s Method and Variational Quantum Linear Solver,…",
+   "url": "https://quantumcomputingreport.com/turing-quantum-and-xian-university-of-science-and-technology-establish-joint-lab-for-mine-ventilation-modeling/",
+   "date": "2026-12-05T23:46:54+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Luda Technology Subsidiary Signs US$5.0 Million Time-Leasing Contract for TuringQ Photonic Quantum System",
+   "summary": "Luda Technology's subsidiary, Scientech Luda Quantum, signed a 30-month, US$5 million time-sharing lease with Shanghai Fourier Intelligence Co., Ltd. for remote access to a TuringQ Gen2 photonic quantum computing system. This marks Luda Technology's first…",
+   "url": "https://quantumcomputingreport.com/luda-technology-subsidiary-signs-us5-0-million-time-leasing-contract-for-turingq-photonic-quantum-system/",
+   "date": "2026-12-05T23:26:02+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "UK Backs 11 Firms With £140 Million to Build and Test Quantum Computers",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Quantum technology is set to turbocharge reindustrialisation across the UK thanks to new backing for cutting-edge companies to deliver jobs, growth and opportunities. New funding announced today (Saturday 5 December) will…",
+   "url": "https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/",
+   "date": "2026-12-05T15:44:43+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Rigetti Wins UK Quantum Computing Contract Worth Up to £8.4 Million",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Rigetti UK Limited, a wholly owned subsidiary of Rigetti Computing, Inc. (Nasdaq: RGTI) (“Rigetti” or the “Company”), a pioneer in full-stack quantum-classical computing, today announced that it was selected to participate…",
+   "url": "https://thequantuminsider.com/2026/12/05/rigetti-wins-uk-quantum-computing-contract-worth-up-to-8-4-million/",
+   "date": "2026-12-05T15:39:11+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "OQC Wins ProQure Contract to Test Quantum Error Correction and Algorithms",
+   "summary": "Insider Brief PRESS RELEASE &#8212; OQC will bring together British quantum leaders Riverlane and Phasecraft to lay the foundations for the UK&#8217;s future fault-tolerant quantum computing infrastructure, strengthening the country&#8217;s technological…",
+   "url": "https://thequantuminsider.com/2026/12/05/oqc-wins-proqure-contract-to-test-quantum-error-correction-and-algorithms/",
+   "date": "2026-12-05T15:26:51+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Diraq Expands Into UK With £14 Million Quantum Computing Contract",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Quantum computing company Diraq today announced its expansion into the United Kingdom. Innovate UK, part of UK Research Innovation (UKRI), has awarded the company a £14 million ($18.2 million) contract to build and deploy…",
+   "url": "https://thequantuminsider.com/2026/12/05/diraq-expands-into-uk-with-14-million-quantum-computing-contract/",
+   "date": "2026-12-05T15:17:20+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Guest Post — Six Layers, Six Gaps: Where Quantum Computing Stands Today",
+   "summary": "Guest Post by Komala S Madineedi What&#8217;s working, what&#8217;s missing, and the signals that could mark the quantum industry&#8217;s next stage of development. In an earlier article for The Quantum Insider, I explored what quantum computing might learn…",
+   "url": "https://thequantuminsider.com/2026/12/05/guest-post-six-layers-six-gaps-where-quantum-computing-stands-today/",
+   "date": "2026-12-05T13:10:00+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "IonQ Selected for UK’s ProQure National Quantum Computing Program",
+   "summary": "Insider Brief PRESS RELEASE &#8212; IonQ (NYSE: IONQ), the world’s leading full-stack quantum platform and foundry, today announced it has achieved selection to a Phase 1 contract under ProQure: Scaling UK Quantum Computing. ProQure is the UK Government’s…",
+   "url": "https://thequantuminsider.com/2026/12/05/ionq-selected-for-uks-proqure-national-quantum-computing-program/",
+   "date": "2026-12-05T12:05:30+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "What Keeps Quantum Talent in Europe? Panelists Point to ‘Social Safety’ and Lifestyle But Warn It’s Too Small-Scale to Compete",
+   "summary": "Guest Post from The Quantum Flagship Quantum encryption has been in the headlines this week: a coalition of US tech companies urged organizations to speed up their move to post-quantum cryptography after a US National Security Agency warning. While officials…",
+   "url": "https://thequantuminsider.com/2026/12/05/what-keeps-quantum-talent-in-europe-panelists-point-to-social-safety-and-lifestyle-but-warn-its-too-small-scale-to-compete/",
+   "date": "2026-12-05T10:55:00+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Aegiq Secures £14 Million Contract to Develop Quantum Computer For UK",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Sheffield-based Aegiq has secured a £14m contract through the UK government’s ProQure programme, developed and delivered by Innovate UK to accelerate the development, validation and future deployment of quantum computing…",
+   "url": "https://thequantuminsider.com/2026/12/05/aegiq-secures-14-million-contract-to-develop-quantum-computer-for-uk/",
+   "date": "2026-12-05T10:10:24+00:00"
   },
   {
    "source": "tqi",
@@ -32,134 +160,6 @@
    "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as…",
    "url": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
    "date": "2026-12-04T15:26:56+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Room-Temperature ‘Spooky Action’ May Lead to More Efficient Quantum Sensors",
-   "summary": "Insider Brief PRESS RELEASE &#8212; Quantum entanglement is one of the most remarkable features of quantum mechanics. When two particles become entangled, they share a special connection, which was famously described as “spooky action at a distance” by Albert…",
-   "url": "https://thequantuminsider.com/2026/12/04/room-temperature-spooky-action-may-lead-to-more-efficient-quantum-sensors/",
-   "date": "2026-12-04T14:13:45+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "IBM Supports NSA Call to Accelerate Post-Quantum Cryptography Migration",
-   "summary": "Insider Brief PRESS RELEASE &#8212; IBM (NYSE: IBM) strongly supports the NSA&#8216;s directive to accelerate the transition to post-quantum cryptography. We already know that AI is helping find newer and faster attacks than previously understood, in addition…",
-   "url": "https://thequantuminsider.com/2026/12/04/ibm-supports-nsa-call-accelerate-post-quantum-cryptography-migration/",
-   "date": "2026-12-04T13:10:26+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "EigenQ and Silicon Valley Acquisition Corp. Announce Effectiveness of Form S-4 Registration Statement",
-   "summary": "Insider Brief PRESS RELEASE &#8212; EigenQ, Inc. (&#8220;EigenQ&#8221;) and Silicon Valley Acquisition Corp. (Nasdaq: SVAQ) (&#8220;SVAQ&#8221;) today announced that the U.S. Securities and Exchange Commission (the &#8220;SEC&#8221;) has declared effective…",
-   "url": "https://thequantuminsider.com/2026/12/04/eigenq-svaq-business-combination-sec-registration/",
-   "date": "2026-12-04T12:59:11+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "VTT Is Building a €500 Million Chip and Quantum Hub in Finland",
-   "summary": "Insider Brief PRESS RELEASE &#8212; The largest project in VTT’s history will establish a chip and quantum technology hub in Finland, strengthening the country’s position in global competition and giving companies access to a growing market. At the VTT…",
-   "url": "https://thequantuminsider.com/2026/12/04/vtt-is-building-a-e500-million-chip-and-quantum-hub-in-finland/",
-   "date": "2026-12-04T10:30:36+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "PQShield Opens Early Access to PQInsight for PQC Readiness Assessments",
-   "summary": "Insider Brief PRESS RELEASE &#8212; Post-quantum cryptography (PQC) company PQShield today announced early access for select customers to PQInsight, an enterprise platform designed to replace subjective risk scores with an evidence-based measure of…",
-   "url": "https://thequantuminsider.com/2026/12/04/pqshield-pqinsight-early-access-pqc-readiness/",
-   "date": "2026-12-04T09:56:20+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Why ‘Quantum Washing’ is a Procurement Risk and How to Spot it",
-   "summary": "Insider Brief “Quantum” is now used to sell everything from dishwasher detergent to cybersecurity software that protects vital data. On a box of detergent, it’s a brand name. In a pitch for cybersecurity products, it can suggest a level of protection a buyer…",
-   "url": "https://thequantuminsider.com/2026/12/04/why-quantum-washing-is-a-procurement-risk-and-how-to-spot-it/",
-   "date": "2026-12-04T09:34:34+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "SEALSQ Provides Update regarding its LOI to Acquire QuintessenceLabs",
-   "summary": "Insider Brief PRESS RELEASE &#8212; SEALSQ Corp (Nasdaq: LAES, Euronext Growth Paris: LAES), (“SEALSQ” or “Company”), a developer of secure semiconductors, PKI, and Post-Quantum technology hardware and software products, today provided an update on the…",
-   "url": "https://thequantuminsider.com/2026/12/04/sealsq-updates-proposed-quintessencelabs-acquisition/",
-   "date": "2026-12-04T08:59:15+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Creotech Quantum Secures PLN 11 Million for Next-Generation QKD system Development",
-   "summary": "Insider Brief PRESS RELEASE &#8212; Creotech Quantum S.A., a Warsaw Stock Exchange-listed company developing quantum technologies, has signed an agreement to carry out a research and development project focused on a secure communications system combining…",
-   "url": "https://thequantuminsider.com/2026/12/04/creotech-quantum-pln-11-million-qkd-pqc-development/",
-   "date": "2026-12-04T08:46:26+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Silent Waves Raises €8 Million ($8.65 Million USD) to Expand Cryogenic Quantum Amplifier Production Capacity by 5×",
-   "summary": "Silent Waves, a Grenoble-based company specializing in cryogenic amplification, has secured €8 million ($8.65 million USD) in funding. This investment will be used to construct L’Arsenal, a new cleanroom facility. This expansion aims to increase the…",
-   "url": "https://quantumcomputingreport.com/silent-waves-raises-e8-million-8-65-million-usd-to-expand-cryogenic-quantum-amplifier-production-capacity-by-5x/",
-   "date": "2026-12-04T04:03:00+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "DevCo Partners Raises €1.1 Billion (1.19 Billion USD) Continuation Fund to Back Bluefors Expansion",
-   "summary": "DevCo Partners has successfully raised €1.1 billion (1.19 billion USD) in a continuation fund to further support the expansion of Bluefors, a Finnish manufacturer of dilution refrigerators. This investment, led by Blackstone Strategic Partners and Coller EQT,…",
-   "url": "https://quantumcomputingreport.com/devco-partners-raises-e1-1-billion-1-19-billion-usd-continuation-fund-to-back-bluefors-expansion/",
-   "date": "2026-12-04T03:49:38+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Bluefors Integrates YQuantum 12-Channel Cryogenic Filter Arrays into Quantum I/O Wiring",
-   "summary": "Bluefors has integrated YQuantum's 12-channel cryogenic filter arrays into its Quantum I/O wiring, offering a cryogenically validated flux-control filtering solution for high-density wiring systems. This integration addresses the challenges of scaling…",
-   "url": "https://quantumcomputingreport.com/bluefors-integrates-yquantum-12-channel-cryogenic-filter-arrays-into-quantum-i-o-wiring/",
-   "date": "2026-12-04T03:13:53+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "IonQ and C-DAC Sign MoU to Explore Trapped-Ion Quantum Access on India’s Qniverse Platform",
-   "summary": "IonQ and India's C-DAC have signed an MoU to explore integrating IonQ's trapped-ion quantum processors into C-DAC's Qniverse platform. This collaboration aims to provide over 15,000 Indian researchers, students, and government users with broader access to…",
-   "url": "https://quantumcomputingreport.com/ionq-and-c-dac-sign-mou-to-explore-trapped-ion-quantum-access-on-indias-qniverse-platform/",
-   "date": "2026-12-04T02:55:13+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "ParityQC Adapts Parity Twine Compilation to Co-Optimize Atom Transport, Gate Count, and Depth on Neutral-Atom Processors",
-   "summary": "ParityQC has enhanced its Parity Twine Network (PTN) compilation framework for neutral-atom quantum processors, optimizing gate count, circuit depth, and atom transport. This new framework significantly reduces two-qubit operations and boosts circuit…",
-   "url": "https://quantumcomputingreport.com/parityqc-adapts-parity-twine-compilation-to-co-optimize-atom-transport-gate-count-and-depth-on-neutral-atom-processors/",
-   "date": "2026-12-04T02:38:51+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "ParityQC and University of Innsbruck Chart NISQ-to-Fault-Tolerance Roadmap for Exchange-Only Spin Qubits",
-   "summary": "ParityQC and the University of Innsbruck have developed a roadmap for exchange-only (EO) semiconductor spin qubits, outlining their potential from near-term applications to fault-tolerant quantum computing. Their research demonstrates that EO qubits can…",
-   "url": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-chart-nisq-to-fault-tolerance-roadmap-for-exchange-only-spin-qubits/",
-   "date": "2026-12-04T02:19:21+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "ParityQC and University of Innsbruck Design 99.9%-Fidelity Native Neutral-Atom iSWAP Gates via Dipolar Interactions",
-   "summary": "Researchers at ParityQC and the University of Innsbruck have developed a new method for creating high-fidelity iSWAP and XY exchange gates on neutral-atom quantum processors. This technique uses dipolar interactions between Rydberg levels, offering an…",
-   "url": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-design-99-9-fidelity-native-neutral-atom-iswap-gates-via-dipolar-interactions/",
-   "date": "2026-12-04T02:05:50+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "ParityQC and University of Innsbruck Demonstrate Globally Driven Neutral-Atom Optimization Using Anchor Atoms",
-   "summary": "ParityQC and the University of Innsbruck have demonstrated a new method for combinatorial optimization on a neutral-atom quantum annealer. They used \"anchor\" atoms to create programmable, distance-dependent energy shifts, eliminating the need for complex…",
-   "url": "https://quantumcomputingreport.com/parityqc-and-university-of-innsbruck-demonstrate-globally-driven-neutral-atom-optimization-using-anchor-atoms/",
-   "date": "2026-12-04T01:58:38+00:00"
   },
   {
    "source": "arxiv",
