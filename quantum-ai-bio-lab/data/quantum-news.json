@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-06T02:57:38+00:00",
+ "updated": "2026-12-07T02:59:09+00:00",
  "items": [
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "IonQ Wins £12.9 Million ($16.7 Million USD) UK ProQure Contract to Build 256-Qubit OCTET System at NQCC",
+   "summary": "IonQ has secured a £12.9 million (US$16.7 million) contract from the UK government to build a 256-qubit quantum computer called OCTET at the National Quantum Computing Centre (NQCC). This system, built in Oxford, will be accessible to UK researchers,…",
+   "url": "https://quantumcomputingreport.com/ionq-wins-12-9-million-16-7-million-usd-uk-proqure-contract-to-build-256-qubit-octet-system-at-nqcc/",
+   "date": "2026-12-07T00:48:25+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+   "summary": "Infleqtion secured a £14 million (US$18.2 million) contract from Innovate UK to build a 1,000-qubit neutral-atom quantum computer in the UK, expanding on their previous 100-qubit system. This project, which involves collaborations with academic and industry…",
+   "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
+   "date": "2026-12-07T00:28:47+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+   "summary": "Insider Brief PRESS RELEASE &#8212; Quantinuum (Nasdaq: QNT), a leading full-stack quantum computing company, today announced that the UK government has awarded it a contract to develop a quantum computing development platform in the UK market. The project is…",
+   "url": "https://thequantuminsider.com/2026/12/06/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+   "date": "2026-12-06T09:31:34+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Creotech Quantum Signs PLN 11 Million ($2.67 Million USD) Contract with Polish Agency for Enterprise Development for Hybrid QKD-PQC System",
+   "summary": "Creotech Quantum has secured an 11 million PLN (2.67 million USD) contract with the Polish Agency for Enterprise Development to develop a hybrid Quantum Key Distribution (QKD) and Post-Quantum Cryptography (PQC) system. This 24-month project focuses on…",
+   "url": "https://quantumcomputingreport.com/creotech-quantum-signs-pln-11-million-2-67-million-usd-contract-with-polish-agency-for-enterprise-development-for-hybrid-qkd-pqc-system/",
+   "date": "2026-12-06T04:51:33+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "UK Government Awards Over £140 Million ($181.8 Million USD) Across 11 Quantum Computing Firms Under ProQure Phase 1",
+   "summary": "The UK government has awarded over £140 million to 11 quantum computing firms in Phase 1 of the ProQure program. This funding supports the development of prototype quantum computers, manufacturing scale-up, and independent evaluation across various qubit…",
+   "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+   "date": "2026-12-06T04:13:24+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "UK Government and 10 Enterprise Partners Publish Quantum Growth Alliance Statement of Intent",
+   "summary": "The UK government has partnered with 10 major enterprises to form the Quantum Growth Alliance. This initiative, announced at London Tech Week in June 2026, aims to define industry use cases for quantum computing and aggregate demand requirements for quantum…",
+   "url": "https://quantumcomputingreport.com/uk-government-and-10-enterprise-partners-publish-quantum-growth-alliance-statement-of-intent/",
+   "date": "2026-12-06T04:11:37+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Aegiq Secures £14 Million ($18.2 Million USD) UK ProQure Contract to Build Rack-Scale Photonic Quantum Testbed",
+   "summary": "Aegiq secured a £14 million UK ProQure contract to build a rack-scale photonic quantum testbed, expanding on their previous system at the National Quantum Computing Centre. This project combines advanced photon sources and silicon photonics with a focus on…",
+   "url": "https://quantumcomputingreport.com/aegiq-secures-14-million-18-2-million-usd-uk-proqure-contract-to-build-rack-scale-photonic-quantum-testbed/",
+   "date": "2026-12-06T02:39:36+00:00"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -32,54 +88,6 @@
    "summary": "Quantum Motion secured a £14 million ($18.2 million USD) contract to deploy a next-generation silicon quantum computer at the National Quantum Computing Centre (NQCC) in Harwell, UK, under the ProQure program. This project, involving partners like Phasecraft…",
    "url": "https://quantumcomputingreport.com/quantum-motion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-deploy-next-generation-silicon-spin-quantum-computer-at-nqcc/",
    "date": "2026-12-06T01:37:18+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Rigetti Computing Research Shows QAOA Navigates Spin-Glass Optimization Landscapes Without Exploiting Classical Parisi Structure",
-   "summary": "Rigetti Computing's research demonstrates that the Quantum Approximate Optimization Algorithm (QAOA) can navigate complex spin-glass optimization landscapes without relying on classical Parisi structure, unlike specialized classical solvers. The study,…",
-   "url": "https://quantumcomputingreport.com/rigetti-computing-research-shows-qaoa-navigates-spin-glass-optimization-landscapes-without-exploiting-classical-parisi-structure/",
-   "date": "2026-12-06T01:25:14+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Rigetti Secures £8.5 Million ($11.04 Million USD) UK ProQure Contract to Deploy 108-Qubit Chiplet Testbed",
-   "summary": "Rigetti UK Limited secured an £8.5 million ($11.04 million USD) contract from the UK government's ProQure program to deploy a 108-qubit quantum computing testbed. This project aims to advance hardware scaling, benchmarking, and real-time quantum error…",
-   "url": "https://quantumcomputingreport.com/rigetti-secures-8-5-million-11-04-million-usd-uk-proqure-contract-to-deploy-108-qubit-chiplet-testbed/",
-   "date": "2026-12-06T01:10:58+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Oxford Quantum Circuits Selected for UK ProQure Program to Deploy Dual-Rail Superconducting Testbed at NQCC",
-   "summary": "Oxford Quantum Circuits (OQC) secured a contract under the UK's ProQure program to deploy a fault-tolerant quantum computing testbed at the National Quantum Computing Centre (NQCC). This project, in collaboration with Riverlane and Phasecraft, will integrate…",
-   "url": "https://quantumcomputingreport.com/oxford-quantum-circuits-selected-for-uk-proqure-program-to-deploy-dual-rail-superconducting-testbed-at-nqcc/",
-   "date": "2026-12-06T00:55:53+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Diraq Expands into the UK with £14 Million ($18.2 Million USD) ProQure Contract to Deploy Two Silicon Spin Quantum Computers",
-   "summary": "Diraq has secured a £14 million (US$18.2 million) contract from Innovate UK to deploy two silicon spin quantum computing testbeds in the UK. This expansion includes establishing a new research and engineering laboratory at the University of Cambridge. Diraq's…",
-   "url": "https://quantumcomputingreport.com/diraq-expands-into-the-uk-with-14-million-18-2-million-usd-proqure-contract-to-deploy-two-silicon-spin-quantum-computers/",
-   "date": "2026-12-06T00:26:51+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Turing Quantum and Xi’an University of Science and Technology Establish Joint Lab for Mine Ventilation Modeling",
-   "summary": "Turing Quantum and Xi'an University of Science and Technology have formed a joint lab to apply quantum-classical computing to mine ventilation modeling. They've developed a hybrid workflow using Quantum Newton’s Method and Variational Quantum Linear Solver,…",
-   "url": "https://quantumcomputingreport.com/turing-quantum-and-xian-university-of-science-and-technology-establish-joint-lab-for-mine-ventilation-modeling/",
-   "date": "2026-12-05T23:46:54+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Luda Technology Subsidiary Signs US$5.0 Million Time-Leasing Contract for TuringQ Photonic Quantum System",
-   "summary": "Luda Technology's subsidiary, Scientech Luda Quantum, signed a 30-month, US$5 million time-sharing lease with Shanghai Fourier Intelligence Co., Ltd. for remote access to a TuringQ Gen2 photonic quantum computing system. This marks Luda Technology's first…",
-   "url": "https://quantumcomputingreport.com/luda-technology-subsidiary-signs-us5-0-million-time-leasing-contract-for-turingq-photonic-quantum-system/",
-   "date": "2026-12-05T23:26:02+00:00"
   },
   {
    "source": "tqi",
@@ -154,132 +162,132 @@
    "date": "2026-12-04T18:29:09+00:00"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Florida State University Opens Quantum Networking Testbed",
-   "summary": "Insider Brief Florida State University (FSU) is set to hold a ribbon-cutting today for a research platform that could help establish the base for the next generation of quantum communications, Florida Politics reported. The university refers to the project as…",
-   "url": "https://thequantuminsider.com/2026/12/04/fsu-quantum-communications-research-testbed/",
-   "date": "2026-12-04T15:26:56+00:00"
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Momentum coherence and spin entanglement in twisted lepton collisions",
+   "summary": "Two incident momentum pairs in twisted $e^-e^+\\toμ^-μ^+$ annihilation can produce a muon pair with the same measured momenta. The relative phase of the two incident paths controls the two-muon spin state: at fixed incident helicities it can convert a Bell…",
+   "url": "http://arxiv.org/abs/2612.06882v1",
+   "date": "2026-12-04T05:09:50Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
-   "summary": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet…",
-   "url": "http://arxiv.org/abs/2612.06317v1",
-   "date": "2026-12-03T18:59:48Z"
+   "title": "Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale",
+   "summary": "Code distance quantifies the protection provided by a quantum error-correcting code, yet computing it exactly is NP-hard in general. For large quantum low-density parity-check codes, exact distances often remain unresolved. We introduce a language-model agent…",
+   "url": "http://arxiv.org/abs/2612.06857v1",
+   "date": "2026-12-04T04:38:39Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
-   "summary": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer…",
-   "url": "http://arxiv.org/abs/2612.06309v1",
-   "date": "2026-12-03T18:59:09Z"
+   "title": "Optimal Control of Spin Qubit Shuttling in Silicon Devices",
+   "summary": "Scalable silicon quantum processors require coherent connections between spatially separated qubits, and spin qubit shuttling offers a promising means of transmitting quantum information. However, current shuttling schemes based on adiabatic control are often…",
+   "url": "http://arxiv.org/abs/2612.06832v1",
+   "date": "2026-12-04T04:07:19Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Wide-field Quantum Imaging with Undetected Photons Using Bright Squeezed Vacuum",
+   "summary": "Quantum imaging with undetected photons (QIUP) has attracted considerable attention, in part because of its seemingly counterintuitive properties. Early work on QIUP was limited to the use of weak pumping, where the light generated by the nonlinear…",
+   "url": "http://arxiv.org/abs/2612.06783v1",
+   "date": "2026-12-04T03:23:03Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
-   "summary": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a…",
-   "url": "http://arxiv.org/abs/2612.06305v1",
-   "date": "2026-12-03T18:59:02Z"
+   "title": "Modifications in Bose-Einstein condensates analogue spacetime due to Gaussian continuous quantum measurements and Markovian feedback",
+   "summary": "We study the modifications in the structure of the Bose-Einstein condensates analogue spacetime due to the incorporation of Gaussian continuous quantum measurements and Markovian feedback. By constructing a suitable family of unravelings which reproduces the…",
+   "url": "http://arxiv.org/abs/2612.06714v1",
+   "date": "2026-12-04T02:16:41Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
-   "summary": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized…",
-   "url": "http://arxiv.org/abs/2612.06300v1",
-   "date": "2026-12-03T18:58:16Z"
+   "title": "The Information Cost of Generalization in Quantum Learning of Cyclic Thresholds",
+   "summary": "We determine the exact finite-sample information optimum for proper learners of noiseless cyclic thresholds on $2L$ points with uniform inputs, at a prescribed expected population risk. The information cost is the expected relative entropy of the prediction…",
+   "url": "http://arxiv.org/abs/2612.06689v1",
+   "date": "2026-12-04T01:25:43Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
-   "summary": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can…",
-   "url": "http://arxiv.org/abs/2612.06299v1",
-   "date": "2026-12-03T18:58:13Z"
+   "title": "Engineering Bright Nonclassical Steady States through Occupation-Selective Transport",
+   "summary": "Maintaining a bright quantum field through continuous excitation and dissipation requires controlling the fluctuations introduced by the very processes that sustain it. We develop a theory of occupation-selective dissipative transport that separates the…",
+   "url": "http://arxiv.org/abs/2612.06688v1",
+   "date": "2026-12-04T01:19:24Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Universality of Entanglement Purification",
-   "summary": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed,…",
-   "url": "http://arxiv.org/abs/2612.06288v1",
-   "date": "2026-12-03T18:55:47Z"
+   "title": "A nonlinear lower bound of concurrence induced by conical 2-designs",
+   "summary": "We derive a nonlinear lower bound for concurrence based on conical 2-designs. We prove that, for any bipartite state, our lower bound is tighter than several existing lower bounds. Moreover, the bound is independent of the choice of conical 2-designs, and it…",
+   "url": "http://arxiv.org/abs/2612.06679v1",
+   "date": "2026-12-04T01:06:40Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
-   "summary": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative…",
-   "url": "http://arxiv.org/abs/2612.06286v1",
-   "date": "2026-12-03T18:55:08Z"
+   "title": "Structural blind spots and certified logical risk in postselected quantum decoding",
+   "summary": "A local decoder can assign zero error probability to a wrong logical prediction. At fixed syndrome, the interior class is unique exactly when $\\ker H_U\\subseteq\\ker L_U$. Minimum fault weights determine the low-noise limit of conditional failure. Canonical…",
+   "url": "http://arxiv.org/abs/2612.06668v1",
+   "date": "2026-12-04T00:33:37Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
-   "summary": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode…",
-   "url": "http://arxiv.org/abs/2612.06277v1",
-   "date": "2026-12-03T18:52:29Z"
+   "title": "SNAP: a global synthesis protocol for quantum circuits",
+   "summary": "In fault-tolerant quantum computation, one often needs to synthesize arbitrary single-qubit rotations into a discrete gate set such as Clifford+T. It is commonly stated in the literature that these rotations are costly, especially when they need to be…",
+   "url": "http://arxiv.org/abs/2612.06657v1",
+   "date": "2026-12-04T00:19:36Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Sampling from Pauli Representations of Quantum States",
-   "summary": "Sampling the results of quantum-mechanical experiments comes naturally to quantum computers and is believed to be hard for classical computers, making it a popular route toward quantum advantage. This raises the question of when a simplified classical…",
-   "url": "http://arxiv.org/abs/2612.06260v1",
-   "date": "2026-12-03T18:47:42Z"
+   "title": "Ladder Resummations and Time-Linear Green's Functions for Two-Body Loss and Gain in Open Quantum Systems",
+   "summary": "Two-body loss and gain generate strong correlations in open quantum systems, from ultracold gases in the quantum Zeno regime to dissipative impurities. We develop ladder resummations of the two-body loss and gain vertex in diagrammatic Lindblad perturbation…",
+   "url": "http://arxiv.org/abs/2612.06643v1",
+   "date": "2026-12-03T23:49:49Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Interpretability in Quantum Machine Learning",
-   "summary": "Despite the success of machine learning methods in building powerful predictive models, their interpretability can be significantly limited. In this work, we construct circuits for Fourier sampling of approximate quantum classifiers that work on data where…",
-   "url": "http://arxiv.org/abs/2612.06245v1",
-   "date": "2026-12-03T18:40:26Z"
+   "title": "Action analysis of feedback-controlled quantum systems",
+   "summary": "Feedback control can stabilize a quantum system to a target state by adjusting dynamics in real time based on measurement outcomes. We present a stochastic action analysis of feedback stabilization for a continuously monitored two-level quantum system, which…",
+   "url": "http://arxiv.org/abs/2612.06639v1",
+   "date": "2026-12-03T23:37:06Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "General theory and precision limits of quasi-Hermitian quantum sensors",
-   "summary": "Quasi-Hermitian Hamiltonians, which are self-adjoint with respect to a positive-definite metric, have been proposed for quantum sensing. In this work, we show that two laboratory realizations compatible with a given quasi-Hermitian Hamiltonian and metric…",
-   "url": "http://arxiv.org/abs/2612.06224v1",
-   "date": "2026-12-03T18:30:06Z"
+   "title": "Near-optimal learning of observable dynamics in digital quantum simulation",
+   "summary": "Digital quantum simulation (DQS) harnesses the power of programmable quantum processors to probe complex quantum many-body dynamics, bringing previously inaccessible physical phenomena within experimental reach. However, systematically exploring these…",
+   "url": "http://arxiv.org/abs/2612.06634v1",
+   "date": "2026-12-03T23:32:35Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum displacement sensing with a superconducting microwave cavity containing more than 1000 thermal photons",
-   "summary": "At thermal equilibrium, a bosonic mode coupled to a bath is in a mixed thermal state whose average photon number $n_{\\rm th}$ is determined by the bath temperature. Even at cryogenic temperatures, $n_{\\rm th}$ can be large for low-frequency modes, posing a…",
-   "url": "http://arxiv.org/abs/2612.06205v1",
-   "date": "2026-12-03T18:18:23Z"
+   "title": "Spin-Driven Polarization Encoding for Quantum Communication by Four-Wave Mixing in CdSe Quantum Dots",
+   "summary": "Quantum communication protocols are commonly implemented using attenuated laser pulses whose polarization states are prepared through external optical modulation. Here, we demonstrate that colloidal CdSe quantum dots can serve as a material-intrinsic source…",
+   "url": "http://arxiv.org/abs/2612.06604v1",
+   "date": "2026-12-03T22:44:28Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Shallow quantum circuits beat prime modular circuits",
-   "summary": "Constant-depth quantum circuits can exhibit remarkable computational power on tasks with many output bits, despite using only a few layers of gates. This makes them both a natural model for near-term quantum hardware and a setting for studying what quantum…",
-   "url": "http://arxiv.org/abs/2612.06204v1",
-   "date": "2026-12-03T18:18:10Z"
+   "title": "Exploiting Pauli Commutation Don't-Cares for Global Clifford+T Optimization",
+   "summary": "T-count optimization is a central problem in quantum compilation, both for reducing fault-tolerant execution costs and for understanding non-Clifford resource requirements of quantum computing. Many existing methods exploit phase-polynomial identities but…",
+   "url": "http://arxiv.org/abs/2612.06602v1",
+   "date": "2026-12-03T22:41:17Z"
   },
   {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Impossibility of PKE from Quantum Random Oracles via a Strong Aaronson-Ambainis Simulation Theorem",
-   "summary": "We prove that public-key encryption (PKE) with classical keys cannot exist in the quantum-accessible random oracle model (QROM), even with imperfect correctness, even if all algorithms make quantum queries and ciphertexts are quantum. Prior barriers to PKE in…",
-   "url": "http://arxiv.org/abs/2612.06198v1",
-   "date": "2026-12-03T18:16:50Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "A half-page proof of Frenkel's integral formula",
-   "summary": "We give an elementary, half-page proof of Frenkel's integral formula, which connects quantum relative entropy to the task of distinguishing two quantum states. The proof combines Frenkel's common-shift calculation, eigenvalue counting via Sylvester's law of…",
-   "url": "http://arxiv.org/abs/2612.06196v1",
-   "date": "2026-12-03T18:15:26Z"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Efficient estimation and verification of quantum properties by stopping early",
+   "summary": "Accurately estimating properties of complex quantum systems with minimal resources is essential for quantum computing. In applications that require a prescribed accuracy and failure probability, preallocating a fixed number of shots based on universal…",
+   "url": "http://arxiv.org/abs/2612.06471v1",
+   "date": "2026-12-03T19:45:03Z"
   },
   {
    "source": "arxiv-bio",
@@ -384,22 +392,6 @@
    "summary": "Cold-atom experiments routinely realize strongly correlated phases with tunable interactions and trapping potentials, demanding scalable simulation methods which stay accurate in these regimes. We introduce a variational Monte Carlo method with a…",
    "url": "http://arxiv.org/abs/2611.40167v1",
    "date": "2026-11-29T23:50:28Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Variance-weighted measurement planning and rank-aware adaptive precision for quantum subspace eigensolvers",
-   "summary": "Quantum subspace eigensolvers must control the joint sampling uncertainty of the projected Hamiltonian and overlap, not merely the number of measurement settings. We integrate variance-weighted commuting-Pauli grouping, independent paid-pilot Ritz replanning,…",
-   "url": "http://arxiv.org/abs/2611.39733v1",
-   "date": "2026-11-29T14:55:02Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Resource-Efficient Counterdiabatic VQE in Symmetry-Reduced Active Spaces",
-   "summary": "Accurate molecular ground-state calculations on quantum hardware remain challenging due to substantial qubit requirements and circuit complexity. Here, we develop a resource-efficient framework combining complete active-space (CAS) selection, molecular…",
-   "url": "http://arxiv.org/abs/2611.39639v1",
-   "date": "2026-11-29T12:53:16Z"
   }
  ]
 }
