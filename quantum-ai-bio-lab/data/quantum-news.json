@@ -1,6 +1,158 @@
 {
- "updated": "2026-12-11T11:23:37+00:00",
+ "updated": "2026-12-12T11:42:30+00:00",
  "items": [
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation",
+   "summary": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers and circular Rydberg atoms to engineer electron-induced atom…",
+   "url": "https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/",
+   "date": "2026-12-12T07:18:25+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics",
+   "summary": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic…",
+   "url": "https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/",
+   "date": "2026-12-12T06:47:51+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte Carlo Algorithms and AI Foundation Models",
+   "summary": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo algorithms for quantum hardware and developing AI foundation models to…",
+   "url": "https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/",
+   "date": "2026-12-12T06:38:07+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "University of Padua Awarded €3.33 Million ($3.6 Million USD) ERC Consolidator Grant to Build a 100-Ion Quantum Simulator",
+   "summary": "The University of Padua has received a €3.33 million ERC Consolidator Grant to fund the QuViBe project. Led by a relocating physicist, the five-year initiative will build a 100-ion quantum simulator to study complex molecular energy and charge transfer. The…",
+   "url": "https://quantumcomputingreport.com/university-of-padua-awarded-e3-33-million-3-6-million-usd-erc-consolidator-grant-to-build-a-100-ion-quantum-simulator/",
+   "date": "2026-12-12T06:22:59+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "University of Oxford Receives ERC Consolidator Grant to Study Macroscopic Quantum Entanglement and Classical Simulatability",
+   "summary": "A University of Oxford physicist has received a five-year ERC Consolidator Grant for the QUEPASA project. The research will investigate the boundary where large-scale quantum entanglement persists in many-body systems versus where classical simulation remains…",
+   "url": "https://quantumcomputingreport.com/university-of-oxford-receives-erc-consolidator-grant-to-study-macroscopic-quantum-entanglement-and-classical-simulatability/",
+   "date": "2026-12-12T05:54:50+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and Diamond Spin Simulation",
+   "summary": "Researchers at the University of Cambridge’s Cavendish Laboratory have secured two ERC grants totaling up to €4.5 million under the Horizon Europe programme. The REPEATER project will develop a three-node solid-state quantum network using semiconductor…",
+   "url": "https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation/",
+   "date": "2026-12-12T05:42:39+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom Quantum Network Following OTTER System Inauguration",
+   "summary": "The University of Innsbruck received a €3 million ERC Consolidator Grant for its QN-AACA project to develop a three-node neutral-atom quantum network. This initiative integrates optical-tweezer arrays with nanophotonic resonators, complementing the…",
+   "url": "https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration/",
+   "date": "2026-12-12T05:17:26+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware Architectures",
+   "summary": "Researchers at QuTech and TU Delft have received two five-year ERC Consolidator Grants totaling up to €4 million. The ManyDoRes project will investigate collective light-matter phenomena using germanium quantum dots, while the ECO-LINQ project will develop…",
+   "url": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/",
+   "date": "2026-12-12T04:40:30+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "QuTech Demonstrates Shared-Control Spin Shuttling and Inter-Register Entanglement in Germanium",
+   "summary": "QuTech researchers demonstrated a shared-control germanium quantum shuttling link that transports hole-spin qubits across separate registers using only four control lines. The system achieved a 1.4-micrometer transfer in about 105 nanoseconds while preserving…",
+   "url": "https://quantumcomputingreport.com/qutech-demonstrates-shared-control-spin-shuttling-and-inter-register-entanglement-in-germanium/",
+   "date": "2026-12-12T03:18:21+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson Junctions, Reaching 3.4 ms Lifetimes",
+   "summary": "Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower surface dielectric loss and significantly reduced two-level system…",
+   "url": "https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/",
+   "date": "2026-12-12T01:59:37+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
+   "summary": "Insider Brief Alice &#38; Bob has been selected to join Phase 2 of PROQCIMA, France&#8217;s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme&#8217;s competition phase,…",
+   "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
+   "date": "2026-12-11T19:30:52+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Infleqtion Founder Dana Anderson Elected to National Academy of Inventors",
+   "summary": "Insider Brief The National Academy of Inventors has elected Infleqtion founder and chief science officer Dr. Dana Anderson to its 2026 Class of Fellows. Anderson was recognised for patented inventions, including a compact chamber design for trapping and…",
+   "url": "https://thequantuminsider.com/2026/12/11/infleqtion-founder-dana-anderson-national-academy-inventors/",
+   "date": "2026-12-11T15:04:32+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Study Offers Estimates on When Linked Quantum Processors Could Match a Single Machine",
+   "summary": "Insider Brief IonQ researchers estimate that 19 linked trapped-ion processors could complete certain quantum simulations as quickly as a single processor using the same underlying design. The modeled system had 418 logical qubits and matched the single…",
+   "url": "https://thequantuminsider.com/2026/12/11/study-offers-estimates-on-when-linked-quantum-processors-could-match-a-single-machine/",
+   "date": "2026-12-11T12:59:35+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "EigenOrbit Researchers Develop Tunable Measurement Protocol for Quantum Reservoir Computing",
+   "summary": "Insider Brief EigenOrbit researchers have introduced a tunable measurement protocol for online quantum reservoir computing that adjusts measurement back-action to improve how quantum reservoirs retain information. In simulations, the tilted-reset protocol at…",
+   "url": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
+   "date": "2026-12-11T12:51:03+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "SEALSQ Expects at Least $28.5 Million in FY2026 Revenue, Forecasts $50 Million for 2027",
+   "summary": "Insider Brief SEALSQ expects FY2026 revenue of at least $28.5 million, representing 56% growth over its audited FY2025 revenue of $18.3 million. The company forecasts FY2027 revenue of $45 million to $55 million, with a target of $50 million, excluding any…",
+   "url": "https://thequantuminsider.com/2026/12/11/sealsq-forecasts-56-percent-revenue-growth-fy2026/",
+   "date": "2026-12-11T12:05:16+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "QuiX Quantum Selected for EuroHPC Quantum Grand Challenge",
+   "summary": "Insider Brief QuiX Quantum has been selected for Phase 1 of the EuroHPC Joint Undertaking&#8217;s Quantum Grand Challenge, which aims to assess and support European quantum companies moving towards industrial-scale systems. The Dutch photonic quantum…",
+   "url": "https://thequantuminsider.com/2026/12/11/quix-quantum-eurohpc-quantum-grand-challenge/",
+   "date": "2026-12-11T11:52:47+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+   "summary": "Insider Brief IonQ and Honeywell Aerospace have signed a new memorandum of understanding (MoU) to advance quantum navigation technology for aircraft operating in GPS-denied environments. The collaboration builds on earlier work involving quantum inertial…",
+   "url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+   "date": "2026-12-11T11:18:35+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Google.org Provides $3 Million for Illinois Quantum and Technology Workforce Training",
+   "summary": "Insider Brief Google.org is providing $3 million over two years to support Illinois&#8217; Quantum Built in Illinois Talent (QBIT) initiative, which aims to reach more than 18,800 students, educators and workers. The statewide programme will expand education,…",
+   "url": "https://thequantuminsider.com/2026/12/11/google-org-3-million-illinois-quantum-technology-workforce-training/",
+   "date": "2026-12-11T11:11:31+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "NSF Launches $33 Million Quantum+X Research Challenge",
+   "summary": "Insider Brief The U.S. National Science Foundation (NSF) has launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to develop quantum algorithms and applications for practical use. The competition will focus on energy,…",
+   "url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+   "date": "2026-12-11T10:53:56+00:00"
+  },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
@@ -8,78 +160,6 @@
    "summary": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled…",
    "url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
    "date": "2026-12-11T09:09:49+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Universal Quantum Joins NEDO-Backed Advanced Packaging Project in Japan With Kyocera and AIST",
-   "summary": "UK-based Universal Quantum has joined Japan’s NEDO-backed Advanced Packaging Project, collaborating with Kyocera and AIST to develop cryogenic-compatible chip packaging for modular trapped-ion quantum computers. The company is also establishing a local team…",
-   "url": "https://quantumcomputingreport.com/universal-quantum-joins-nedo-backed-advanced-packaging-project-in-japan-with-kyocera-and-aist/",
-   "date": "2026-12-11T04:02:39+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "IBM Projects Nearly $5 Billion Annual Quantum Book of Business by 2030 and $30 Billion Revenue Potential Within a Decade",
-   "summary": "During its Quantum Day 2026 event, IBM projected nearly $5 billion in annual quantum book of business by 2030 and $30 billion in revenue potential within a decade. The company also highlighted a network of 350 clients, a daily execution rate of 1.5 billion…",
-   "url": "https://quantumcomputingreport.com/ibm-projects-nearly-5-billion-annual-quantum-book-of-business-by-2030-and-30-billion-revenue-potential-within-a-decade/",
-   "date": "2026-12-11T03:54:59+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Illinois and Google.org Launch $3 Million Quantum Built in Illinois Talent (QBIT) Workforce Initiative",
-   "summary": "The State of Illinois and Google.org launched the $3 million Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois EDC and CQE. The two-year statewide program aims to reach over 18,800 students, educators, and adult workers through…",
-   "url": "https://quantumcomputingreport.com/illinois-and-google-org-launch-3-million-quantum-built-in-illinois-talent-qbit-workforce-initiative/",
-   "date": "2026-12-11T03:32:24+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Quantum eMotion Lists eShield-Q Post-Quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace",
-   "summary": "Quantum eMotion has listed its eShield-Q post-quantum VPN Gateway on AWS Marketplace and Google Cloud Marketplace, with Azure to follow. The virtual appliance provides hybrid post-quantum IPsec VPN and firewall capabilities designed to protect multi-cloud…",
-   "url": "https://quantumcomputingreport.com/quantum-emotion-lists-eshield-q-post-quantum-vpn-gateway-on-aws-marketplace-and-google-cloud-marketplace/",
-   "date": "2026-12-11T02:33:30+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "IonQ and Honeywell Aerospace Expand Quantum Inertial Navigation Partnership for GPS-Denied Aviation and Defense Missions",
-   "summary": "IonQ and Honeywell Aerospace have expanded their partnership via an MOU to advance quantum inertial navigation systems for GPS-denied aviation and defense missions. Building on successful flight tests and the integration of IonQ's photonic technologies, the…",
-   "url": "https://quantumcomputingreport.com/ionq-and-honeywell-aerospace-expand-quantum-inertial-navigation-partnership-for-gps-denied-aviation-and-defense-missions/",
-   "date": "2026-12-11T02:09:30+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Tennessee Awards $43 Million Through QUBIT Program to Expand Statewide Quantum Networking and Computing Infrastructure",
-   "summary": "Tennessee has launched a statewide quantum initiative funded through TNECD’s QUBIT framework, establishing regional testbeds and fiber networks led by UTC, Tennessee Tech, ORNL, and MTSU. These hubs—partnering with utilities like EPB and MTE—are expanding…",
-   "url": "https://quantumcomputingreport.com/tennessee-awards-43-million-through-qubit-program-to-expand-statewide-quantum-networking-and-computing-infrastructure/",
-   "date": "2026-12-11T01:49:52+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership Under $360 Million Program Through 2029",
-   "summary": "PsiQuantum and GlobalFoundries have extended their silicon photonics partnership through a $360 million program spanning to 2029. Utilizing GlobalFoundries' 300mm facilities in New York, the agreement scales production of photonic and electronic integrated…",
-   "url": "https://quantumcomputingreport.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership-under-360-million-program-through-2029/",
-   "date": "2026-12-10T23:21:15+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Google Quantum AI and MIT Announce First Commercial On-Premises Quantum Computer Deployment at MIT’s Quantum Systems Laboratory",
-   "summary": "Google Quantum AI and MIT have agreed to deploy Google's first commercial on-premises superconducting quantum computer at MIT's new Quantum Systems Laboratory, with installation set for 2027 and operations in 2028. The shared-use facility will support…",
-   "url": "https://quantumcomputingreport.com/google-quantum-ai-and-mit-announce-first-commercial-on-premises-quantum-computer-deployment-at-mits-quantum-systems-laboratory/",
-   "date": "2026-12-10T23:05:40+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "U.S. National Science Foundation Launches $33 Million Quantum+X Grand Research Challenge With Eight Industry Partners",
-   "summary": "The U.S. National Science Foundation launched the $33 million Quantum+X Grand Research Challenge, a three-year prize competition to accelerate quantum algorithm development across energy, biotechnology, and financial services. Developed in partnership with…",
-   "url": "https://quantumcomputingreport.com/u-s-national-science-foundation-launches-33-million-quantumx-grand-research-challenge-with-eight-industry-partners/",
-   "date": "2026-12-10T22:27:37+00:00"
   },
   {
    "source": "arxiv",
@@ -210,38 +290,6 @@
    "date": "2026-12-10T17:41:36Z"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Classiq and ParityQC Complete First Phase of EUREKA Project on Connectivity-Aware Compilation",
-   "summary": "Insider Brief Classiq and ParityQC have completed the first phase of their EUREKA project, testing ParityQC&#8216;s connectivity-aware quantum Fourier transform (Twine QFT) within Classiq&#8216;s synthesis engine. In an eight-qubit benchmark on a 3 × 3 grid…",
-   "url": "https://thequantuminsider.com/2026/12/10/classiq-parityqc-connectivity-aware-quantum-compilation/",
-   "date": "2026-12-10T17:10:42+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
-   "summary": "Insider Brief Infleqtion and JPMorganChase used Infleqtion&#8216;s Sqale quantum computer to test whether 30 logical qubits could help group simulated home loans into mortgage pools that meet specified requirements. The experiment used nine simulated loans…",
-   "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
-   "date": "2026-12-10T17:04:17+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "New Protocol ‘Purifies’ Qubits to Preserve Fragile States",
-   "summary": "Insider Brief MIT researchers developed a protocol called quantum purity amplification that reduces noise in qubits without requiring detailed knowledge of the noise or the quantum state. The protocol combines multiple noisy copies of the same quantum state…",
-   "url": "https://thequantuminsider.com/2026/12/10/new-protocol-purifies-qubits-to-preserve-fragile-states/",
-   "date": "2026-12-10T15:58:34+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "IBM Projects Annual Revenue Potential of $30 Billion Within a Decade",
-   "summary": "Insider Brief IBM projects nearly $5 billion in annual quantum business by 2030 and says quantum could generate $30 billion in annual revenue within a decade. IBM plans to invest more than $10 billion in quantum computing over five years and says about 350…",
-   "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
-   "date": "2026-12-10T15:46:34+00:00"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Glutathione Reactivity of Covalent Warheads: Laying the Groundwork for Fault-Tolerant Quantum Computing in Drug Discovery",
@@ -250,60 +298,12 @@
    "date": "2026-12-10T14:35:54Z"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "How Quantum Companies Can Tap Europe’s Latest Round of Tech Financing",
-   "summary": "Insider Brief European quantum companies can seek equity or venture debt through financing routes backed by the European Investment Bank Group to help technology companies expand. The EQT-managed Scaleup Europe Fund typically invests €30 million to €300…",
-   "url": "https://thequantuminsider.com/2026/12/10/how-quantum-companies-can-tap-europes-latest-round-of-tech-financing/",
-   "date": "2026-12-10T14:31:28+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "EIB Group Approves Up to €300 Million for Scaleup Europe Fund",
-   "summary": "Insider Brief The European Investment Bank Group approved financing to help European technology companies expand, alongside investments in infrastructure and development projects in Europe and abroad. The group approved an investment in a European fund…",
-   "url": "https://thequantuminsider.com/2026/12/10/eib-group-approves-up-to-e300-million-for-scaleup-europe-fund/",
-   "date": "2026-12-10T13:57:16+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Universal Quantum Joins Japan’s Advanced Packaging Project",
-   "summary": "Insider Brief Universal Quantum has joined a Japan-backed Advanced Packaging Project with Kyocera Corporation and AIST&#8217;s G-QuAT to address engineering challenges in scaling quantum computing systems. Universal Quantum will provide quantum processing…",
-   "url": "https://thequantuminsider.com/2026/12/10/universal-quantum-japan-advanced-packaging-project/",
-   "date": "2026-12-10T13:00:00+00:00"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Beyond prepare-and-measure: Echo-mediated estimation of observable moments with fewer shots and suppressed noise-induced bias",
    "summary": "Extracting reliable observable estimates from quantum computers is central to using these devices productively for studying complex many-body and molecular systems. Even the seemingly optimal direct-measurement estimation (DME), i.e., measuring the prepared…",
    "url": "http://arxiv.org/abs/2612.16619v1",
    "date": "2026-12-10T12:06:08Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Phantom Photonics Develops Quantum Sensors for Underwater Detection",
-   "summary": "Insider Brief Ontario-based Phantom Photonics is developing quantum-enhanced photonic sensors designed to detect objects in challenging environments, with an initial focus on underwater imaging. The company&#8217;s sensors use light detection technology to…",
-   "url": "https://thequantuminsider.com/2026/12/10/phantom-photonics-quantum-sensors-underwater-detection/",
-   "date": "2026-12-10T11:25:27+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "SEALSQ and Texas Instruments Sign Long-Term Technology Agreements",
-   "summary": "Insider Brief SEALSQ has entered long-term purchase, licensing and development agreements with Texas Instruments through its wholly owned subsidiary, SEALSQ France SAS. Under the agreements, SEALSQ will license its technology to Texas Instruments and…",
-   "url": "https://thequantuminsider.com/2026/12/10/sealsq-texas-instruments-long-term-technology-agreements/",
-   "date": "2026-12-10T10:56:33+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Quantum Machines Launches Quanta Agentic AI System for Autonomous Quantum Processor Bring-Up and Calibration",
-   "summary": "Quantum Machines launched Quanta, an agentic AI system embedded in its quantum control stack designed to autonomously bring up and calibrate uncharacterized quantum processors without human intervention. Utilizing a three-tier closed-loop architecture and…",
-   "url": "https://quantumcomputingreport.com/quantum-machines-launches-quanta-agentic-ai-system-for-autonomous-quantum-processor-bring-up-and-calibration/",
-   "date": "2026-12-10T05:37:36+00:00"
   },
   {
    "source": "arxiv-bio",
