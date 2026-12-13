@@ -1,85 +1,85 @@
 {
- "updated": "2026-12-12T11:42:30+00:00",
+ "updated": "2026-12-13T09:26:13+00:00",
  "items": [
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "University of Stuttgart Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant for Circular Rydberg Atom Traps and Quantum Simulation",
-   "summary": "The University of Stuttgart's 5th Physics Institute has received a €2 million ERC Consolidator Grant for the MiCRO project. Led by Florian Meinert, the five-year research will use optical tweezers and circular Rydberg atoms to engineer electron-induced atom…",
-   "url": "https://quantumcomputingreport.com/university-of-stuttgart-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-for-circular-rydberg-atom-traps-and-quantum-simulation/",
-   "date": "2026-12-12T07:18:25+00:00"
+   "title": "Maybell Quantum and SDT Sign Distribution and System Integration Agreement for Korea, Japan, Malaysia, and Taiwan",
+   "summary": "Maybell Quantum has partnered with South Korean firm SDT Inc. for the exclusive distribution and system integration of its dilution refrigerators in South Korea, alongside regional distribution across Japan, Malaysia, and Taiwan. Under the agreement, SDT will…",
+   "url": "https://quantumcomputingreport.com/maybell-quantum-and-sdt-sign-distribution-and-system-integration-agreement-for-korea-japan-malaysia-and-taiwan/",
+   "date": "2026-12-13T03:26:31+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "CNRS Physics Laboratories Awarded Two ERC Consolidator Grants for Chiral Spin-Photon Interfaces and Quantum Matter Dynamics",
-   "summary": "Two researchers from CNRS Physics-affiliated laboratories received prestigious 2026 ERC Consolidator Grants of up to €2 million each over five years. The funding supports the CONTROL project at LNCMI, focusing on chiral spin-photon interfaces in magnetic…",
-   "url": "https://quantumcomputingreport.com/cnrs-physics-laboratories-awarded-two-erc-consolidator-grants-for-chiral-spin-photon-interfaces-and-quantum-matter-dynamics/",
-   "date": "2026-12-12T06:47:51+00:00"
+   "title": "RhymeQ Joins QuEra Quantum Alliance to Develop Circuit-Free Workflows for Fault-Tolerant Neutral-Atom Hardware",
+   "summary": "RhymeQ has joined the QuEra Quantum Alliance to develop circuit-free software workflows for QuEra's upcoming fault-tolerant neutral-atom system, Libra, launching on Amazon Braket in 2028. Using the Rhyme Python abstraction layer, the partnership aims to…",
+   "url": "https://quantumcomputingreport.com/rhymeq-joins-quera-quantum-alliance-to-develop-circuit-free-workflows-for-fault-tolerant-neutral-atom-hardware/",
+   "date": "2026-12-13T03:01:03+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "SISSA Awarded €2 Million ($2.16 Million USD) ERC Consolidator Grant to Develop Quantum Monte Carlo Algorithms and AI Foundation Models",
-   "summary": "SISSA has received a €2 million ERC Consolidator Grant for its five-year QuFoMc project, starting in the second half of 2027. The research will focus on redesigning Quantum Monte Carlo algorithms for quantum hardware and developing AI foundation models to…",
-   "url": "https://quantumcomputingreport.com/sissa-awarded-e2-million-2-16-million-usd-erc-consolidator-grant-to-develop-quantum-monte-carlo-algorithms-and-ai-foundation-models/",
-   "date": "2026-12-12T06:38:07+00:00"
+   "title": "Classiq and Inserimex Partner With Vietnam Government and Academic Institutions on National Quantum Program",
+   "summary": "Classiq and Inserimex have partnered to support Vietnam's national quantum technology program by aligning quantum software infrastructure with strategic priorities. The collaboration will expand local quantum talent, provide access to advanced hardware…",
+   "url": "https://quantumcomputingreport.com/classiq-and-inserimex-partner-with-vietnam-government-and-academic-institutions-on-national-quantum-program/",
+   "date": "2026-12-13T02:44:24+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "University of Padua Awarded €3.33 Million ($3.6 Million USD) ERC Consolidator Grant to Build a 100-Ion Quantum Simulator",
-   "summary": "The University of Padua has received a €3.33 million ERC Consolidator Grant to fund the QuViBe project. Led by a relocating physicist, the five-year initiative will build a 100-ion quantum simulator to study complex molecular energy and charge transfer. The…",
-   "url": "https://quantumcomputingreport.com/university-of-padua-awarded-e3-33-million-3-6-million-usd-erc-consolidator-grant-to-build-a-100-ion-quantum-simulator/",
-   "date": "2026-12-12T06:22:59+00:00"
+   "title": "Classiq and ParityQC Cut Quantum Fourier Transform Circuit Depth by 62% in Connectivity-Aware Compilation Benchmark",
+   "summary": "Classiq and ParityQC integrated ParityQC’s Twine architecture into Classiq’s quantum synthesis engine, reducing 8-qubit QFT circuit depth by 62% and two-qubit gates by 17% on a nearest-neighbor grid. Developed under a Germany-Israel EUREKA research project,…",
+   "url": "https://quantumcomputingreport.com/classiq-and-parityqc-cut-quantum-fourier-transform-circuit-depth-by-62-in-connectivity-aware-compilation-benchmark/",
+   "date": "2026-12-13T02:13:32+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "University of Oxford Receives ERC Consolidator Grant to Study Macroscopic Quantum Entanglement and Classical Simulatability",
-   "summary": "A University of Oxford physicist has received a five-year ERC Consolidator Grant for the QUEPASA project. The research will investigate the boundary where large-scale quantum entanglement persists in many-body systems versus where classical simulation remains…",
-   "url": "https://quantumcomputingreport.com/university-of-oxford-receives-erc-consolidator-grant-to-study-macroscopic-quantum-entanglement-and-classical-simulatability/",
-   "date": "2026-12-12T05:54:50+00:00"
+   "title": "Classiq Generalizes Integration Amplitude Loading as a Reusable Primitive for Quantum Monte Carlo in Finance",
+   "summary": "Classiq has introduced a generalized Integration Amplitude Loading (IAL) primitive that cuts payoff T-depth by roughly 50× for quantum Monte Carlo workloads. Presented at ICAIF 2026, the technique optimizes Quantum Amplitude Estimation for finance, improving…",
+   "url": "https://quantumcomputingreport.com/classiq-generalizes-integration-amplitude-loading-as-a-reusable-primitive-for-quantum-monte-carlo-in-finance/",
+   "date": "2026-12-13T01:57:24+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "University of Cambridge Awarded Two ERC Grants for Three-Node Quantum Repeater Network and Diamond Spin Simulation",
-   "summary": "Researchers at the University of Cambridge’s Cavendish Laboratory have secured two ERC grants totaling up to €4.5 million under the Horizon Europe programme. The REPEATER project will develop a three-node solid-state quantum network using semiconductor…",
-   "url": "https://quantumcomputingreport.com/university-of-cambridge-awarded-two-erc-grants-for-three-node-quantum-repeater-network-and-diamond-spin-simulation/",
-   "date": "2026-12-12T05:42:39+00:00"
+   "title": "JPMorganChase and Infleqtion Test 30 Logical Qubits on a Mortgage Pooling Problem",
+   "summary": "JPMorganChase and Infleqtion successfully tested a 30-logical-qubit IQP circuit on a neutral-atom processor to solve a residential mortgage pooling problem. Using a train-classical, deploy-quantum workflow with error mitigation, the experiment achieved strong…",
+   "url": "https://quantumcomputingreport.com/jpmorganchase-and-infleqtion-test-30-logical-qubits-on-a-mortgage-pooling-problem/",
+   "date": "2026-12-13T01:36:46+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "University of Innsbruck Wins €3 Million ($3.2 Million USD) ERC Grant for Three-Node Neutral-Atom Quantum Network Following OTTER System Inauguration",
-   "summary": "The University of Innsbruck received a €3 million ERC Consolidator Grant for its QN-AACA project to develop a three-node neutral-atom quantum network. This initiative integrates optical-tweezer arrays with nanophotonic resonators, complementing the…",
-   "url": "https://quantumcomputingreport.com/university-of-innsbruck-wins-e3-million-3-2-million-usd-erc-grant-for-three-node-neutral-atom-quantum-network-following-otter-system-inauguration/",
-   "date": "2026-12-12T05:17:26+00:00"
+   "title": "Qblox Reports 6.1 Microsecond GPU Round-Trip Latency With NVIDIA NVQLink and DGX Spark",
+   "summary": "Qblox reported a 6.1-microsecond median round-trip latency between its Qblox Cluster quantum control system and an NVIDIA DGX Spark supercomputer using NVIDIA NVQLink. The benchmark evaluates four CUDA-Q Realtime execution modes, establishing critical timing…",
+   "url": "https://quantumcomputingreport.com/qblox-reports-6-1-microsecond-gpu-round-trip-latency-with-nvidia-nvqlink-and-dgx-spark/",
+   "date": "2026-12-13T00:48:21+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "QuTech and TU Delft Researchers Awarded Two Five-Year ERC Consolidator Grants for Quantum Hardware Architectures",
-   "summary": "Researchers at QuTech and TU Delft have received two five-year ERC Consolidator Grants totaling up to €4 million. The ManyDoRes project will investigate collective light-matter phenomena using germanium quantum dots, while the ECO-LINQ project will develop…",
-   "url": "https://quantumcomputingreport.com/qutech-and-tu-delft-researchers-awarded-two-five-year-erc-consolidator-grants-for-quantum-hardware-architectures/",
-   "date": "2026-12-12T04:40:30+00:00"
+   "title": "Qblox and AMD Demonstrate Direct-to-Memory Quantum Feedback Loop With Vendor-Neutral Runtime",
+   "summary": "Qblox and AMD have demonstrated a direct-to-memory quantum feedback architecture that bypasses host software to connect control electronics directly to AMD CPUs, GPUs, and adaptive SoCs. The system achieves microsecond-level round-trip latencies, enabling…",
+   "url": "https://quantumcomputingreport.com/qblox-and-amd-demonstrate-direct-to-memory-quantum-feedback-loop-with-vendor-neutral-runtime/",
+   "date": "2026-12-13T00:39:53+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "QuTech Demonstrates Shared-Control Spin Shuttling and Inter-Register Entanglement in Germanium",
-   "summary": "QuTech researchers demonstrated a shared-control germanium quantum shuttling link that transports hole-spin qubits across separate registers using only four control lines. The system achieved a 1.4-micrometer transfer in about 105 nanoseconds while preserving…",
-   "url": "https://quantumcomputingreport.com/qutech-demonstrates-shared-control-spin-shuttling-and-inter-register-entanglement-in-germanium/",
-   "date": "2026-12-12T03:18:21+00:00"
+   "title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
+   "summary": "The Dutch Research Council and Holland High Tech are investing over €15.5 million in eight consortia to advance quantum technology and semiconductor integration. The funding supports projects led by institutions like TU Delft and the University of Amsterdam,…",
+   "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
+   "date": "2026-12-13T00:27:45+00:00"
   },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "Princeton Researchers Replace Aluminum Oxide With Silicon Dioxide in Superconducting Josephson Junctions, Reaching 3.4 ms Lifetimes",
-   "summary": "Researchers at Princeton have developed superconducting transmon qubits using silicon dioxide instead of aluminum oxide for Josephson junction barriers. This innovation yields 30 times lower surface dielectric loss and significantly reduced two-level system…",
-   "url": "https://quantumcomputingreport.com/princeton-researchers-replace-aluminum-oxide-with-silicon-dioxide-in-superconducting-josephson-junctions-reaching-3-4-ms-lifetimes/",
-   "date": "2026-12-12T01:59:37+00:00"
+   "title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors",
+   "summary": "Researchers in Munich have successfully coupled an optical tweezer array of rubidium-87 atoms with an optical cavity and interacting Rydberg states in a single apparatus. By using a shielded titanium mount to suppress stray electric fields, the platform…",
+   "url": "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/",
+   "date": "2026-12-12T22:51:05+00:00"
   },
   {
    "source": "tqi",
