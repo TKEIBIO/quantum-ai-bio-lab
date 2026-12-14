@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-13T09:26:13+00:00",
+ "updated": "2026-12-14T09:50:28+00:00",
  "items": [
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "U.S. Restricts Exports of Critical Quantum Computing Technologies",
+   "summary": "Insider Brief The U.S. Department of Commerce is imposing worldwide export licensing requirements on several technologies used to develop advanced quantum computers and semiconductors. The restrictions cover large-scale helium refrigeration systems,…",
+   "url": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/",
+   "date": "2026-12-14T08:11:22+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Egypt Releases National Quantum Technology Strategy (2027–2030) Across 13 Initiatives and Five Strategic Pillars",
+   "summary": "Egypt’s Ministry of Communications and Information Technology has released its National Quantum Technology Strategy (2027–2030), establishing five pillars and 13 initiatives to advance shared infrastructure, workforce development, and applied pilots. The…",
+   "url": "https://quantumcomputingreport.com/egypt-releases-national-quantum-technology-strategy-2027-2030-across-13-initiatives-and-five-strategic-pillars/",
+   "date": "2026-12-13T04:26:22+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Researchers Reproduce Google’s 65-Qubit Quantum Echoes Benchmark on a Standard CPU Using Coherent-Core Simulation",
+   "summary": "Researchers have developed Coherent-Core Simulation (CCS), a classical framework that reproduces Google's 65-qubit quantum echoes benchmarks in minutes on standard CPUs. By tracking only a subset of highly correlated qubits, CCS achieves massive runtime…",
+   "url": "https://quantumcomputingreport.com/researchers-reproduce-googles-65-qubit-quantum-echoes-benchmark-on-a-standard-cpu-using-coherent-core-simulation/",
+   "date": "2026-12-13T04:26:13+00:00"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -66,28 +90,132 @@
    "date": "2026-12-13T00:39:53+00:00"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "NWO and Holland High Tech Commit Over €15.5 Million ($16.7 Million USD) Across Seven Quantum and Semiconductor Projects",
-   "summary": "The Dutch Research Council and Holland High Tech are investing over €15.5 million in eight consortia to advance quantum technology and semiconductor integration. The funding supports projects led by institutions like TU Delft and the University of Amsterdam,…",
-   "url": "https://quantumcomputingreport.com/nwo-and-holland-high-tech-commit-over-e15-5-million-16-7-million-usd-across-seven-quantum-and-semiconductor-projects/",
-   "date": "2026-12-13T00:27:45+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Munich Quantum Researchers Realize Cavity-Coupled Rydberg Atom Array for Modular Quantum Processors",
-   "summary": "Researchers in Munich have successfully coupled an optical tweezer array of rubidium-87 atoms with an optical cavity and interacting Rydberg states in a single apparatus. By using a shielded titanium mount to suppress stray electric fields, the platform…",
-   "url": "https://quantumcomputingreport.com/munich-quantum-researchers-realize-cavity-coupled-rydberg-atom-array-for-modular-quantum-processors/",
-   "date": "2026-12-12T22:51:05+00:00"
-  },
-  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "Alice & Bob Selected for Phase 2 of France’s PROQCIMA Programme",
    "summary": "Insider Brief Alice &#38; Bob has been selected to join Phase 2 of PROQCIMA, France&#8217;s national programme to develop a sovereign fault-tolerant quantum computer. The company is one of three candidates advancing to the programme&#8217;s competition phase,…",
    "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima/",
    "date": "2026-12-11T19:30:52+00:00"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Multifractality meets Quantum Designs",
+   "summary": "Ensembles of random states that reproduce the first $k$ moments of the Haar measure, known as quantum state $k$-designs, are a central resource in quantum information and a hallmark of ergodicity. In this work, we ask whether multifractal (MF) states can be…",
+   "url": "http://arxiv.org/abs/2612.19025v1",
+   "date": "2026-12-11T18:58:08Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Optimal bounds on permutation-invariant quantum error-correcting codes",
+   "summary": "We prove an optimal scaling law for the minimum blocklength of permutation-invariant (PI) quantum codes. For PI codes which encode a logical system of dimension $K$ into qudits of local dimension $q$ and correct $t$ deletions, we derive a lower bound on the…",
+   "url": "http://arxiv.org/abs/2612.19024v1",
+   "date": "2026-12-11T18:57:56Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Chiral Pinning: Nonmixing Dynamics from Many-Body Zero Modes",
+   "summary": "We establish a new framework for nonergodic quantum dynamics: many-body chiral pinning. We motivate two organizing principles behind this phenomenon: (P1) the presence of zero modes protected by chiral symmetries and (P2) the emergence of structured mobility…",
+   "url": "http://arxiv.org/abs/2612.19000v1",
+   "date": "2026-12-11T18:50:21Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Additive Combinatorics and Quantum Information Theory",
+   "summary": "In recent years, deep connections have emerged between quantum information theory and additive combinatorics, yielding new algorithms and mathematical insights in both fields. We survey these bidirectional connections, highlighting the interplay of structural…",
+   "url": "http://arxiv.org/abs/2612.18993v1",
+   "date": "2026-12-11T18:48:05Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Fidelity estimation of $T$-gate networks with stabilizer operations",
+   "summary": "In fault-tolerant architectures based on injected magic states, non-Clifford $T$ gates can dominate resource costs and logical errors, and their errors may be coherent, correlated between uses, and carried from one use to the next by a quantum memory. In this…",
+   "url": "http://arxiv.org/abs/2612.18989v1",
+   "date": "2026-12-11T18:44:29Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum Correlations Beyond Entanglement Generated in a Raman-Driven Quantum Beat Laser",
+   "summary": "Entanglement and quantum discord characterize distinct forms of quantum correlations that serve as resources in various quantum information processing protocols. In this work, we investigate their dynamics in a Raman-driven quantum beat laser with initially…",
+   "url": "http://arxiv.org/abs/2612.18977v1",
+   "date": "2026-12-11T18:34:04Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Universal logic with the toric code",
+   "summary": "In this work, we introduce a novel technique we call cylindrisation to decouple the two logical qubits of the toric code during syndrome extraction, and present a unified framework for addressable logic with the toric code. We report numerical simulations of…",
+   "url": "http://arxiv.org/abs/2612.18976v1",
+   "date": "2026-12-11T18:33:21Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Photon-number fluctuations and exact capacity corrections for quantum optical communication",
+   "summary": "Quantum optical channel capacities allow for arbitrarily long transmissions and require reliable decoding, whereas practical links use finite blocks and tolerate a specified decoding error. The average energy constraint conventionally used in…",
+   "url": "http://arxiv.org/abs/2612.18969v1",
+   "date": "2026-12-11T18:31:35Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum selection of classical attractors",
+   "summary": "Multistable quantum systems with identical phase-space drift and diffusion can select different stationary states, even in the semiclassical limit. We demonstrate this for two driven Kerr resonators, one coupled to vacuum and the other to a thermal reservoir,…",
+   "url": "http://arxiv.org/abs/2612.18913v1",
+   "date": "2026-12-11T17:50:48Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Experimental Demonstration of Long-Distance Air-to-Ground Photon-Ion Interaction",
+   "summary": "The realization of long-distance quantum networks poses one of the main challenges in establishing a global quantum internet. In recent years, there has been a focus on using satellites or other high-altitude platforms and free-space optical links to overcome…",
+   "url": "http://arxiv.org/abs/2612.18912v1",
+   "date": "2026-12-11T17:50:17Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "AI-enhanced sampling efficiency in sample-based quantum diagonalization for Hamiltonian simulations demonstrated on a large-scale molecule dataset",
+   "summary": "Strongly correlated molecules, such as transition-metal complexes, remain a core challenge for computational chemistry, often pushing classical electronic-structure methods beyond their practical limits. Quantum-centric supercomputing approaches such as…",
+   "url": "http://arxiv.org/abs/2612.18880v1",
+   "date": "2026-12-11T17:27:59Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "How special is magic in particle scattering?",
+   "summary": "Various recent works have examined whether the extremisation of quantum information (QI) measures in particle scattering can inform the structure of fundamental physics theories. In this paper, we investigate how such principles can arise, using a toy model…",
+   "url": "http://arxiv.org/abs/2612.18834v1",
+   "date": "2026-12-11T17:02:04Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A Size-precision Admissibility Criterion for Quantum Advantage in Quantum Linear Solvers",
+   "summary": "Quantum advantage for linear solvers is usually argued from query complexity, but the decisive quantities lie elsewhere. The quantum cost factorizes into shots, queries, and gates per query, and the shots, which read out the state, are not algorithmic. We…",
+   "url": "http://arxiv.org/abs/2612.18831v1",
+   "date": "2026-12-11T17:01:25Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A diffusion model based on quantum-channel corruption: Application to oral cancer images",
+   "summary": "Severe data scarcity and high morphological heterogeneity hinder the training of deep learning models for medical imaging. Standard diffusion models rely almost exclusively on additive Gaussian noise; we investigate whether quantum noise, traditionally viewed…",
+   "url": "http://arxiv.org/abs/2612.18757v1",
+   "date": "2026-12-11T16:14:49Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Postprocessing of Trojan-Horse Back-Reflections in High-Dimensional Time-Bin Quantum Key Distribution",
+   "summary": "High-dimensional quantum states are a promising resource for quantum key distribution (QKD), offering increased secure key rates and reliable low error rates in telecom networks when encoding in the temporal degree-of-freedom. While the practical security of…",
+   "url": "http://arxiv.org/abs/2612.18752v1",
+   "date": "2026-12-11T16:10:38Z"
   },
   {
    "source": "tqi",
@@ -112,6 +240,14 @@
    "summary": "Insider Brief EigenOrbit researchers have introduced a tunable measurement protocol for online quantum reservoir computing that adjusts measurement back-action to improve how quantum reservoirs retain information. In simulations, the tilted-reset protocol at…",
    "url": "https://thequantuminsider.com/2026/12/11/eigenorbit-tunable-measurement-protocol-quantum-reservoir-computing/",
    "date": "2026-12-11T12:51:03+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Squeezed vacuum enabled Coherent anti-Stokes Raman Spectroscopy",
+   "summary": "Optical sensing of biological samples is constrained by low damage thresholds, which limit the usable input power and leave the signal-to-noise ratio ultimately bounded by shot noise. Coherent anti-Stokes Raman spectroscopy (CARS) enables rapid, label-free…",
+   "url": "http://arxiv.org/abs/2612.18444v1",
+   "date": "2026-12-11T12:47:43Z"
   },
   {
    "source": "tqi",
@@ -154,132 +290,12 @@
    "date": "2026-12-11T10:53:56+00:00"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "That’s Hot (And Mobile): Magnetic Dopants Help Hot Electrons Travel Farther in Quantum Dot Solids",
-   "summary": "Insider Brief Los Alamos National Laboratory researchers used manganese-doped quantum dots to transport high-energy electrons up to about 0.15 millimeters at room temperature. Magnetic interactions with manganese ions repeatedly re-energized partially cooled…",
-   "url": "https://thequantuminsider.com/2026/12/11/thats-hot-and-mobile-magnetic-dopants-help-hot-electrons-travel-farther-in-quantum-dot-solids/",
-   "date": "2026-12-11T09:09:49+00:00"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
-   "summary": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This…",
-   "url": "http://arxiv.org/abs/2612.17341v1",
-   "date": "2026-12-10T18:59:51Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum dynamics of repeated Gutzwiller projection",
-   "summary": "Local occupancy constraints play a central role in strongly correlated electron systems, where they are conventionally enforced energetically by interactions. Here we introduce a Floquet circuit of spinful fermions in which the same constraint is enforced by…",
-   "url": "http://arxiv.org/abs/2612.17337v1",
-   "date": "2026-12-10T18:59:38Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "An efficient quantum Fourier transform over the symmetric group",
-   "summary": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using…",
-   "url": "http://arxiv.org/abs/2612.17325v1",
-   "date": "2026-12-10T18:58:45Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Optimal Verification of Graph States with Minimal Measurement Settings",
-   "summary": "Efficient verification of graph states is crucial for quantum computation and networks. Two key figures of merit in verification are the number of copies and the number of measurement settings. The former scales inversely with the spectral gap, which cannot…",
-   "url": "http://arxiv.org/abs/2612.17315v1",
-   "date": "2026-12-10T18:56:55Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Three-dimensional coherent transport of neutral-atom qubit arrays",
-   "summary": "The ability to physically move qubits while preserving their quantum states is a defining feature of neutral-atom quantum processors, enabling dynamically reconfigurable quantum interactions and circuits. Yet coherent transport has so far been confined to a…",
-   "url": "http://arxiv.org/abs/2612.17313v1",
-   "date": "2026-12-10T18:56:29Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Coherent-core simulation for quantum dynamics",
-   "summary": "The correlations generated during the evolution of a quantum system need not be equally important for all quantities of physical interest. Motivated by this observation, we introduce a general framework for simulating quantum dynamics called coherent-core…",
-   "url": "http://arxiv.org/abs/2612.17309v1",
-   "date": "2026-12-10T18:55:26Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Universal local decoders for confined quantum LDPC codes",
-   "summary": "The landscape of qLDPC decoding suffers from a gap between the empirical success of code-generic algorithms and the largely code-specific nature of existing theoretical guarantees. To address this, we develop a universal \\emph{local inference} decoder,…",
-   "url": "http://arxiv.org/abs/2612.17305v1",
-   "date": "2026-12-10T18:54:26Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "High-rate Quantum LDPC codes on a near-term shuttling spin-qubit processor under correlated noise",
-   "summary": "High-rate quantum low-density parity-check (qLDPC) codes can reduce the spacetime overhead of large-scale fault-tolerant quantum computing compared with surface codes, but their nonlocal checks are difficult to realize in planar spin-qubit arrays. We develop…",
-   "url": "http://arxiv.org/abs/2612.17296v1",
-   "date": "2026-12-10T18:51:29Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Provably stable quantum thermal phases of matter",
-   "summary": "We prove the stability of ground-state order to both nonzero temperature and arbitrary weak local Hamiltonian perturbations for a class of quantum stabilizer Hamiltonians that includes the four-dimensional toric code and certain quantum LDPC codes. We…",
-   "url": "http://arxiv.org/abs/2612.17294v1",
-   "date": "2026-12-10T18:50:59Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Edge-mediated quantum state transfer in Su-Schrieffer-Heeger chains: Resonance, scalability, and disorder compensation",
-   "summary": "We investigate autonomous quantum state transfer between two external qubits coupled to a finite Su-Schrieffer-Heeger channel. From the exact finite-size spectrum, we derive an effective four-state Hamiltonian and establish conditions for perfect and pretty…",
-   "url": "http://arxiv.org/abs/2612.17290v1",
-   "date": "2026-12-10T18:49:32Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Sampling Pauli-Propagated Operators with Neural Quantum States: Real-Time Correlations and Excitation Spectra of 2D Quantum Magnets",
-   "summary": "The excitation spectrum of a quantum magnet, which neutron scattering measures, follows from its real-time ground-state spin correlations. Computing these correlations in 2D is hard because it requires both an accurate correlated ground state and its time…",
-   "url": "http://arxiv.org/abs/2612.17286v1",
-   "date": "2026-12-10T18:47:06Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Coherent-core simulation of out-of-time-order correlators",
-   "summary": "Here we use our recently introduced coherent-core simulation (CCS) framework to calculate first- and second-order out-of-time-order correlators (OTOCs) for the two-dimensional quantum circuits implemented on Google's Willow quantum processor [Nature 646, 825…",
-   "url": "http://arxiv.org/abs/2612.17283v1",
-   "date": "2026-12-10T18:46:24Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Neural Wavefunctions in Quantum Field Theory II: Spontaneous Symmetry Breaking",
-   "summary": "We use Variational Monte Carlo with Neural Quantum States (NQS) to study real scalar $φ^4$ theory in $1+1$ dimensions with a lattice regulator and take its continuum limit. In the continuum limit, divergent short-wavelength contributions to the energy eclipse…",
-   "url": "http://arxiv.org/abs/2612.17273v1",
-   "date": "2026-12-10T18:42:11Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Parallel escape of cultivated magic states into quantum LDPC codes",
-   "summary": "Magic state cultivation offers a low-overhead approach to high-fidelity $T$ states, yet prior protocols target single-logical-qubit topological codes. Meanwhile, recent advances in quantum low-density parity-check (qLDPC) codes promise substantial reductions…",
-   "url": "http://arxiv.org/abs/2612.17257v1",
-   "date": "2026-12-10T18:33:09Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Masking of quantum channels in arbitrary dimension",
-   "summary": "Recently, Honeycutt \\emph{et al.} [Phys. Rev. A \\textbf{113}, 042457 (2026)] have extended the concept of quantum state masking to the channel level. They obtained the necessary and sufficient condition for masking a qubit channel with the identity channel:…",
-   "url": "http://arxiv.org/abs/2612.17255v1",
-   "date": "2026-12-10T18:32:07Z"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Logical Encoding, Error Mitigation, and Optimization in Variational Eigensolvers: A Two-Qubit H$_2$ Case Study of the NISQ-to-Early-Fault-Tolerant Transition",
+   "summary": "Moving variational quantum algorithms from noisy intermediate-scale quantum (NISQ) hardware to early fault-tolerant devices changes both how a circuit executes and how its parameters are optimized. We separate these two effects for the variational quantum…",
+   "url": "http://arxiv.org/abs/2612.17841v1",
+   "date": "2026-12-11T01:33:15Z"
   },
   {
    "source": "arxiv-bio",
@@ -384,22 +400,6 @@
    "summary": "Clinical trial outcomes depend on complex relationships among patient characteristics, molecular markers, and treatment-related factors. Identifying these relationships can provide important insights into why some patients respond favorably to treatment while…",
    "url": "http://arxiv.org/abs/2612.10469v3",
    "date": "2026-12-07T07:01:14Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Infrared-visible quantum control scheme for identifying multimode vibronic effects",
-   "summary": "Excitonic states in molecular systems couple to highly structured vibrational environments beyond the weak-coupling regime. Nonperturbative simulations of electronic-vibrational (vibronic) dynamics have revealed that excitonic transitions are influenced not…",
-   "url": "http://arxiv.org/abs/2612.10116v1",
-   "date": "2026-12-06T23:48:17Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Bright chiral high harmonics in molecular enantiomers driven by focused vector beams",
-   "summary": "Synthetic chiral light (SCL) can drive highly enantiosensitive high-harmonic generation responses in randomly oriented chiral molecules through purely electric-dipole interactions. However, its experimental detection remains elusive, as the most…",
-   "url": "http://arxiv.org/abs/2612.09919v1",
-   "date": "2026-12-06T17:58:22Z"
   }
  ]
 }
