@@ -1,29 +1,85 @@
 {
- "updated": "2026-12-16T09:42:04+00:00",
+ "updated": "2026-12-17T02:02:05+00:00",
  "items": [
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
-   "title": "Sparrow Quantum to Lead New Photonic Quantum Test Centre",
-   "summary": "Insider Brief Sparrow Quantum will lead a consortium establishing OPTIC Copenhagen, a shared centre for testing and integrating photonic quantum components. The project has a total budget of DKK 79.75 million (€10.7 million), including DKK 38.9 million (€5.2…",
-   "url": "https://thequantuminsider.com/2026/12/16/denmark-photonic-quantum-test-centre-copenhagen/",
-   "date": "2026-12-16T09:26:38+00:00"
+   "title": "Mesa Quantum Receives $2.1 Million Award to Develop Quantum-Optimised VCSELs",
+   "summary": "Insider Brief Mesa Quantum has received a $2.1 million Direct-to-Phase-II SBIR award from the Office of the Under Secretary of War for Research &#38; Engineering to develop quantum-optimised VCSELs. The 30-month programme will cover the design, fabrication,…",
+   "url": "https://thequantuminsider.com/2026/12/16/mesa-quantum-2-1-million-award-quantum-optimised-vcsels/",
+   "date": "2026-12-16T17:27:21+00:00"
   },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
-   "title": "Study: Companies Struggle to Identify Cryptographic Assets",
-   "summary": "Insider&#8217;s Brief A study of 20 security professionals and managers in eight countries found that about half lacked a clear picture of their organizations’ cryptographic assets, complicating the transition to post-quantum cryptography. Management support,…",
-   "url": "https://thequantuminsider.com/2026/12/16/study-companies-struggle-to-identify-cryptographic-assets/",
-   "date": "2026-12-16T09:04:00+00:00"
+   "title": "BTQ and DAOU DATA Sign Term Sheet for MIMIQ Distribution in South Korea",
+   "summary": "Insider Brief BTQ Technologies has signed a binding term sheet with South Korea&#8217;s DAOU DATA for exclusive distribution of its MIMIQ quantum emulation platform and a proposed joint venture in Seoul. The agreement includes minimum financial commitments to…",
+   "url": "https://thequantuminsider.com/2026/12/16/btq-daou-data-term-sheet-mimiq-distribution-south-korea/",
+   "date": "2026-12-16T13:33:28+00:00"
   },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
-   "title": "eleQtron establishes Scientific Advisory Board to Advance Scalable Quantum Computing",
-   "summary": "Insider Brief eleQtron has established a Scientific Advisory Board comprising three experts in quantum information science, trapped-ion computing, quantum benchmarking and error correction. The board will advise the company on scalable quantum architectures,…",
-   "url": "https://thequantuminsider.com/2026/12/16/eleqtron-appoints-three-experts-scientific-advisory-board/",
-   "date": "2026-12-16T08:00:00+00:00"
+   "title": "SEALSQ Agrees to $150 Million Registered Direct Offering",
+   "summary": "Insider Brief SEALSQ has entered into an agreement with institutional investors for a $150 million registered direct offering of ordinary shares or pre-funded warrants. The offering covers 50 million securities at $3 per share, while existing Class D Warrants…",
+   "url": "https://thequantuminsider.com/2026/12/16/sealsq-announces-150-million-registered-direct-offering/",
+   "date": "2026-12-16T13:26:02+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
+   "summary": "Insider Brief Xanadu has released PennyLane 2.0 in open beta, adding updated tools for quantum resource estimation, compilation and the development of fault-tolerant quantum programs. The company says PennyLane 2.0 can compile substantially larger quantum…",
+   "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+   "date": "2026-12-16T13:19:28+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
+   "summary": "Insider Brief QuantumCT has purchased a D-Wave gate-model quantum computer for $15 million, becoming the company&#8217;s first customer for its gate-model systems. D-Wave has completed its first 17-qubit gate-model system, which is now operational and…",
+   "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+   "date": "2026-12-16T13:14:07+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "SemiQon Secures Exclusive Rights to VTT’s Chip-Scale Cooling Technology",
+   "summary": "Insider Brief SemiQon has secured exclusive commercialisation rights to VTT&#8217;s patented solid-state, chip-scale electrical cooling technology and related know-how. The technology generates cooling directly at the chip using electrical methods, with the…",
+   "url": "https://thequantuminsider.com/2026/12/16/semiqon-exclusive-rights-vtt-chip-scale-cooling-technology/",
+   "date": "2026-12-16T13:07:08+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
+   "summary": "Insider Brief QphoX raised €25 million ($29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund to advance optical interconnects for distributed quantum computing. The company’s quantum transducer converts microwave photons…",
+   "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
+   "date": "2026-12-16T13:05:00+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "MemStera Raises €2.5 Million to Build Photonic Memory Technology",
+   "summary": "Insider Brief Dutch startup MemStera raised €2.5 million in pre-seed funding led by Positron Ventures to advance its photonic memory technology for AI and high-performance computing toward a pilot planned for late 2027. The technology uses light to read and…",
+   "url": "https://thequantuminsider.com/2026/12/16/memstera-raises-e2-5-million-to-build-photonic-memory-technology/",
+   "date": "2026-12-16T12:55:19+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "SQC Partners with Maybell Quantum on Cryogenic Cooling Infrastructure",
+   "summary": "Insider Brief Silicon Quantum Computing (SQC) has partnered with Maybell Quantum to deploy its ColdCloud cryogenic cooling platform at SQC&#8217;s Sydney facility in 2027. The system will provide centralised cryogenic cooling power distributed across…",
+   "url": "https://thequantuminsider.com/2026/12/16/sqc-maybell-quantum-cryogenic-cooling-infrastructure/",
+   "date": "2026-12-16T09:46:36+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Sonicium Publishes Technical Paper on Its Cloud Quantum Randomness Service",
+   "summary": "Insider Brief Sonicium Quantum Lab has published an open arXiv preprint documenting the technical methods behind its cloud quantum randomness service, Sonicium Entropy. The paper reports entropy assessments on IBM Heron processors, including 0.853 bits per…",
+   "url": "https://thequantuminsider.com/2026/12/16/sonicium-quantum-lab-technical-paper-quantum-randomness-service/",
+   "date": "2026-12-16T09:39:22+00:00"
   },
   {
    "source": "arxiv",
@@ -48,14 +104,6 @@
    "summary": "Krylov complexity is a leading probe of operator growth and quantum chaos. To learn what it reveals about gauge theories, we compute it at finite temperature for Wilson loops and their scalar and Maxwell counterparts. This is, to our knowledge, the first…",
    "url": "http://arxiv.org/abs/2612.25118v1",
    "date": "2026-12-15T18:52:48Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "BTQ Technologies Announces Closing of US$30 Million Registered Direct Offering",
-   "summary": "Insider Brief BTQ Technologies has closed a US$30 million registered direct offering with institutional investors. The offering includes 15,748,031 common shares and warrants to purchase up to an additional 15,748,031 shares. BTQ plans to use the proceeds for…",
-   "url": "https://thequantuminsider.com/2026/12/15/btq-technologies-closes-us30-million-share-offering/",
-   "date": "2026-12-15T18:48:51+00:00"
   },
   {
    "source": "arxiv",
@@ -154,14 +202,6 @@
    "date": "2026-12-15T18:23:42Z"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Atom Computing Opens Toronto Office for Photonics Research",
-   "summary": "Insider Brief Atom Computing will open a new office in Toronto, Canada, focused on developing photonics and optical technologies for its neutral-atom quantum computers. The new team will work on optical systems designed to support precise qubit control,…",
-   "url": "https://thequantuminsider.com/2026/12/15/atom-computing-toronto-office-photonics-research/",
-   "date": "2026-12-15T18:19:36+00:00"
-  },
-  {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
    "title": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
@@ -176,22 +216,6 @@
    "summary": "We establish sharp finite quantum de Finetti bounds that determine the optimal convergence rates of symmetric extension tests for bipartite quantum separability with and without positive partial transpose (PPT) constraints. For fixed local dimensions…",
    "url": "http://arxiv.org/abs/2612.25029v1",
    "date": "2026-12-15T18:16:35Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "North Carolina is Leaning into Quantum, but its Biggest Bets are Still Ahead",
-   "summary": "Insider Brief North Carolina has named quantum a priority technology through 2030, and its universities are building new machines and lab space. Research Triangle Park is being discussed as a possible home for a Southeast quantum campus, though no site has…",
-   "url": "https://thequantuminsider.com/2026/12/15/north-carolina-quantum-biggest-investments-still-ahead/",
-   "date": "2026-12-15T18:14:37+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Zapata Quantum Launches Q-Day Clock for Encryption Risk Planning",
-   "summary": "Insider Brief Zapata Quantum has launched the Q-Day Clock, a tool that estimates when quantum computers could become capable of breaking current cryptographic standards. Built on the company&#8217;s Quantum Pilot platform, the tool updates quantum resource…",
-   "url": "https://thequantuminsider.com/2026/12/15/zapata-quantum-tool-quantum-threat-timelines/",
-   "date": "2026-12-15T18:09:23+00:00"
   },
   {
    "source": "qcr",
@@ -226,70 +250,6 @@
    "date": "2026-12-15T16:19:17+00:00"
   },
   {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Spatiotemporal observation of quantum coherent energy transfer in a single donor-acceptor molecular pair",
-   "summary": "The quantum coherent mechanism of charge and energy transfer in photophysical processes in nature has been hotly debated; nonetheless, it is difficult to investigate and establish in lossy bulk phase molecular systems. Here, we demonstrate direct real…",
-   "url": "http://arxiv.org/abs/2612.24529v1",
-   "date": "2026-12-15T14:14:05Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "RedStone to Deliver Post-Quantum-Signed Data to Ethereum, Starting With Securitize Tokenized Funds",
-   "summary": "Insider Brief RedStone and Securitize announced what they describe as the first delivery of oracle data secured by post-quantum digital signatures on the Ethereum testnet. The new data feeds use ML-DSA, a NIST-standardized quantum-resistant signature…",
-   "url": "https://thequantuminsider.com/2026/12/15/redstone-to-deliver-post-quantum-signed-data-to-ethereum-starting-with-securitize-tokenized-funds/",
-   "date": "2026-12-15T14:01:11+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Quantinuum Invests $40 Million in Monarch Quantum",
-   "summary": "Insider Brief Monarch Quantum has secured $40 million in convertible note financing from Quantinuum, with an option for an additional $20 million to support its growth. The financing brings Monarch Quantum&#8216;s total growth capital to $95 million,…",
-   "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
-   "date": "2026-12-15T13:26:14+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum-Circuit Simulations of Quinone Reduction in Charge-State-Aligned Active Spaces",
-   "summary": "Accurate molecular reduction energies require a balanced description of two distinct charge states. Here, we present a systematic diagnostic benchmark of active-orbital selection, variational circuit depth, and configuration sampling for vertical quinone…",
-   "url": "http://arxiv.org/abs/2612.24440v1",
-   "date": "2026-12-15T13:14:30Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Spin and spatial spectroscopy of an implanted antimony molecule in silicon",
-   "summary": "Quantum information processing requires exquisite control over the Hamiltonian of the physical systems encoding the information. For spin-based platforms, this means understanding in detail the location and the coupling between spins, at the near-atomic…",
-   "url": "http://arxiv.org/abs/2612.24411v1",
-   "date": "2026-12-15T12:52:03Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Terra Quantum Moves Closer to $3.5 Billion Public Listing, Expands Into Semiconductors and Drug Discovery",
-   "summary": "Insider Brief Terra Quantum and Axiom Intelligence Acquisition Corp 1 have confidentially submitted regulatory paperwork for a proposed merger that would take the Swiss quantum technology company public at a valuation of approximately $3.5 billion. The…",
-   "url": "https://thequantuminsider.com/2026/12/15/terra-quantum-moves-closer-to-3-5-billion-public-listing-expands-into-semiconductors-and-drug-discovery/",
-   "date": "2026-12-15T12:35:11+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Photonic circuit compilation under hardware noise for anharmonic molecular vibrational dynamics",
-   "summary": "Continuous-variable photonic systems provide a suitable platform for simulating molecular vibrations, but hardware noise can compromise the nonlinear operations required for anharmonic dynamics. We introduce a noise-aware photonic interaction compiler (NAPIC)…",
-   "url": "http://arxiv.org/abs/2612.24250v1",
-   "date": "2026-12-15T11:16:14Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Qubit Spin Chains with Synaptic Depression: Dynamical Control of State Transfer",
-   "summary": "We study quantum state transfer in a chain of qubits with biologically inspired, dynamically modulated couplings, by incorporating into a quantum spin-chain model the depression component of the synaptic theory of working memory. We show that the period of a…",
-   "url": "http://arxiv.org/abs/2612.24233v1",
-   "date": "2026-12-15T11:04:01Z"
-  },
-  {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
    "title": "Quantum Art Unveils Clifford Compiler Compressing Arbitrary Operations to Four or Fewer Multiqubit Gates",
@@ -320,86 +280,6 @@
    "summary": "Paris-based quantum hardware developer C12 announced three major milestones for its carbon nanotube spin-qubit architecture, achieving low charge noise, high charge qubit coherence, and multi-device resonator coupling. Simultaneously, the company decided to…",
    "url": "https://quantumcomputingreport.com/c12-reports-three-carbon-nanotube-spin-qubit-milestones-and-exits-frances-proqcima-program/",
    "date": "2026-12-15T04:21:44+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Trained classically, deployed on 100-qubit processors: quantum generative models for spin-ensemble thermometry",
-   "summary": "We propose a quantum generative model that is trained efficiently in total variation distance on probability distributions of interacting spin ensembles. We consider the thermal state of an effective Hamiltonian dressed by a dynamical sequence that…",
-   "url": "http://arxiv.org/abs/2612.23165v1",
-   "date": "2026-12-14T19:00:40Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "ArcQML: A Rust-native Quantum Machine Learning Framework",
-   "summary": "Variational Quantum Algorithms (VQAs) combine a quantum ansatz with classical optimization of a task-dependent loss function. To simplify their implementation, we present ArcQML, a quantum machine learning framework implemented natively in Rust. ArcQML…",
-   "url": "http://arxiv.org/abs/2612.22530v1",
-   "date": "2026-12-14T15:43:22Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Single-Molecule Optical Spin Detection at Room Temperature",
-   "summary": "Molecular qubits offer a tunable platform for quantum technologies but remain limited by instability and poor optical spin control under ambient conditions. Here, we report a donor-functionalized, sterically protected carbene that overcomes these limitations.…",
-   "url": "http://arxiv.org/abs/2612.22258v1",
-   "date": "2026-12-14T13:37:54Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Tunable Unbound Clouds for Interatomic Potentials",
-   "summary": "Molecular interactions arise from extended electron distributions, yet point-atom potentials typically model local bonding and long-range interactions separately. We introduce TUCIP (Tunable Unbound Clouds for Interatomic Potentials), a conservative…",
-   "url": "http://arxiv.org/abs/2612.21153v1",
-   "date": "2026-12-13T21:03:15Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Towards Provable Quantum Advantage In Equivariant Homology",
-   "summary": "Betti numbers count independent homology classes but do not capture how these classes transform under symmetries. We extend quantum topological data analysis to \\textit{equivariant homology} by studying the representation of a finite simplicial symmetry group…",
-   "url": "http://arxiv.org/abs/2612.20798v1",
-   "date": "2026-12-13T14:14:37Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Heat transfer between two individual molecules",
-   "summary": "Thermal phenomena are commonly treated as macroscopic processes that obey the laws of statistical physics. At the microscopic level, however, heat generation and transfer must involve individual atoms and molecules. In this work, we exploit the dispersive…",
-   "url": "http://arxiv.org/abs/2612.20762v1",
-   "date": "2026-12-13T13:34:55Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Trustworthy materials discovery from machine learning at a fraction of ab initio cost",
-   "summary": "Machine learning now ranks millions of candidate materials and molecules, outpacing ab initio verification. Yet accurate rankings alone cannot determine how to allocate a limited verification budget while controlling false discoveries. Here we introduce…",
-   "url": "http://arxiv.org/abs/2612.20220v1",
-   "date": "2026-12-12T20:15:11Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Thermodynamic and Orientational Properties of Field-Dressed Polar Linear Rigid Rotors",
-   "summary": "An exact quantum-statistical investigation is presented of polar linear rigid rotors subjected to a static electric field. The field-dressed rotational Hamiltonian is numerically diagonalized in a spherical-harmonic basis, and the resulting eigenvalues and…",
-   "url": "http://arxiv.org/abs/2612.20048v1",
-   "date": "2026-12-12T15:32:41Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Prediction of Trotter Errors in Long-Time Molecular Hamiltonian Simulation via Spectral Analysis",
-   "summary": "Accurately predicting Trotter errors at long evolution times is important for estimating the resources required for quantum Hamiltonian simulation. Conventional operator-norm bounds can overestimate state-specific errors by several orders of magnitude and…",
-   "url": "http://arxiv.org/abs/2612.19465v1",
-   "date": "2026-12-11T22:54:23Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Planar counter-examples to the convexity conjecture of electronic structure theory: A step toward experimental realisation of a surprising phenomenon",
-   "summary": "A foundational principle in physical sciences is that replicating a system should not change its properties. In the quantum theory of molecules this feature is known as \"size-consistency\" and is closely tied to a long-standing \"convexity conjecture\", namely…",
-   "url": "http://arxiv.org/abs/2612.19320v1",
-   "date": "2026-12-11T19:50:43Z"
   }
  ]
 }
