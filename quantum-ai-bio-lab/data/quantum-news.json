@@ -1,13 +1,165 @@
 {
- "updated": "2026-12-18T01:12:55+00:00",
+ "updated": "2026-12-19T01:01:04+00:00",
  "items": [
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
-   "title": "ORCA Computing Closes £32 ($40.9M USD) Million Series B, Appoints Graham Cairns as CTO, and Advances ProQure Nonlinear Photonic System",
-   "summary": "ORCA Computing has closed a £32 ($40.9M USD) million Series B funding round, bringing the company’s total capital raised to £56.3 ($71.0M USD) million. The capital will be directed toward manufacturing and deploying additional PT-3 photonic quantum…",
-   "url": "https://quantumcomputingreport.com/orca-computing-closes-32-40-9m-usd-million-series-b-appoints-graham-cairns-as-cto-and-advances-proqure-nonlinear-photonic-system/",
-   "date": "2026-12-17T19:09:30+00:00"
+   "title": "Elevate Quantum and Quantum Machines Establish Open Testbed Pairing 27-Qubit IBM Quantum Falcon Chip with Third-Party Control",
+   "summary": "Elevate Quantum and Quantum Machines are establishing an open quantum hardware testbed in Albuquerque, New Mexico, utilizing a 27-qubit IBM Quantum Falcon processor integrated with Quantum Machines control electronics. They will be taking advantage of a new…",
+   "url": "https://quantumcomputingreport.com/elevate-quantum-and-quantum-machines-establish-open-testbed-pairing-27-qubit-ibm-quantum-falcon-chip-with-third-party-control/",
+   "date": "2026-12-19T00:21:22+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Atom Computing Opens Toronto Research and Development Office for Quantum Photonics",
+   "summary": "Atom Computing, a Boulder, Colorado-based developer of neutral-atom quantum computers, is opening a new research and development office in Toronto, Ontario. The facility expands the company's international operations and is designated to advance photonics and…",
+   "url": "https://quantumcomputingreport.com/atom-computing-opens-toronto-research-and-development-office-for-quantum-photonics/",
+   "date": "2026-12-18T22:35:01+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Silicon Quantum Computing and Maybell Quantum Partner on Modular Cryogenic Infrastructure for 2027 Sydney Deployment",
+   "summary": "Silicon Quantum Computing (SQC) has entered into a multi-year agreement with Maybell Quantum to deploy the ColdCloud cryogenic cooling platform at SQC's facility in Sydney, Australia, in 2027. The infrastructure deployment supports SQC's stated roadmap…",
+   "url": "https://quantumcomputingreport.com/silicon-quantum-computing-and-maybell-quantum-partner-on-modular-cryogenic-infrastructure-for-2027-sydney-deployment/",
+   "date": "2026-12-18T21:33:13+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "EigenOrbit Reruns Quantum Resource Estimates for RSA-2048 and Lattice Attacks",
+   "summary": "Insider Brief EigenOrbit has rerun published quantum resource estimates for factoring RSA-2048 and evaluated the cost formula for an Anthropic lattice algorithm, adding the results to its quantum threat register. Its analysis reproduced Craig Gidney&#8217;s…",
+   "url": "https://thequantuminsider.com/2026/12/18/eigenorbit-quantum-resource-estimates-rsa-2048-lattice-attacks/",
+   "date": "2026-12-18T19:00:09+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "AFOSR and LPS Open FY2027 INQS Solicitation Targeting Up to Eight Novel Qubit Awards for Fault-Tolerant Systems",
+   "summary": "The AFOSR and LPS opened the FY2027 INQS solicitation to fund up to eight awards for non-incremental qubit architectures supporting fault-tolerant quantum computing. The program features two tiers: Level 1 provides up to $300,000 over two years for…",
+   "url": "https://quantumcomputingreport.com/afosr-and-lps-open-fy2027-inqs-solicitation-targeting-up-to-eight-novel-qubit-awards-for-fault-tolerant-systems/",
+   "date": "2026-12-18T17:13:10+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Zapata Quantum Launches Dynamic Q-Day Clock Modeling 2030 ECC and 2031 RSA-2048 Threat Horizons",
+   "summary": "Zapata Quantum has launched a dynamic Q-Day Clock dashboard estimating that elliptic-curve cryptography (secp256k1) and RSA-2048 could be broken by 2030 and 2031, respectively. Powered by the Quantum Pilot platform, the tool continuously updates threat…",
+   "url": "https://quantumcomputingreport.com/zapata-quantum-launches-dynamic-q-day-clock-modeling-2030-ecc-and-2031-rsa-2048-threat-horizons/",
+   "date": "2026-12-18T16:28:39+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Google Quantum AI and KTH Estimate Parallelized Quantum Fleet Could Cut secp256k1 On-Spend Attack Time to 21 Seconds",
+   "summary": "Researchers from Google Quantum AI and KTH estimate that parallelizing Shor's algorithm across a fleet of quantum computers could reduce the attack time on secp256k1 private keys to just 21 seconds. This dramatic speedup significantly increases the success…",
+   "url": "https://quantumcomputingreport.com/google-quantum-ai-and-kth-estimate-parallelized-quantum-fleet-could-cut-secp256k1-on-spend-attack-time-to-21-seconds/",
+   "date": "2026-12-18T16:21:06+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Quantum Machines and Elevate Quantum Plan IBM Falcon Testbed in New Mexico",
+   "summary": "Insider Brief Quantum Machines and Elevate Quantum are developing an open quantum testbed in Albuquerque, New Mexico, combining a 27-qubit IBM Quantum Falcon chip with Quantum Machines&#8216; control electronics. The system will allow startups, researchers…",
+   "url": "https://thequantuminsider.com/2026/12/18/quantum-machines-elevate-quantum-ibm-chip-testbed-new-mexico/",
+   "date": "2026-12-18T14:38:59+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Alice & Bob Reduces Logical Qubit Requirements for RSA-2048 Factoring",
+   "summary": "Insider Brief Alice &#38; Bob has published new research reducing the estimated logical resources required for Shor&#8217;s algorithm to factor an RSA-2048 key. Its time-efficient design requires 1,388 logical qubits, while a space-efficient alternative…",
+   "url": "https://thequantuminsider.com/2026/12/18/alice-bob-reduces-logical-qubits-rsa-2048-factoring/",
+   "date": "2026-12-18T14:15:00+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Sparrow Quantum Completes First Asian Hardware Installation at Singapore’s Centre for Quantum Technologies",
+   "summary": "Danish photonic developer Sparrow Quantum installed its first Asian hardware system at Singapore’s Centre for Quantum Technologies, featuring an MoU for quantum communication research. The modular platform uses the Sparrow Core chip inside a low-vibration…",
+   "url": "https://quantumcomputingreport.com/sparrow-quantum-completes-first-asian-hardware-installation-at-singapores-centre-for-quantum-technologies/",
+   "date": "2026-12-18T13:03:29+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Sparrow Quantum to Lead DKK 79.75 Million ($11.4 Million USD) OPTIC Copenhagen Photonic Quantum Test Centre",
+   "summary": "Sparrow Quantum will lead a four-member consortium to establish OPTIC Copenhagen, a shared photonic quantum testing and integration facility backed by $11.4 million USD. Scheduled to open in 2029, the center aims to eliminate industry bottlenecks by providing…",
+   "url": "https://quantumcomputingreport.com/sparrow-quantum-to-lead-dkk-79-75-million-11-4-million-usd-optic-copenhagen-photonic-quantum-test-centre/",
+   "date": "2026-12-18T12:56:42+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Swiss Quantum Initiative Commits CHF 30 Million ($34.57 Million USD) Across Four National TRL-Enhancing Quantum Platforms",
+   "summary": "The Swiss Quantum Initiative is investing CHF 30 million across four public-private platforms to accelerate quantum communication, computing, and sensing technologies toward industrial deployment by 2029. These mission-driven projects pair top research…",
+   "url": "https://quantumcomputingreport.com/swiss-quantum-initiative-commits-chf-30-million-34-57-million-usd-across-four-national-trl-enhancing-quantum-platforms/",
+   "date": "2026-12-18T12:42:07+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Scientists Demonstrate Quantum Spin Control Inside Living Human Cells at Room Temperature",
+   "summary": "Insider’s Brief Researchers have demonstrated coherent control of electron spins in an engineered fluorescent protein inside living human cells at room temperature, a step toward developing genetically encoded quantum sensors. The team developed a technique…",
+   "url": "https://thequantuminsider.com/2026/12/18/scientists-demonstrate-quantum-spin-control-inside-living-human-cells-at-room-temperature/",
+   "date": "2026-12-18T12:41:26+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "IonQ and UAE Cyber Security Council Announce Strategic Collaboration to Explore Quantum Center of Excellence",
+   "summary": "IonQ and the UAE Cyber Security Council have announced a strategic collaboration to explore quantum technologies and cybersecurity, including a potential Quantum Technologies Center of Excellence in the UAE. The partnership will focus on training programs,…",
+   "url": "https://quantumcomputingreport.com/ionq-and-uae-cyber-security-council-announce-strategic-collaboration-to-explore-quantum-center-of-excellence/",
+   "date": "2026-12-18T12:21:45+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Classiq and Inserimex Partner to Support Vietnam’s National Quantum Programme",
+   "summary": "Insider Brief Classiq and Inserimex have signed a strategic partnership in Hanoi to support Vietnam&#8217;s national quantum programme and advance the country&#8217;s quantum computing capabilities. The companies aim to develop local quantum software…",
+   "url": "https://thequantuminsider.com/2026/12/18/classiq-inserimex-vietnam-quantum-programme-partnership/",
+   "date": "2026-12-18T10:50:24+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+   "summary": "Insider Brief Quobly and STMicroelectronics presented a joint paper at IEDM 2026 detailing a platform that integrates silicon spin qubits and their control and readout electronics using a commercial semiconductor manufacturing process. The QSOI platform,…",
+   "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+   "date": "2026-12-18T09:00:38+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "BAE Systems Wins $1.8 Million AFRL Contract for Quantum Sensing Testbed",
+   "summary": "Insider Brief BAE Systems has received a $1.8 million contract from the Air Force Research Laboratory (AFRL) to develop the Distributed Rydberg Network Experimental Testbed (DRYNET) programme. The company will provide AFRL with a Rydberg quantum sensor to…",
+   "url": "https://thequantuminsider.com/2026/12/18/bae-systems-1-8-million-air-force-quantum-sensing-contract/",
+   "date": "2026-12-18T07:20:00+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "EigenQ Appoints Kineret Muller to Strengthen Global Market Presence",
+   "summary": "Insider Brief EigenQ has appointed Kineret Muller as VP of Marketing, Communications, and Market Influence to lead its global marketing and communications activities. Muller brings more than 20 years of B2B experience across financial services,…",
+   "url": "https://thequantuminsider.com/2026/12/18/eigenq-appoints-kineret-muller-vp-marketing-communications/",
+   "date": "2026-12-18T07:00:00+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search",
+   "summary": "Estimating the ground state energy of molecular systems in the clamped nucleus approximation is a promising application of fault-tolerant quantum computers. However, approaches such as standard quantum phase estimation (QPE) have rigorous demands in terms of…",
+   "url": "http://arxiv.org/abs/2612.29264v1",
+   "date": "2026-12-17T17:56:37Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems",
+   "summary": "Ring-polymer molecular dynamics (RPMD) is a widely used method for modeling nuclear quantum effects in complex molecular systems. However, vibrational spectra computed with RPMD are frequently corrupted by unphysical peak splitting when ring-polymer normal…",
+   "url": "http://arxiv.org/abs/2612.29098v1",
+   "date": "2026-12-17T16:39:37Z"
   },
   {
    "source": "tqi",
@@ -26,220 +178,12 @@
    "date": "2026-12-17T14:21:47+00:00"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Northwest Quantum Nexus and PNWER Sign Two-Year Quantum Partnership",
-   "summary": "Insider Brief The Northwest Quantum Nexus (NQN) and the Pacific Northwest Economic Region (PNWER) have signed a two-year MoU to coordinate quantum technology development across the Pacific Northwest and Western Canada. The agreement covers joint funding…",
-   "url": "https://thequantuminsider.com/2026/12/17/northwest-quantum-nexus-pnwer-two-year-partnership/",
-   "date": "2026-12-17T12:53:58+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Megazone Cloud and Singularity Quantum Plan Quantum Test Infrastructure in South Korea",
-   "summary": "Insider Brief Megazone Cloud has signed an MoU with U.S.-based Singularity Quantum to develop quantum computing and quantum AI test infrastructure for South Korean companies. The planned infrastructure will include quantum processing units and quantum…",
-   "url": "https://thequantuminsider.com/2026/12/17/megazone-cloud-singularity-quantum-computing-mou/",
-   "date": "2026-12-17T12:42:04+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Ten Years After AlphaGo, Moth Turns Go Into a Test for Quantum Computers",
-   "summary": "Insider Brief Moth has run its quantum-assisted Go-playing system on Quantinuum’s Helios and IBM’s Nighthawk r2, using quantum processors to help a classical AI system evaluate the board. In a test involving 81 qubits and 2,464 two-qubit operations, Helios…",
-   "url": "https://thequantuminsider.com/2026/12/17/ten-years-after-alphago-moth-turns-go-into-a-test-for-quantum-computers/",
-   "date": "2026-12-17T11:56:50+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Spin Qubit Pioneer Daniel Loss Joins Qifrost as Scientific Advisor",
-   "summary": "Insider Brief Qifrost has appointed Daniel Loss, a pioneer of semiconductor spin-qubit quantum computing, as its scientific advisor. Loss and David DiVincenzo proposed using the spin of a single electron confined in a semiconductor quantum dot as a qubit in…",
-   "url": "https://thequantuminsider.com/2026/12/17/spin-qubit-pioneer-daniel-loss-joins-qifrost-as-scientific-advisor/",
-   "date": "2026-12-17T10:21:20+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Quantum Logic Raises €1.1 Million to Develop Cryogenic Quantum Electronics",
-   "summary": "Insider Brief Quantum Logic has raised €1.1 million in pre-seed funding to develop cryogenic radio-frequency electronics for quantum computing systems. The funding will support team expansion, a proof-of-concept technology demonstrator and initial work with…",
-   "url": "https://thequantuminsider.com/2026/12/17/quantum-logic-raises-1-1-million-pre-seed-funding/",
-   "date": "2026-12-17T09:39:20+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "BAE Systems Backs Fortaegis as AI and Quantum Risks Reshape Defense Security",
-   "summary": "Insider Brief BAE Systems and Fortaegis Technologies have signed a partnership agreement to integrate Secure Compute technology into defense platforms, including autonomous systems and tactical networks. Fortaegis’ architecture uses unique silicon…",
-   "url": "https://thequantuminsider.com/2026/12/17/bae-systems-backs-fortaegis-as-ai-and-quantum-risks-reshape-defense-security/",
-   "date": "2026-12-17T09:34:40+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "SEEQC and Great Sky Partner on Superconducting Neuromorphic Chips",
-   "summary": "Insider Brief SEEQC has signed a commercial foundry services agreement with Great Sky to prototype superconducting neuromorphic chips for AI computing applications. Great Sky will use SEEQC&#8216;s superconducting foundry to develop chips based on an…",
-   "url": "https://thequantuminsider.com/2026/12/17/seeqc-great-sky-foundry-agreement-ai-chip-prototyping/",
-   "date": "2026-12-17T09:31:23+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "ORCA Computing Raises £32 Million in Series B Funding",
-   "summary": "Insider Brief ORCA Computing has raised £32 million in Series B funding to expand its photonic quantum computing business and meet demand from enterprise data centres. The company has appointed former Sharp executive Graham Cairns as Chief Technology Officer,…",
-   "url": "https://thequantuminsider.com/2026/12/17/orca-computing-raises-32-million-series-b-funding/",
-   "date": "2026-12-17T09:07:09+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QphoX Raises €25 Million ($25M USD) Series A for Optical Quantum Interconnects",
-   "summary": "Delft-based QphoX has closed a €25 million ($29 million USD at the time of closing) Series A funding round co-led by Wind Capital and Santander Climate Fund. QphoX develops single-photon quantum interfaces that bridge microwave, optical, and telecom…",
-   "url": "https://quantumcomputingreport.com/qphox-raises-e25-million-25m-usd-series-a-for-optical-quantum-interconnects/",
-   "date": "2026-12-17T04:21:11+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "planqc UK Leads Nearly £14 Million ($17.9M USD) ProQure Consortium to Construct 1,000-Qubit Ytterbium-171 Neutral-Atom Testbed",
-   "summary": "planqc UK, in consortium with Phasecraft and researchers from the University of Cambridge, has been selected for a nearly £14 million ($17.9M USD) contract under the UK Government’s ProQure – Scaling UK Quantum Computing programme to construct and operate a…",
-   "url": "https://quantumcomputingreport.com/planqc-uk-leads-nearly-14-million-17-9m-usd-proqure-consortium-to-construct-1000-qubit-ytterbium-171-neutral-atom-testbed/",
-   "date": "2026-12-17T03:47:28+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "U.S. Bureau of Industry and Security Implements Worldwide Export Controls on Four Quantum and Semiconductor Technologies",
-   "summary": "The U.S. Department of Commerce’s Bureau of Industry and Security (BIS) has published an interim final rule amending 15 CFR Parts 736, 740, 742, 772, and 774 to establish worldwide export, reexport, and in-country transfer licensing requirements for four…",
-   "url": "https://quantumcomputingreport.com/u-s-bureau-of-industry-and-security-implements-worldwide-export-controls-on-four-quantum-and-semiconductor-technologies/",
-   "date": "2026-12-17T01:09:41+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QuantumCT Enters $15 Million Purchase Agreement for D-Wave Dual-Rail Gate-Model Quantum Computer",
-   "summary": "QuantumCT, a Connecticut-based public-private partnership supported by the University of Connecticut, Yale University, and the Connecticut Department of Economic and Community Development, entered a $15 million purchase agreement with D-Wave Quantum Inc. for…",
-   "url": "https://quantumcomputingreport.com/quantumct-enters-15-million-purchase-agreement-for-d-wave-dual-rail-gate-model-quantum-computer/",
-   "date": "2026-12-17T00:12:47+00:00"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum simulation of monopole dynamics in three-dimensional spin ice",
-   "summary": "The apparent lack of isolated magnetic monopoles in nature is a long-standing mystery: Electrodynamics allows for their existence, and even a single monopole would explain the observed quantization of electric charge, yet many attempts to find them have been…",
-   "url": "http://arxiv.org/abs/2612.27222v1",
-   "date": "2026-12-16T18:59:05Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Experimental advantages from tunable space-time tradeoffs in quantum circuits",
-   "summary": "Adaptive quantum circuits use ancilla qubits, mid-circuit measurements, and classical feedforward to reshape quantum logic. However, the additional qubits and operations required to implement adaptive circuits can outweigh their benefits at experimentally…",
-   "url": "http://arxiv.org/abs/2612.27216v1",
-   "date": "2026-12-16T18:58:13Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Per-event quantum state tomography at particle colliders",
-   "summary": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts…",
-   "url": "http://arxiv.org/abs/2612.27204v1",
-   "date": "2026-12-16T18:55:01Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "The Anticommuting Candidate for Unclonable Encryption Is Insecure",
-   "summary": "In an unclonable bit scheme, Alice encrypts a bit and sends the quantum ciphertext to a Pirate. The Pirate splits it between Bob and Charlie, who can no longer communicate. Once they learn the key, what is the probability that they both recover the bit? In…",
-   "url": "http://arxiv.org/abs/2612.27196v1",
-   "date": "2026-12-16T18:53:33Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Disproving the PPT$^k$ Conjecture for Every $k$: No Fixed Power Breaks Entanglement for All PPT Channels",
-   "summary": "One iteration of a positive partial transpose (PPT) channel destroys all distillable entanglement. According to the PPT$^k$ conjecture, $k$ iterations destroy all entanglement. The conjecture was posed by Christandl for $k=2$ as the PPT-squared conjecture,…",
-   "url": "http://arxiv.org/abs/2612.27195v1",
-   "date": "2026-12-16T18:52:48Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "All about entanglement cost",
-   "summary": "The entanglement cost of a bipartite state is the minimum rate of Bell pairs per copy needed to prepare many copies of it under a set of allowed operations. Considering local operations and classical communication (LOCC) and operations that completely…",
-   "url": "http://arxiv.org/abs/2612.27193v1",
-   "date": "2026-12-16T18:52:33Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Two-way quantum and secret-key capacities of bosonic channels",
-   "summary": "We reduce the two-way quantum and secret-key capacities of arbitrary memoryless bosonic channels to state distillation. Under a mean photon constraint the capacities are the suprema of distillable entanglement and distillable key over outputs from…",
-   "url": "http://arxiv.org/abs/2612.27191v1",
-   "date": "2026-12-16T18:52:07Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Fermion network entanglement and its Gaussian solution",
-   "summary": "Which states can be built from sources shared by subsets of parties? Fermions raise this question: their two-point correlations require entanglement. We extend network entanglement to fermions and decide it for Gaussian states: on any network, such a state…",
-   "url": "http://arxiv.org/abs/2612.27185v1",
-   "date": "2026-12-16T18:50:20Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "On the Power of Unentanglement with LOCC Measurements",
-   "summary": "We investigate the power of multiple unentangled quantum provers when the verifier is restricted to local operations and classical communication (LOCC). We show that any polynomial number of such provers has the same computational power as a single quantum…",
-   "url": "http://arxiv.org/abs/2612.27178v1",
-   "date": "2026-12-16T18:47:58Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Spin coherent eigenstates in anisotropic Heisenberg models",
-   "summary": "Eigenstates of quantum magnets are generically highly entangled and evade simple descriptions. However, certain models accommodate eigenstates that factorize into individual spin states. We present a classification of such product eigenstates in Heisenberg…",
-   "url": "http://arxiv.org/abs/2612.27165v1",
-   "date": "2026-12-16T18:41:05Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Integrability of the Floquet-PXP model",
-   "summary": "We consider the deterministic Floquet-PXP model, also known as `Rule 201'. In the Rydberg-constrained sector the model cyclically flips between three vacuum states, and domain walls between these states behave as interacting quasiparticles with integrable…",
-   "url": "http://arxiv.org/abs/2612.27138v1",
-   "date": "2026-12-16T18:30:17Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Magic gates below the color code threshold",
-   "summary": "Large-scale quantum computation requires suppressing logical error rates, which can be done by increasing the distance of an error correcting code as long as physical error rates are below a certain threshold. Universal quantum computation further requires…",
-   "url": "http://arxiv.org/abs/2612.27134v1",
-   "date": "2026-12-16T18:27:37Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Learning Gaussian boson sampling experiments from their samples",
-   "summary": "Gaussian boson sampling (GBS) distributions are hard to compute and, at low loss, are believed to be hard to sample from classically, which makes it difficult to assess what an experiment has actually implemented. We show that the underlying Gaussian state…",
-   "url": "http://arxiv.org/abs/2612.27128v1",
-   "date": "2026-12-16T18:25:28Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Equivalence of genuine multipartite entanglement and nonlocality for pure states",
-   "summary": "Quantum entanglement can produce correlations between distant particles that defy any local explanation based on their shared past and individual measurement choices. For a system of many particles that are entangled as a whole, can we always find…",
-   "url": "http://arxiv.org/abs/2612.27125v1",
-   "date": "2026-12-16T18:24:43Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum work fluctuations on thermally shifted Keldysh contours: Contact-term cancellation in a driven harmonic oscillator",
-   "summary": "Fluctuation relations connect nonequilibrium work statistics with equilibrium free-energy differences. In quantum mechanics, the operational definition of fluctuating work is sensitive to measurement back action and coherence. We represent the two-point…",
-   "url": "http://arxiv.org/abs/2612.27111v1",
-   "date": "2026-12-16T18:16:17Z"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "From disorder endured to disorder harnessed: the transmission matrix for imaging, quantum optics and computing in complex media",
+   "summary": "The propagation of waves in complex media, and of optical waves in particular, is a very active field of research. In this article, we revisit the measurement of the transmission matrix of light through a scattering medium, introduced in 2010, which laid the…",
+   "url": "http://arxiv.org/abs/2612.28721v1",
+   "date": "2026-12-17T14:01:02Z"
   },
   {
    "source": "arxiv-bio",
@@ -272,46 +216,6 @@
    "summary": "Accurate prediction of ultraviolet-visible absorption spectra is crucial for developing photocatalysts and light-harvesting materials, yet classical computational approaches fail to scale efficiently or maintain accuracy for strongly correlated molecular…",
    "url": "http://arxiv.org/abs/2612.25298v1",
    "date": "2026-12-15T19:00:02Z"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Monarch Quantum Secures $40 Million Convertible Note Investment from Quantinuum to Scale U.S. Quantum Photonics Manufacturing",
-   "summary": "San Diego-based Monarch Quantum has secured a $40 million convertible note investment from Quantinuum to expand its U.S. quantum photonics manufacturing capabilities. The funding brings Monarch's total financing to $95 million and deepens their partnership to…",
-   "url": "https://quantumcomputingreport.com/monarch-quantum-secures-40-million-convertible-note-investment-from-quantinuum-to-scale-u-s-quantum-photonics-manufacturing/",
-   "date": "2026-12-15T18:33:17+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Telia Finland, Nokia, and QMill Demonstrate Hybrid Quantum-Powered IPsec Encryption on Commercial 5G Base Station",
-   "summary": "Telia Finland, Nokia, and QMill demonstrated a hybrid quantum-powered IPsec encryption PoC on a commercial 5G base station using NIST-standardized ML-KEM paired with QMill's cloud-orchestrated quantum primitives. The architecture successfully secured 5G…",
-   "url": "https://quantumcomputingreport.com/telia-finland-nokia-and-qmill-demonstrate-hybrid-quantum-powered-ipsec-encryption-on-commercial-5g-base-station/",
-   "date": "2026-12-15T18:17:47+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QMill Establishes UK Subsidiary and Joins IQM-Led FabriQ Consortium to Build 150-Qubit ProQure Testbed",
-   "summary": "Finnish quantum software developer QMill has established a UK subsidiary and joined the IQM-led FabriQ consortium for the UK's ProQure program. QMill will help develop a programmable 150-qubit superconducting quantum computing testbed hosted at EPCC. Within…",
-   "url": "https://quantumcomputingreport.com/qmill-establishes-uk-subsidiary-and-joins-iqm-led-fabriq-consortium-to-build-150-qubit-proqure-testbed/",
-   "date": "2026-12-15T18:00:49+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "NVision Deploys POLARIS Quantum-Enhanced MRI System in Australia and Launches Preclinical Seed Grant Program",
-   "summary": "NVision Quantum Technologies installed its first Australian POLARIS quantum-enhanced MRI system at the University of Sydney to provide national researchers with advanced hyperpolarization hardware. Alongside this deployment, the company launched a Seed Grant…",
-   "url": "https://quantumcomputingreport.com/nvision-deploys-polaris-quantum-enhanced-mri-system-in-australia-and-launches-preclinical-seed-grant-program/",
-   "date": "2026-12-15T17:18:05+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Ulm University Quantum Physicists and NVision Co-Founders Fedor Jelezko and Martin Plenio Awarded €2.5 Million ($2.7 Million USD) 2027 Leibniz Prize",
-   "summary": "Ulm University professors and NVision co-founders Fedor Jelezko and Martin Plenio have been awarded Germany’s €2.5 million 2027 Leibniz Prize. The DFG recognized their pioneering 15-year collaboration in quantum optics and spin physics, particularly for…",
-   "url": "https://quantumcomputingreport.com/ulm-university-quantum-physicists-and-nvision-co-founders-fedor-jelezko-and-martin-plenio-awarded-e2-5-million-2-7-million-usd-2027-leibniz-prize/",
-   "date": "2026-12-15T17:17:33+00:00"
   },
   {
    "source": "arxiv-bio",
@@ -376,30 +280,6 @@
    "summary": "Molecular qubits offer a tunable platform for quantum technologies but remain limited by instability and poor optical spin control under ambient conditions. Here, we report a donor-functionalized, sterically protected carbene that overcomes these limitations.…",
    "url": "http://arxiv.org/abs/2612.22258v1",
    "date": "2026-12-14T13:37:54Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Tunable Unbound Clouds for Interatomic Potentials",
-   "summary": "Molecular interactions arise from extended electron distributions, yet point-atom potentials typically model local bonding and long-range interactions separately. We introduce TUCIP (Tunable Unbound Clouds for Interatomic Potentials), a conservative…",
-   "url": "http://arxiv.org/abs/2612.21153v1",
-   "date": "2026-12-13T21:03:15Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Towards Provable Quantum Advantage In Equivariant Homology",
-   "summary": "Betti numbers count independent homology classes but do not capture how these classes transform under symmetries. We extend quantum topological data analysis to \\textit{equivariant homology} by studying the representation of a finite simplicial symmetry group…",
-   "url": "http://arxiv.org/abs/2612.20798v1",
-   "date": "2026-12-13T14:14:37Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Heat transfer between two individual molecules",
-   "summary": "Thermal phenomena are commonly treated as macroscopic processes that obey the laws of statistical physics. At the microscopic level, however, heat generation and transfer must involve individual atoms and molecules. In this work, we exploit the dispersive…",
-   "url": "http://arxiv.org/abs/2612.20762v1",
-   "date": "2026-12-13T13:34:55Z"
   }
  ]
 }
