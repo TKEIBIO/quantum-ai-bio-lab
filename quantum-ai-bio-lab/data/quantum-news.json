@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T01:57:16+00:00",
+ "updated": "2026-12-24T02:14:31+00:00",
  "items": [
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks",
+   "summary": "Insider Brief Researchers at Waseda University and RIKEN developed a fiber-optic quantum interface connecting more than 100 individually addressable atoms to a single optical nanofiber. The team used 200 optical tweezers to trap an average of 155 cesium…",
+   "url": "https://thequantuminsider.com/2026/12/23/researchers-connect-more-than-100-atoms-to-a-single-optical-fiber-in-step-toward-quantum-networks/",
+   "date": "2026-12-23T15:05:40+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "TQI’s Top Quantum Industry, Policy and Funding Stories of 2026",
+   "summary": "It&#8217;s probably not fair to say that 2026 marked the start of the quantum industry. The industry has grown and evolved over the last few years. However, this list of ten business, government and funding stories published on The Quantum Insider in 2026…",
+   "url": "https://thequantuminsider.com/2026/12/23/tqis-top-quantum-industry-policy-and-funding-stories-of-2026/",
+   "date": "2026-12-23T09:42:37+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins",
+   "summary": "Insider Brief AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain&#8216;s…",
+   "url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
+   "date": "2026-12-23T07:00:00+00:00"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -130,276 +154,12 @@
    "date": "2026-12-21T23:32:32+00:00"
   },
   {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Characterization and Compilation of Optical Loop-Based Time-Bin Interferometers",
-   "summary": "Using Gaussian boson sampling to solve computational problems requires encoding problem instances in input states and interferometer settings. For loop-based time-bin interferometers we study which unitary transformations can be implemented to better…",
-   "url": "http://arxiv.org/abs/2612.35526v1",
-   "date": "2026-12-21T18:59:57Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Predicting the Power-Law Tail of Tunneling Decay from the Resonance Width",
-   "summary": "Faster exponential decay can leave a larger population at late times. We study ground-state tunneling from a flat half-line well. As the barrier rises at fixed shape and width, the inverse-cube tail coefficient scales as the squared linewidth with a universal…",
-   "url": "http://arxiv.org/abs/2612.35487v1",
-   "date": "2026-12-21T18:52:22Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Coherent out-of-light-cone excitations in a subwavelength atom array",
-   "summary": "The spontaneous emission of an isolated atom is fixed by its coupling to vacuum, but nearby atoms can modify it collectively through interference. Ordered two-dimensional arrays with subwavelength spacing make these cooperative effects controllable, as their…",
-   "url": "http://arxiv.org/abs/2612.35486v1",
-   "date": "2026-12-21T18:52:09Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Super- to Subradiance - Catch and Release in a Programmable Atomic Array",
-   "summary": "Independent atoms radiate isotropically at a fixed intrinsic rate. Making that emission faster, slower, or directional has long meant reshaping the surrounding electromagnetic environment with mirrors, cavities, or nanophotonic waveguides. Ordered…",
-   "url": "http://arxiv.org/abs/2612.35481v1",
-   "date": "2026-12-21T18:50:52Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum capacity of qubit channels in Gaussian-land",
-   "summary": "This paper is concerned with quantum capacity for qubit channels, focusing on whether the capacity is positive or zero. We provide a simple criterion for positive quantum capacity for many qubit channels which vastly extends the previously known region,…",
-   "url": "http://arxiv.org/abs/2612.35474v1",
-   "date": "2026-12-21T18:49:06Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Real-time scheduling of probabilistic syndrome extraction in maximally-modular quantum networks",
-   "summary": "Maximally-modular quantum architectures, in which each module hosts a minimal number of physical qubits, are a promising route towards scalable fault-tolerant quantum computation, and naturally provide the non-local connectivity required by high-rate quantum…",
-   "url": "http://arxiv.org/abs/2612.35472v1",
-   "date": "2026-12-21T18:48:48Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Statistical and numerical precision for scaling classical IQP training on GPUs",
-   "summary": "Instantaneous quantum polynomial-time (IQP) circuits can be trained classically with the maximum mean discrepancy (MMD), even when sampling from them is conjectured to be hard. Each training step estimates the loss from two Monte Carlo averages, drawing…",
-   "url": "http://arxiv.org/abs/2612.35464v1",
-   "date": "2026-12-21T18:47:43Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Approximate quantum Fourier transform with linear gate complexity",
-   "summary": "The quantum Fourier transform is a ubiquitous subroutine in quantum algorithms, yet the optimal gate complexity of approximating it has remained unknown. Here we give an adaptive circuit that approximates the $n$-qubit quantum Fourier transform to any fixed…",
-   "url": "http://arxiv.org/abs/2612.35432v1",
-   "date": "2026-12-21T18:34:14Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Computational Complexity of Optimally Encoding a Qubit",
-   "summary": "We consider the problem of optimally encoding a qubit for a given noise channel. We show that deciding if a quantum channel can perfectly preserve a qubit is NP-hard. Equivalently, determining if the quantum independence number of a quantum graph is at least…",
-   "url": "http://arxiv.org/abs/2612.35413v1",
-   "date": "2026-12-21T18:25:13Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Multipartite entanglement under relativistic mode decomposition",
-   "summary": "We investigate multipartite entanglement distributed among modes of a free Dirac field as seen by multiple relatively accelerated parties. Specifically, we explore three relativistic settings: uniformly accelerated observers in flat spacetime, static…",
-   "url": "http://arxiv.org/abs/2612.35401v1",
-   "date": "2026-12-21T18:18:28Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Scaling the Resource-Centric, Task-based (ReCeTa) Framework for Quantum Network Control",
-   "summary": "Layered network architectures are a powerful abstraction to organize the functionalities of classical networks. With the advent of quantum networks, researchers and engineers applied such a hierarchical approach to the quantum realm. However, the service…",
-   "url": "http://arxiv.org/abs/2612.35384v1",
-   "date": "2026-12-21T18:12:10Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "The Cost of Local Readout in Amplitude-Encoded Quantum Simulations",
-   "summary": "Amplitude encoding enables compact representations of high-dimensional discrete solutions and is therefore widely used in quantum algorithms for partial differential equations (PDEs). However, extracting quantities of interest without reconstructing the…",
-   "url": "http://arxiv.org/abs/2612.35380v1",
-   "date": "2026-12-21T18:10:49Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Error-bounded adaptive quantum simulation of open quantum dynamics",
-   "summary": "In open-system simulations, local errors can relax or accumulate. So to what extent can a fixed local tolerance give long-time accuracy? Here, we establish a time-uniform error bound for variational simulation of open-system dynamics. We further identify how…",
-   "url": "http://arxiv.org/abs/2612.35373v1",
-   "date": "2026-12-21T18:05:26Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Local Connectivity in Quantum Generative Models: When Less Is Enough",
-   "summary": "In classical restricted Boltzmann machines (RBMs) with $n$ visible and $m$ hidden units, coupling each hidden unit to $k$ visible units merely cuts per-step evaluation cost from $O(nm)$ to $O(km)$ operations, so all-to-all connectivity is the default.…",
-   "url": "http://arxiv.org/abs/2612.35363v1",
-   "date": "2026-12-21T18:00:03Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Can Both Parties Get Richer? A Theory for the Trade of Quantum Resources",
-   "summary": "We introduce a resource-theoretic framework for the trade of quantum resources between spatially separated agents subject to distinct local operational constraints and a shared global constraint imposed by the infrastructure mediating the transfer. The…",
-   "url": "http://arxiv.org/abs/2612.35360v1",
-   "date": "2026-12-21T17:59:33Z"
-  },
-  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
    "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be…",
    "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
    "date": "2026-12-21T12:55:21+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware",
-   "summary": "Before quantum machine learning (QML) can be useful in genomics, it has to work inside the pipelines that produce genomic results. Yet it is often evaluated on isolated benchmarks. We measure what a quantum component adds when it is attached to DeepVariant, a…",
-   "url": "http://arxiv.org/abs/2612.34688v1",
-   "date": "2026-12-21T12:47:06Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "D-Wave Announces Seven Investor and Industry Events for Q1 2027",
-   "summary": "Insider Brief D-Wave Quantum announced plans to participate in seven investor and industry conferences during the first quarter of 2027. The schedule includes investor events hosted by Rosenblatt, Needham, Susquehanna, Cantor, StoneX and Morgan Stanley.…",
-   "url": "https://thequantuminsider.com/2026/12/21/d-wave-seven-investor-industry-events-q1-2027/",
-   "date": "2026-12-21T12:46:31+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice",
-   "summary": "The exponential growth of the conformational search space makes protein structure prediction a promising candidate for quantum advantage. However, quantum optimisation of lattice protein models faces two challenges: (1) the fraction of self-avoiding…",
-   "url": "http://arxiv.org/abs/2612.34632v1",
-   "date": "2026-12-21T12:15:12Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
-   "summary": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these…",
-   "url": "http://arxiv.org/abs/2612.34612v1",
-   "date": "2026-12-21T11:59:46Z"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "2026’s 10 Most Popular Quantum Tech Stories on TQI",
-   "summary": "Each December we look back at the stories readers of The Quantum Insider chose to read most. Our editors don&#8217;t pick this list. It ranks the ten news stories published in 2026 that drew the most readers on our site between January 1 and December 12.…",
-   "url": "https://thequantuminsider.com/2026/12/21/2026s-10-most-popular-quantum-tech-stories-on-tqi/",
-   "date": "2026-12-21T11:52:46+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "India to Unveil Its First Domestically Designed Quantum Chip in Amaravati",
-   "summary": "Insider Brief Andhra Pradesh is set to unveil India&#8217;s first domestically designed quantum chip at the Quantum Leap Day event in Vijayawada on December 21. The event will feature announcements covering quantum chip manufacturing, exports, control…",
-   "url": "https://thequantuminsider.com/2026/12/21/india-first-domestically-designed-quantum-chip-amaravati/",
-   "date": "2026-12-21T10:56:32+00:00"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Candidate Open-Quantum-System Design Principles from Biological Magnetoreceptors to Biomimetic Spin Qubits: Subnormalized Dynamics and Candidate Control Strategies",
-   "summary": "Living organisms and biomimetic quantum technologies share a central challenge: sustaining electron-spin coherence in warm, noisy environments. Photoinduced spin-correlated radical pairs (SCRPs), such as flavin--tryptophan ($\\mathrm{FAD}^{\\bullet…",
-   "url": "http://arxiv.org/abs/2612.32487v1",
-   "date": "2026-12-19T18:32:00Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Calibrated finite-shot energy estimation in molecular subspaces",
-   "summary": "Reducing variance can make molecular energy intervals less reliable when bias persists. We study four operator banks whose Hartree-Fock reference makes every target classically computable. Enforcing equality within the spin sector reduced counting variance…",
-   "url": "http://arxiv.org/abs/2612.31955v1",
-   "date": "2026-12-19T05:19:29Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
-   "summary": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical…",
-   "url": "http://arxiv.org/abs/2612.30509v1",
-   "date": "2026-12-18T11:02:01Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum Computing of Ground- and Excited-State Electronic Properties of Donor-Acceptor Organic Photovoltaic Materials Using VQE and qEOM",
-   "summary": "We report a quantum-computing simulation of ground- and excited-state properties of a donor-acceptor organic photovoltaic model based on 3-methylthiophene (P3MT), benzo[c][1,2,5]oxadiazole (BzOx), and 4,7-bis(thienyl)benzo[c][1,2,5]oxadiazole (T-BzOx-T) as a…",
-   "url": "http://arxiv.org/abs/2612.30468v1",
-   "date": "2026-12-18T10:31:15Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Reconstructing rotational coherence with nonresonant ultrafast pulses: Interferometric suppression of single-population readout bias",
-   "summary": "Nonresonant ultrafast pulses convert molecular rotational coherence into a measurable state population, but the same broadband interaction transfers population beyond the states whose coherence is sought. We examine the reconstruction of an initially unknown,…",
-   "url": "http://arxiv.org/abs/2612.29702v1",
-   "date": "2026-12-17T21:42:16Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Bridging classically selected and quantum-sampled configuration interaction through spin projection and orbital optimization",
-   "summary": "Selected configuration interaction (SCI) approximates molecular electronic wavefunctions in a subset of Slater determinants, chosen classically or drawn from quantum measurements. A central challenge in SCI is achieving high accuracy within computationally…",
-   "url": "http://arxiv.org/abs/2612.29406v1",
-   "date": "2026-12-17T18:54:30Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Estimating molecular ground state energies using a quantum Gaussian-filtered search",
-   "summary": "Estimating the ground state energy of molecular systems in the clamped nucleus approximation is a promising application of fault-tolerant quantum computers. However, approaches such as standard quantum phase estimation (QPE) have rigorous demands in terms of…",
-   "url": "http://arxiv.org/abs/2612.29264v1",
-   "date": "2026-12-17T17:56:37Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Using gauge freedom to remove spurious resonances in path-integral simulations of vibrational spectra in condensed-phase systems",
-   "summary": "Ring-polymer molecular dynamics (RPMD) is a widely used method for modeling nuclear quantum effects in complex molecular systems. However, vibrational spectra computed with RPMD are frequently corrupted by unphysical peak splitting when ring-polymer normal…",
-   "url": "http://arxiv.org/abs/2612.29098v1",
-   "date": "2026-12-17T16:39:37Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "From disorder endured to disorder harnessed: the transmission matrix for imaging, quantum optics and computing in complex media",
-   "summary": "The propagation of waves in complex media, and of optical waves in particular, is a very active field of research. In this article, we revisit the measurement of the transmission matrix of light through a scattering medium, introduced in 2010, which laid the…",
-   "url": "http://arxiv.org/abs/2612.28721v1",
-   "date": "2026-12-17T14:01:02Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "SimplexFlow: Efficient Quantum Measurements at Scale",
-   "summary": "Efficient extraction of physical information from quantum systems is essential for realizing quantum advantage, yet estimating complex observables, such as molecular Hamiltonians, can incur prohibitive sampling costs. Despite substantial progress in reducing…",
-   "url": "http://arxiv.org/abs/2612.27102v1",
-   "date": "2026-12-16T18:12:17Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Quantum HiPPO State-Space Memory via Schrödingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
-   "summary": "Structured State Space Models (SSMs) built on High-order Polynomial Projection Operators (HiPPO) compress long sequential histories via linear ordinary differential equations (ODEs), yet existing quantum SSM proposals wrap variational circuits around…",
-   "url": "http://arxiv.org/abs/2612.26402v1",
-   "date": "2026-12-16T11:34:56Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Coherent spin control of an engineered fluorescent protein at room temperature",
-   "summary": "Engineered fluorescent proteins have recently been shown to host optically addressable electron spins, raising the prospect of embedding quantum sensors at the heart of biological processes. However, coherent control of these spins at room temperature, a key…",
-   "url": "http://arxiv.org/abs/2612.25583v1",
-   "date": "2026-12-15T22:41:48Z"
   }
  ]
 }
