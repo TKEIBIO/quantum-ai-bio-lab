@@ -1,6 +1,150 @@
 {
- "updated": "2026-12-24T02:14:31+00:00",
+ "updated": "2026-12-25T02:09:43+00:00",
  "items": [
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "TQI’s Top Quantum Research Stories of 2026",
+   "summary": "Research is centered at the heart of the quantum industry. It&#8217;s not a complete exaggeration to suggest that the success of quantum companies is based &#8212; and will be based &#8212; on advances in science. But, this goes beyond that. Over the years,…",
+   "url": "https://thequantuminsider.com/2026/12/24/tqis-top-quantum-research-stories-of-2026/",
+   "date": "2026-12-24T12:00:52+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It",
+   "summary": "By Domenico Vicinanza, Associate Professor of Intelligent Systems and Data Science, Anglia Ruskin University For The Conversation In the last three decades, the internet has transformed daily life across the globe. Email and video calls have made it easy to…",
+   "url": "https://thequantuminsider.com/2026/12/24/the-conversation-the-quantum-internet-is-coming-heres-what-it-will-do-and-why-we-need-it/",
+   "date": "2026-12-24T11:41:40+00:00"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices",
+   "summary": "A central challenge in quantum error correction is to achieve both high encoding rates and large code distances under the connectivity constraints of quantum hardware. We introduce semi-hyperbolic tile codes by placing repeated stabilizer patterns on…",
+   "url": "http://arxiv.org/abs/2612.40289v1",
+   "date": "2026-12-24T04:21:15Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
+   "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must…",
+   "url": "http://arxiv.org/abs/2612.40287v1",
+   "date": "2026-12-24T04:18:56Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Measurement Geometry and the Identifiability of Quantum Entanglement",
+   "summary": "Entanglement is encoded in correlations whose accessibility depends on the geometry of the measurement, while their relevance depends on the target bipartition. We establish a geometric obstruction to entanglement identification: distinct states can have…",
+   "url": "http://arxiv.org/abs/2612.40278v1",
+   "date": "2026-12-24T04:11:42Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
+   "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give…",
+   "url": "http://arxiv.org/abs/2612.40272v1",
+   "date": "2026-12-24T04:01:55Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
+   "summary": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant…",
+   "url": "http://arxiv.org/abs/2612.40270v1",
+   "date": "2026-12-24T03:58:31Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
+   "summary": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal…",
+   "url": "http://arxiv.org/abs/2612.40265v1",
+   "date": "2026-12-24T03:53:46Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
+   "summary": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a…",
+   "url": "http://arxiv.org/abs/2612.40258v1",
+   "date": "2026-12-24T03:47:02Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Progress in Electrically Driven Quantum Dot Photon Sources",
+   "summary": "Electrically driven semiconductor quantum dots are promising sources of nonclassical light, combining scalability, compactness, and on-chip integrability through carrier injection rather than optical excitation. However, electrical operation also introduces…",
+   "url": "http://arxiv.org/abs/2612.40240v1",
+   "date": "2026-12-24T03:28:32Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms",
+   "summary": "Neutral Rydberg atomic systems have emerged as one of the leading platforms for the realization of scalable quantum computing. In this paper, we propose a scheme for constructing three-qubit quantum gates based on the Rydberg antiblockade effect. By…",
+   "url": "http://arxiv.org/abs/2612.40177v1",
+   "date": "2026-12-24T02:05:51Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Algebraic Rigidity and Statistical Equivalence of Quantum Systems",
+   "summary": "Within the group-theoretical formulation of quantum mechanics, we establish the algebraic rigidity of quantum characteristic functions and investigate the statistical equivalence of quantum systems. A quantum characteristic function is determined by the…",
+   "url": "http://arxiv.org/abs/2612.40167v1",
+   "date": "2026-12-24T01:58:30Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
+   "summary": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits.…",
+   "url": "http://arxiv.org/abs/2612.40163v1",
+   "date": "2026-12-24T01:52:26Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum limits on the charging waveform of batteries",
+   "summary": "How rapidly can the charging power of a quantum battery change? We establish a hierarchy of matrix and scalar bounds on the charging waveform by jointly constraining successive time derivatives of the stored energy. We derive their saturation conditions and…",
+   "url": "http://arxiv.org/abs/2612.40157v1",
+   "date": "2026-12-24T01:44:03Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer",
+   "summary": "Preparing Gibbs states on quantum computers offers a route to exploring equilibrium phases and finite-temperature dynamics. Here, we introduce a classically trainable variational ansatz for preparing approximate Gibbs states and use it to study a quantum spin…",
+   "url": "http://arxiv.org/abs/2612.40139v1",
+   "date": "2026-12-24T01:08:38Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition",
+   "summary": "Machine-learned force fields enable atomistic simulation at scale but inherit accuracy limitations from their training data. Quantum simulation can contribute high accuracy labels for challenging electronic structure cases. However, QPU throughput may limit…",
+   "url": "http://arxiv.org/abs/2612.40116v1",
+   "date": "2026-12-24T00:38:16Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Nonreciprocity-Enabled Dynamical Remote Charging of Quantum Batteries",
+   "summary": "Efficient remote charging is essential for quantum batteries in distributed quantum technologies,yet propagation delays in long distance architectures introduce nonMarkovian energy exchange,leading to persistent charger battery oscillations and inefficient…",
+   "url": "http://arxiv.org/abs/2612.40109v1",
+   "date": "2026-12-24T00:26:52Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Fourth-order quantum master equation for ab initio relaxation of metastable molecular spins",
+   "summary": "Predicting the relaxation and decoherence dynamics of molecular spins is crucial for their application in quantum technologies. While standard rate models effectively capture population decay, tracking quantum coherence during multi-phonon processes requires…",
+   "url": "http://arxiv.org/abs/2612.39471v1",
+   "date": "2026-12-23T16:36:02Z"
+  },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
@@ -90,6 +234,22 @@
    "date": "2026-12-22T22:09:22+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Pricing the arrow of time in thermal processes",
+   "summary": "Even when a process preserves the Gibbs state, two successive configurations can occur more often in one order than in the other, and this preference gives the process an arrow of time. Here we determine what a battery must supply to create this arrow through…",
+   "url": "http://arxiv.org/abs/2612.37826v1",
+   "date": "2026-12-22T19:09:53Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "A witness of nonclassical information integration in artificial and living systems",
+   "summary": "A defining feature of many complex systems, from biological brains to artificial neural networks, is their ability to combine information distributed across their constituent parts into a coherent whole. Integrated information seeks to quantify this…",
+   "url": "http://arxiv.org/abs/2612.37608v2",
+   "date": "2026-12-22T18:02:14Z"
+  },
+  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions",
@@ -130,12 +290,20 @@
    "date": "2026-12-22T12:43:40+00:00"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Merlin Cyber and Keyfactor Partner on Federal PQC Readiness",
-   "summary": "Insider Brief Merlin Cyber and Keyfactor have partnered to help U.S. federal agencies identify cryptographic risks and prepare for the transition to post-quantum cryptography. The partnership combines Keyfactor&#8216;s AgileSec cryptographic discovery and…",
-   "url": "https://thequantuminsider.com/2026/12/22/merlin-cyber-keyfactor-federal-pqc-readiness/",
-   "date": "2026-12-22T08:00:00+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "The Role of a Multicenter Target in Hard Electron Scattering by Dressed Ions",
+   "summary": "We report on a target-induced reversal of the characteristic zero-degree binary-encounter electron (BEe) response in an extended molecular target. Absolute double-differential cross sections for electron emission in 9 MeV C$^{q+}$ ($q=3$-$5$) collisions with…",
+   "url": "http://arxiv.org/abs/2612.36567v1",
+   "date": "2026-12-22T08:50:43Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Nonreciprocal molecular phonon laser via coherent--dissipative interference",
+   "summary": "Unequal pump injection can favor one excitation port of a phonon laser even when optical transmission is reciprocal. We propose a nonreciprocal molecular phonon laser in which light reaches a plasmonic nanogap along two interfering paths. We take the ratio of…",
+   "url": "http://arxiv.org/abs/2612.36312v1",
+   "date": "2026-12-22T05:24:07Z"
   },
   {
    "source": "qcr",
@@ -146,6 +314,14 @@
    "date": "2026-12-22T00:05:26+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates",
+   "summary": "Trotterization approximates molecular time evolution by applying Hamiltonian-term exponentials in sequence. Because these terms generally do not commute, choosing a better ordering can reduce error at fixed Trotter order and step count. Simulation-driven…",
+   "url": "http://arxiv.org/abs/2612.36032v1",
+   "date": "2026-12-21T23:59:37Z"
+  },
+  {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
    "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
@@ -154,12 +330,60 @@
    "date": "2026-12-21T23:32:32+00:00"
   },
   {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Pasqal And FPT to Deploy 100+ Qubit Quantum Computer in Vietnam",
-   "summary": "Insider Brief Pasqal and FPT Corporation signed a seven-year agreement to deploy a 140-qubit neutral-atom quantum computer in Vietnam and offer quantum computing services across Asia. Expected to become operational in 2027, the Orion Gamma system will be…",
-   "url": "https://thequantuminsider.com/2026/12/21/pasqal-and-fpt-to-deploy-100-qubit-quantum-computer-in-vietnam/",
-   "date": "2026-12-21T12:55:21+00:00"
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Alignment and orientation of CH$_3$Br by optical and THz laser pulse",
+   "summary": "This work presents a theoretical study of the alignment and orientation of CH$_3$Br molecules induced by optical and terahertz (THz) laser pulses in the absence of a static electric field. The rotational dynamics of the symmetric top molecule is simulated by…",
+   "url": "http://arxiv.org/abs/2612.35746v1",
+   "date": "2026-12-21T19:51:44Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Quantum Machine-Learning Heads on DeepVariant Representations: Accuracy, Attribution and the Path to Quantum Hardware",
+   "summary": "Before quantum machine learning (QML) can be useful in genomics, it has to work inside the pipelines that produce genomic results. Yet it is often evaluated on isolated benchmarks. We measure what a quantum component adds when it is attached to DeepVariant, a…",
+   "url": "http://arxiv.org/abs/2612.34688v1",
+   "date": "2026-12-21T12:47:06Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Two-Stage Quantum-Walk Algorithm for Constrained Combinatorial Optimization: Protein Folding on a Tetrahedral Lattice",
+   "summary": "The exponential growth of the conformational search space makes protein structure prediction a promising candidate for quantum advantage. However, quantum optimisation of lattice protein models faces two challenges: (1) the fraction of self-avoiding…",
+   "url": "http://arxiv.org/abs/2612.34632v1",
+   "date": "2026-12-21T12:15:12Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Quantum Epistasis Model: Learning Higher-Order Protein Fitness Dependencies from Pairwise Quantum Interactions",
+   "summary": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these…",
+   "url": "http://arxiv.org/abs/2612.34612v1",
+   "date": "2026-12-21T11:59:46Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Candidate Open-Quantum-System Design Principles from Biological Magnetoreceptors to Biomimetic Spin Qubits: Subnormalized Dynamics and Candidate Control Strategies",
+   "summary": "Living organisms and biomimetic quantum technologies share a central challenge: sustaining electron-spin coherence in warm, noisy environments. Photoinduced spin-correlated radical pairs (SCRPs), such as flavin--tryptophan ($\\mathrm{FAD}^{\\bullet…",
+   "url": "http://arxiv.org/abs/2612.32487v1",
+   "date": "2026-12-19T18:32:00Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Calibrated finite-shot energy estimation in molecular subspaces",
+   "summary": "Reducing variance can make molecular energy intervals less reliable when bias persists. We study four operator banks whose Hartree-Fock reference makes every target classically computable. Enforcing equality within the spin sector reduced counting variance…",
+   "url": "http://arxiv.org/abs/2612.31955v1",
+   "date": "2026-12-19T05:19:29Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
+   "summary": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical…",
+   "url": "http://arxiv.org/abs/2612.30509v1",
+   "date": "2026-12-18T11:02:01Z"
   }
  ]
 }
