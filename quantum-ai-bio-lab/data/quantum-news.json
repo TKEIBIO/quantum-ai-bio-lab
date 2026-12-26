@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-25T02:09:43+00:00",
+ "updated": "2026-12-26T02:02:15+00:00",
  "items": [
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum optics with native excitations of a quantum magnet",
+   "summary": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we…",
+   "url": "http://arxiv.org/abs/2612.41438v1",
+   "date": "2026-12-24T18:58:18Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
+   "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen…",
+   "url": "http://arxiv.org/abs/2612.41425v1",
+   "date": "2026-12-24T18:54:45Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Classical Obfuscation of Quantum Channels",
+   "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions…",
+   "url": "http://arxiv.org/abs/2612.41419v1",
+   "date": "2026-12-24T18:51:44Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
+   "summary": "Quantum Fisher information (QFI) has emerged as a key quantum information tool to characterize multi-partite entanglement in condensed matter systems. In this work, we investigate the properties of QFI in ground states with spontaneously broken continuous…",
+   "url": "http://arxiv.org/abs/2612.41417v1",
+   "date": "2026-12-24T18:50:37Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
+   "summary": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology…",
+   "url": "http://arxiv.org/abs/2612.41411v1",
+   "date": "2026-12-24T18:45:31Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Particle-based partial transpose and negativity for indistinguishable particles",
+   "summary": "We introduce a particle-based negativity for indistinguishable bosons and fermions that certifies correlations beyond convex mixtures of condensates or Slater determinants directly from few-body reduced density matrices (RDMs). We establish bounds on the…",
+   "url": "http://arxiv.org/abs/2612.41374v1",
+   "date": "2026-12-24T18:25:26Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
+   "summary": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates…",
+   "url": "http://arxiv.org/abs/2612.41324v1",
+   "date": "2026-12-24T17:49:04Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "No Liouvillian Formula for the Relative Entropy of Entanglement of Two Qubits",
+   "summary": "For almost all full-rank two-qubit entangled states, within any nonempty open interval in which the state remains entangled, the relative entropy of entanglement as a function of the white-noise fraction admits no Liouvillian expression. We rotate a…",
+   "url": "http://arxiv.org/abs/2612.41314v1",
+   "date": "2026-12-24T17:41:08Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Conditional Entanglement of Mutual Information is Dimension-Independent Faithful",
+   "summary": "Let $T$ denote half the trace-norm distance from a bipartite state $ρ$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(ρ)\\ge T^2/\\ln 2$. The constant is optimal uniformly in dimension. In fact,…",
+   "url": "http://arxiv.org/abs/2612.41308v1",
+   "date": "2026-12-24T17:37:49Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
+   "summary": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead.…",
+   "url": "http://arxiv.org/abs/2612.41299v1",
+   "date": "2026-12-24T17:31:44Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "There is silence in the primes",
+   "summary": "We propose a quantum-measurement approach to the zeros of the Riemann zeta function and Dirichlet $L$ functions, in which arithmetic information is encoded in the detector rather than in the Hamiltonian. The universal reference dynamics is generated by the…",
+   "url": "http://arxiv.org/abs/2612.41296v1",
+   "date": "2026-12-24T17:29:57Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Exact Locality Bound for Two-Qubit Werner States",
+   "summary": "Whether general quantum measurements can reveal Bell nonlocality in states that are local under projective measurements is a long-standing open question. We prove that they cannot for two-qubit Werner states: a local hidden-variable (LHV) model for arbitrary…",
+   "url": "http://arxiv.org/abs/2612.41286v1",
+   "date": "2026-12-24T17:18:12Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum theory from correlations",
+   "summary": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the…",
+   "url": "http://arxiv.org/abs/2612.41279v1",
+   "date": "2026-12-24T17:14:10Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "And spacetime emerges as already being",
+   "summary": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date. But when one tries to combine it with quantum theory, internal tensions of quantum theory seem to be amplified in the context of a block universe, eg.…",
+   "url": "http://arxiv.org/abs/2612.41271v1",
+   "date": "2026-12-24T17:08:57Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
+   "summary": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring…",
+   "url": "http://arxiv.org/abs/2612.41267v1",
+   "date": "2026-12-24T17:07:56Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?",
+   "summary": "Night-migratory songbirds can detect Earth's magnetic field within minutes of takeoff, even on moonless nights. The leading explanation is a light-driven radical-pair reaction in the retinal protein cryptochrome 4a (CRY4a). Earlier theory bounded the…",
+   "url": "http://arxiv.org/abs/2612.41083v1",
+   "date": "2026-12-24T14:54:21Z"
+  },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
@@ -18,54 +146,6 @@
    "date": "2026-12-24T11:41:40+00:00"
   },
   {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices",
-   "summary": "A central challenge in quantum error correction is to achieve both high encoding rates and large code distances under the connectivity constraints of quantum hardware. We introduce semi-hyperbolic tile codes by placing repeated stabilizer patterns on…",
-   "url": "http://arxiv.org/abs/2612.40289v1",
-   "date": "2026-12-24T04:21:15Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Dual-Interaction Wave Dynamics: Phase-Coherent Interference and Dissipative Integration in Computational Wave Systems",
-   "summary": "Simulating driven-dissipative wave systems and modeling asynchronous continuous-time sequences share a core computational challenge. Both tasks must preserve phase-coherent relational interactions across distributed modes. At the same time, they must…",
-   "url": "http://arxiv.org/abs/2612.40287v1",
-   "date": "2026-12-24T04:18:56Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Measurement Geometry and the Identifiability of Quantum Entanglement",
-   "summary": "Entanglement is encoded in correlations whose accessibility depends on the geometry of the measurement, while their relevance depends on the target bipartition. We establish a geometric obstruction to entanglement identification: distinct states can have…",
-   "url": "http://arxiv.org/abs/2612.40278v1",
-   "date": "2026-12-24T04:11:42Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Gap-Agnostic Ground-State Preparation via Quantum Bandits",
-   "summary": "Preparing the ground state of a Hamiltonian is a central task in quantum computation. Existing near-optimal algorithms assume both a known lower bound on the spectral gap and access to an initial state with guaranteed ground-state overlap. We give…",
-   "url": "http://arxiv.org/abs/2612.40272v1",
-   "date": "2026-12-24T04:01:55Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "CASCO: Communication-Aware Circuit Co-Design Compiler for Zoned Neutral-Atom Architectures",
-   "summary": "Neutral-atom quantum computers (NAQCs) partition the atom array into long-lived storage zones and Rydberg-active entanglement zones. On such zoned hardware, atom transfer between zones takes ~42x longer than a Rydberg pulse, making movement the dominant…",
-   "url": "http://arxiv.org/abs/2612.40270v1",
-   "date": "2026-12-24T03:58:31Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Generalized Relativistic Bregman-Nesterov Dynamics for Optimization and Quantum Implementation",
-   "summary": "We propose a relativistic quantum generalization of Euclidean Bregman dynamics for high-dimensional optimization. Starting from the Bregman Lagrangian, we replace the quadratic kinetic term with its relativistic counterpart, while keeping the same temporal…",
-   "url": "http://arxiv.org/abs/2612.40265v1",
-   "date": "2026-12-24T03:53:46Z"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
@@ -74,68 +154,12 @@
    "date": "2026-12-24T03:47:02Z"
   },
   {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Progress in Electrically Driven Quantum Dot Photon Sources",
-   "summary": "Electrically driven semiconductor quantum dots are promising sources of nonclassical light, combining scalability, compactness, and on-chip integrability through carrier injection rather than optical excitation. However, electrical operation also introduces…",
-   "url": "http://arxiv.org/abs/2612.40240v1",
-   "date": "2026-12-24T03:28:32Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Fast and robust implementation of three-qubit quantum gates via an auxiliary level of Rydberg atoms",
-   "summary": "Neutral Rydberg atomic systems have emerged as one of the leading platforms for the realization of scalable quantum computing. In this paper, we propose a scheme for constructing three-qubit quantum gates based on the Rydberg antiblockade effect. By…",
-   "url": "http://arxiv.org/abs/2612.40177v1",
-   "date": "2026-12-24T02:05:51Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Algebraic Rigidity and Statistical Equivalence of Quantum Systems",
-   "summary": "Within the group-theoretical formulation of quantum mechanics, we establish the algebraic rigidity of quantum characteristic functions and investigate the statistical equivalence of quantum systems. A quantum characteristic function is determined by the…",
-   "url": "http://arxiv.org/abs/2612.40167v1",
-   "date": "2026-12-24T01:58:30Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Trapped charge from ionizing radiation in silicon spin-qubit devices",
-   "summary": "Ionizing radiation creates electron-hole pairs in the substrate of semiconductor quantum processors, and the charge that is trapped near the qubits shifts their operating points. We present a model of this charge channel for gate-defined silicon spin qubits.…",
-   "url": "http://arxiv.org/abs/2612.40163v1",
-   "date": "2026-12-24T01:52:26Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum limits on the charging waveform of batteries",
-   "summary": "How rapidly can the charging power of a quantum battery change? We establish a hierarchy of matrix and scalar bounds on the charging waveform by jointly constraining successive time derivatives of the stored energy. We derive their saturation conditions and…",
-   "url": "http://arxiv.org/abs/2612.40157v1",
-   "date": "2026-12-24T01:44:03Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Classically trained IQP ensembles for Gibbs state preparation on a quantum computer",
-   "summary": "Preparing Gibbs states on quantum computers offers a route to exploring equilibrium phases and finite-temperature dynamics. Here, we introduce a classically trainable variational ansatz for preparing approximate Gibbs states and use it to study a quantum spin…",
-   "url": "http://arxiv.org/abs/2612.40139v1",
-   "date": "2026-12-24T01:08:38Z"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Quantum-Enhanced Machine-Learned Force Fields: A Hybrid End-to-End Workflow for Precursor Design in Semiconductor Atomic Layer Deposition",
    "summary": "Machine-learned force fields enable atomistic simulation at scale but inherit accuracy limitations from their training data. Quantum simulation can contribute high accuracy labels for challenging electronic structure cases. However, QPU throughput may limit…",
    "url": "http://arxiv.org/abs/2612.40116v1",
    "date": "2026-12-24T00:38:16Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Nonreciprocity-Enabled Dynamical Remote Charging of Quantum Batteries",
-   "summary": "Efficient remote charging is essential for quantum batteries in distributed quantum technologies,yet propagation delays in long distance architectures introduce nonMarkovian energy exchange,leading to persistent charger battery oscillations and inefficient…",
-   "url": "http://arxiv.org/abs/2612.40109v1",
-   "date": "2026-12-24T00:26:52Z"
   },
   {
    "source": "arxiv-bio",
@@ -168,6 +192,14 @@
    "summary": "Insider Brief AUDC and Quantum Chain have signed an MoU to explore post-quantum cryptography-based stablecoin infrastructure across Australia and New Zealand. The proposed initiative will assess native issuance of AUDD and NZDSC on Quantum Chain&#8216;s…",
    "url": "https://thequantuminsider.com/2026/12/23/audc-quantum-chain-post-quantum-stablecoin-infrastructure/",
    "date": "2026-12-23T07:00:00+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Study of $N Ω$ dibaryons using a quantum-computing method",
+   "summary": "As an application of quantum computing to exotic hadrons, $N Ω$ dibaryons are investigated by using phenomenological potentials describing the $N$ and $Ω$ interaction. This work is not intended to show a supremacy of quantum computers over the classical ones,…",
+   "url": "http://arxiv.org/abs/2612.38289v1",
+   "date": "2026-12-23T04:20:24Z"
   },
   {
    "source": "qcr",
@@ -368,22 +400,6 @@
    "summary": "Living organisms and biomimetic quantum technologies share a central challenge: sustaining electron-spin coherence in warm, noisy environments. Photoinduced spin-correlated radical pairs (SCRPs), such as flavin--tryptophan ($\\mathrm{FAD}^{\\bullet…",
    "url": "http://arxiv.org/abs/2612.32487v1",
    "date": "2026-12-19T18:32:00Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Calibrated finite-shot energy estimation in molecular subspaces",
-   "summary": "Reducing variance can make molecular energy intervals less reliable when bias persists. We study four operator banks whose Hartree-Fock reference makes every target classically computable. Enforcing equality within the spin sector reduced counting variance…",
-   "url": "http://arxiv.org/abs/2612.31955v1",
-   "date": "2026-12-19T05:19:29Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Agentic quantum chemistry for predicting ultrafast molecular observables",
-   "summary": "Predicting the outcome of an ultrafast molecular experiment provides one of the most stringent benchmarks for modern quantum mechanical models. Such predictions often require combining electronic-structure calculations, molecular dynamics and a theoretical…",
-   "url": "http://arxiv.org/abs/2612.30509v1",
-   "date": "2026-12-18T11:02:01Z"
   }
  ]
 }
