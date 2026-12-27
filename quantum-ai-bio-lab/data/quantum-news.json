@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-26T02:02:15+00:00",
+ "updated": "2026-12-27T01:10:37+00:00",
  "items": [
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?",
+   "summary": "Insider brief Scott Pakin, a computer scientist at Los Alamos National Laboratory and chief scientist on the Quantum Science Center’s leadership team, calls today’s quantum computers “interesting toys” and “physics experiments” in the latest episode of The…",
+   "url": "https://thequantuminsider.com/2026/12/26/quantum-computers-keep-breaking-records-so-why-does-a-los-alamos-scientist-call-them-just-toys/",
+   "date": "2026-12-26T13:04:10+00:00"
+  },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
@@ -312,14 +320,6 @@
    "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant…",
    "url": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
    "date": "2026-12-22T12:55:10+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "TQI’s 5 Most-Read Quantum Security Stories of 2026",
-   "summary": "As artificial intelligence and quantum computing matured in 2026, cryptography was &#8212; by no means an exaggeration and perhaps an understatement &#8212; one of the biggest topics in the quantum industry and unquestionably the biggest story in the quantum…",
-   "url": "https://thequantuminsider.com/2026/12/22/tqis-5-most-read-quantum-security-stories-of-2026/",
-   "date": "2026-12-22T12:43:40+00:00"
   },
   {
    "source": "arxiv-bio",
