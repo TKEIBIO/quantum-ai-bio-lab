@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-27T01:10:37+00:00",
+ "updated": "2026-12-28T01:56:12+00:00",
  "items": [
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure",
+   "summary": "Seoul has announced a KRW 63.1 billion (~$47.1 million) quantum industry promotion plan through 2030 to drive industrial adoption, infrastructure development, and workforce training. Designated as a national quantum computing cluster, the city's strategy…",
+   "url": "https://quantumcomputingreport.com/seoul-allocates-krw-63-1-billion-47-1m-through-2030-for-industrial-quantum-adoption-and-packaging-infrastructure/",
+   "date": "2026-12-27T01:16:24+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027",
+   "summary": "Srsti Quantum and SRMIST unveiled India's domestically developed 10-qubit superconducting transmon processor in Amaravati, targeting 65 qubits by mid-2027 and 100 qubits by the end of 2027. The Quantum Leap Day event also featured announcements for an open…",
+   "url": "https://quantumcomputingreport.com/srsti-quantum-and-srmist-unveil-10-qubit-superconducting-processor-in-amaravati-target-65-qubits-in-mid-2027/",
+   "date": "2026-12-27T01:03:31+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration",
+   "summary": "The U.S.-China Economic and Security Review Commission's 2026 report urges Congress to mandate and fund an accelerated, binding federal migration to post-quantum cryptography. Citing severe agency readiness gaps and ongoing \"Harvest Now, Decrypt Later\"…",
+   "url": "https://quantumcomputingreport.com/uscc-urges-congress-to-mandate-binding-federal-post-quantum-cryptography-migration/",
+   "date": "2026-12-27T00:16:22+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber",
+   "summary": "Researchers from Waseda University, RIKEN, and NICT have coupled an average of 155 individually addressable cesium atoms to a single optical nanofiber using holographic optical tweezers. This architecture achieves long trap lifetimes without active cooling…",
+   "url": "https://quantumcomputingreport.com/waseda-riken-and-nict-couple-over-100-individually-addressable-atoms-to-a-single-optical-nanofiber/",
+   "date": "2026-12-26T23:53:06+00:00"
+  },
   {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
@@ -258,22 +290,6 @@
    "date": "2026-12-22T22:47:33+00:00"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Podcast with Nicholas Sergeant, Vice President – General Manager Quantum Technology Solutions at GlobalFoundries",
-   "summary": "Nicholas Sergeant explains what changes when quantum hardware moves from 4-, 6- and 8-inch lab lines into a 300-millimeter foundry. He argues that the main gain is reliability and performance as qubit counts grow, with lower prices coming after and also…",
-   "url": "https://quantumcomputingreport.com/podcast-with-nicholas-sergeant-vice-president-general-manager-quantum-technology-solutions-at-globalfoundries/",
-   "date": "2026-12-22T22:10:20+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "Infleqtion to Acquire Rydberg Technologies and Its Berlin Photonics Affiliate to Scale Quantum RF Sensing",
-   "summary": "Infleqtion has agreed to acquire Rydberg Technologies and its German affiliate, Rydberg Photonics, to scale neutral-atom quantum radio-frequency sensing for commercial and national security markets. The deal integrates Rydberg's precision RF instruments and…",
-   "url": "https://quantumcomputingreport.com/infleqtion-to-acquire-rydberg-technologies-and-its-berlin-photonics-affiliate-to-scale-quantum-rf-sensing/",
-   "date": "2026-12-22T22:09:22+00:00"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Pricing the arrow of time in thermal processes",
@@ -338,28 +354,12 @@
    "date": "2026-12-22T05:24:07Z"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "U.S. Department of Energy FY 2027 Open Solicitation Funds Quantum Routing, Materials, Bioimaging, and Nuclear Physics QIS",
-   "summary": "The U.S. Department of Energy's FY 2027 Open Solicitation allocates approximately $400 million across six core program offices to fund research in Quantum Information Science, including quantum routing, materials, bioimaging, and nuclear physics. Eligible…",
-   "url": "https://quantumcomputingreport.com/u-s-department-of-energy-fy-2027-open-solicitation-funds-quantum-routing-materials-bioimaging-and-nuclear-physics-qis/",
-   "date": "2026-12-22T00:05:26+00:00"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Efficient Trotter Term Ordering for Molecular Hamiltonians Using Perturbative Estimates",
    "summary": "Trotterization approximates molecular time evolution by applying Hamiltonian-term exponentials in sequence. Because these terms generally do not commute, choosing a better ordering can reduce error at fixed Trotter order and step count. Simulation-driven…",
    "url": "http://arxiv.org/abs/2612.36032v1",
    "date": "2026-12-21T23:59:37Z"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "IBM Silicon Spin Qubit Team Demonstrates Multi-Code QEC and Sub-ppm Repetition Codes on 18-Qubit Processor",
-   "summary": "The IBM Silicon Spin Qubit Team demonstrated multi-round quantum error correction across three codes on an 18-qubit silicon processor using a cryoCMOS controller. By mitigating spin-state leakage with reset-if-leaked units, they stabilized surface-code…",
-   "url": "https://quantumcomputingreport.com/ibm-silicon-spin-qubit-team-demonstrates-multi-code-qec-and-sub-ppm-repetition-codes-on-18-qubit-processor/",
-   "date": "2026-12-21T23:32:32+00:00"
   },
   {
    "source": "arxiv-bio",
