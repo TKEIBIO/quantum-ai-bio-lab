@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-28T01:56:12+00:00",
+ "updated": "2026-12-29T04:07:11+00:00",
  "items": [
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Israel Allocates NIS 250 Million ($75M USD) for National Quantum Computing Center in Jerusalem",
+   "summary": "Israel is establishing a national quantum computing center in Jerusalem backed by a total investment of NIS 250 million ($75 million). Construction of the Jerusalem facility is scheduled for completion toward the end of 2027, with the objective of providing…",
+   "url": "https://quantumcomputingreport.com/israel-allocates-nis-250-million-75m-usd-for-national-quantum-computing-center-in-jerusalem/",
+   "date": "2026-12-28T20:18:38+00:00"
+  },
+  {
+   "source": "qcr",
+   "sourceName": "Quantum Computing Report",
+   "title": "Podcast with Sanket Deshpande & Aishwarya Das, Cofounders of Dirac Labs",
+   "summary": "Sanket Deshpande and Aishwarya Das, co-founders of Dirac Labs, explain how tiny variations in Earth's magnetic field can correct the drift of inertial sensors, why they chose nitrogen-vacancy diamond sensors, which are less sensitive today, because a…",
+   "url": "https://quantumcomputingreport.com/podcast-with-sanket-deshpande-aishwarya-das-cofounders-of-dirac-labs/",
+   "date": "2026-12-28T18:56:58+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
+   "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design,…",
+   "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
+   "date": "2026-12-28T09:12:11+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
+   "summary": "One of our end&#8211;of-year traditions at The Quantum Insider is to gather quantum-related predictions about the upcoming year from experts around the world. The list has grown from just a few &#8212; that were gathered primarily through a combination of…",
+   "url": "https://thequantuminsider.com/2026/12/28/where-is-quantum-headed-in-2027-we-asked-the-experts/",
+   "date": "2026-12-28T08:57:07+00:00"
+  },
+  {
+   "source": "tqi",
+   "sourceName": "The Quantum Insider",
+   "title": "Guest Post: Quantum Computing Predictions for 2027",
+   "summary": "Guest Post By Dr Ellen Devereux, Chief Quantum Strategist at Fsas Technologies, a Fujitsu Company. For years, quantum computing (QC) has been discussed in extremes. Either it is portrayed as a revolutionary force about to transform industries overnight, or it…",
+   "url": "https://thequantuminsider.com/2026/12/28/quantum-computing-predictions-2027-infrastructure-applications/",
+   "date": "2026-12-28T08:00:00+00:00"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -44,122 +84,122 @@
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum optics with native excitations of a quantum magnet",
-   "summary": "Controlled quantum excitations offer a way to investigate the dynamics of correlated matter. We construct a source of clean, propagating excitations native to a quantum-critical spin chain by driving a local Zeeman defect. In the ideal continuum theory, we…",
-   "url": "http://arxiv.org/abs/2612.41438v1",
-   "date": "2026-12-24T18:58:18Z"
+   "title": "Uniqueness of the complex SIC in dimension four",
+   "summary": "We prove that any two sets of sixteen distinct equiangular lines in $\\mathbb{C}^4$ are unitarily equivalent. In particular, every such set is a Weyl--Heisenberg orbit. If four lines admit unit representatives with all six inner products positive, the overlaps…",
+   "url": "http://arxiv.org/abs/2612.42474v1",
+   "date": "2026-12-26T02:05:58Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Automating Coherent-Error Compensation with a Learned Quantum Compiler",
-   "summary": "Coherent errors can accumulate rapidly in quantum circuits; effective compensation requires deciding what hardware behavior to measure and how those measurements should modify a target circuit. Existing context-aware compilers rely on manually chosen…",
-   "url": "http://arxiv.org/abs/2612.41425v1",
-   "date": "2026-12-24T18:54:45Z"
+   "title": "Least-squeezing reference vacua: instability, canonical charts and cosmological perturbations",
+   "summary": "A squeezing parameter has meaning only relative to a reference vacuum. For a stable mode the instantaneous ground state is the natural reference; for an unstable or marginal mode, such as a cosmological perturbation outside the Hubble radius, there is none,…",
+   "url": "http://arxiv.org/abs/2612.42456v1",
+   "date": "2026-12-26T01:18:11Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Classical Obfuscation of Quantum Channels",
-   "summary": "We construct a reusable, non-interactive classical obfuscator for all polynomial-size quantum circuits in the classical oracle model, assuming post-quantum one-way functions. An obfuscated program consists of a public string and hidden classical functions…",
-   "url": "http://arxiv.org/abs/2612.41419v1",
-   "date": "2026-12-24T18:51:44Z"
+   "title": "Repeat-until-success for arbitrary single-qubit unitary synthesis with Clifford$+T$",
+   "summary": "Repeat-until-success circuits and circuits with fallback approximate single-qubit gates with fewer $T$ gates than ancilla-free Clifford$+T$ circuits, but existing protocols approximate $z$ rotations, so a general unitary needs three of them. We compile an…",
+   "url": "http://arxiv.org/abs/2612.42357v1",
+   "date": "2026-12-25T19:39:18Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Continuous Symmetry Breaking and Multi-partite Entanglement Witness",
-   "summary": "Quantum Fisher information (QFI) has emerged as a key quantum information tool to characterize multi-partite entanglement in condensed matter systems. In this work, we investigate the properties of QFI in ground states with spontaneously broken continuous…",
-   "url": "http://arxiv.org/abs/2612.41417v1",
-   "date": "2026-12-24T18:50:37Z"
+   "title": "Universal Dephasing Crossover in Qubit Detector Calibration",
+   "summary": "Quantum memory offers a means of improving detector calibration, yet how this advantage develops as detector noise decreases and the number of uses increases remains unresolved. By separating rotations of the detector effects from other parameter variations,…",
+   "url": "http://arxiv.org/abs/2612.42337v1",
+   "date": "2026-12-25T18:53:25Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Classifying transversal non-Clifford gates on quantum LDPC codes via cohomology operation and topology: generating the full diagonal Clifford hierarchies",
-   "summary": "We develop a classification of the constant-depth logical gates of quantum low-density parity-check (qLDPC) codes that arise from cohomology operations and topology. Its guiding principle is that a gate is determined by two pieces of data: the cohomology…",
-   "url": "http://arxiv.org/abs/2612.41411v1",
-   "date": "2026-12-24T18:45:31Z"
+   "title": "A matrix potential from coherent qubit transport",
+   "summary": "Two channels can transmit a qubit with the same probability and allow perfect recovery on success, yet disagree when the two routes are compared coherently. We model each transfer as a two-step process in which the receiver accepts the carrier before the…",
+   "url": "http://arxiv.org/abs/2612.42335v1",
+   "date": "2026-12-25T18:48:35Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Particle-based partial transpose and negativity for indistinguishable particles",
-   "summary": "We introduce a particle-based negativity for indistinguishable bosons and fermions that certifies correlations beyond convex mixtures of condensates or Slater determinants directly from few-body reduced density matrices (RDMs). We establish bounds on the…",
-   "url": "http://arxiv.org/abs/2612.41374v1",
-   "date": "2026-12-24T18:25:26Z"
+   "title": "Absolutely PPT states have Schmidt number at most two",
+   "summary": "A bipartite quantum state is absolutely PPT if every global unitary conjugate of it has positive partial transpose. It is an open question whether or not every such state is separable. We make substantial progress on this problem by showing that every…",
+   "url": "http://arxiv.org/abs/2612.42279v1",
+   "date": "2026-12-25T16:48:38Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Trading qubit count for runtime in fermionic quantum computation and simulation",
-   "summary": "Quantum computation and many-body simulation are limited by the number of qubits available in current quantum devices, making it highly desirable to reduce the number of qubits that quantum algorithms require. In this work, we consider circuits of matchgates…",
-   "url": "http://arxiv.org/abs/2612.41324v1",
-   "date": "2026-12-24T17:49:04Z"
+   "title": "Magnetic confinement, spectral structure, and axial transport of Dirac fermions on helicoidal surfaces",
+   "summary": "We study massless Dirac quasiparticles on an infinite helicoid in a uniform axial magnetic field within a specified intrinsic continuum-surface model. The surface geometry produces a normal magnetic component that reverses sign across the axis and reduces the…",
+   "url": "http://arxiv.org/abs/2612.42269v1",
+   "date": "2026-12-25T16:36:13Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "No Liouvillian Formula for the Relative Entropy of Entanglement of Two Qubits",
-   "summary": "For almost all full-rank two-qubit entangled states, within any nonempty open interval in which the state remains entangled, the relative entropy of entanglement as a function of the white-noise fraction admits no Liouvillian expression. We rotate a…",
-   "url": "http://arxiv.org/abs/2612.41314v1",
-   "date": "2026-12-24T17:41:08Z"
+   "title": "Magic Gives SYK Its Spacetime",
+   "summary": "We study the relation between quantum magic and holographic spacetime in the Sachdev-Ye-Kitaev (SYK) model. We show that the Kourkoulou-Maldacena (KM) boundary states are exact Majorana stabilizer states with zero magic. The Euclidean time-evolved states are…",
+   "url": "http://arxiv.org/abs/2612.42261v1",
+   "date": "2026-12-25T16:29:22Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Conditional Entanglement of Mutual Information is Dimension-Independent Faithful",
-   "summary": "Let $T$ denote half the trace-norm distance from a bipartite state $ρ$ to the separable set. We prove that the conditional entanglement of mutual information in bits satisfies $E_I(ρ)\\ge T^2/\\ln 2$. The constant is optimal uniformly in dimension. In fact,…",
-   "url": "http://arxiv.org/abs/2612.41308v1",
-   "date": "2026-12-24T17:37:49Z"
+   "title": "A Resource Theory Induced by the Reduction Constraint for Bipartite States",
+   "summary": "The positive-partial-transpose (PPT) criterion has played a dual role in entanglement theory: it identifies a tractable free-state relaxation and induces a class of operations under which entanglement conversion admits semidefinite formulations. Recently, the…",
+   "url": "http://arxiv.org/abs/2612.42255v1",
+   "date": "2026-12-25T16:19:03Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "A Superquadratic Quantum Speedup in the Random Oracle Model",
-   "summary": "We study classical simulation of quantum query algorithms in the random oracle model, where the input is a uniformly random bit string. Aaronson and Ambainis conjectured that such a simulation is possible on most inputs with only polynomial query overhead.…",
-   "url": "http://arxiv.org/abs/2612.41299v1",
-   "date": "2026-12-24T17:31:44Z"
+   "title": "Inter-Module Surface-Code Communication at Full Distance with $\\boldsymbol{d}$ Noisy Links and $\\boldsymbol{d/2}$ Rounds",
+   "summary": "Modular architectures are a promising route to large-scale fault-tolerant quantum computers. However, the links between modules are much noisier than the gates within a module, so the number of inter-module links and rounds should be kept small. In the…",
+   "url": "http://arxiv.org/abs/2612.42235v1",
+   "date": "2026-12-25T15:44:50Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "There is silence in the primes",
-   "summary": "We propose a quantum-measurement approach to the zeros of the Riemann zeta function and Dirichlet $L$ functions, in which arithmetic information is encoded in the detector rather than in the Hamiltonian. The universal reference dynamics is generated by the…",
-   "url": "http://arxiv.org/abs/2612.41296v1",
-   "date": "2026-12-24T17:29:57Z"
+   "title": "Experimentally Detecting Noisy Entanglement without Full State Tomography",
+   "summary": "Quantifying entanglement in realistic noisy environments remains a central challenge in both fundamental quantum science and quantum technologies. In this paper, we devise an efficient method for characterizing noisy entanglement directly from measurement…",
+   "url": "http://arxiv.org/abs/2612.42229v1",
+   "date": "2026-12-25T15:35:39Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Exact Locality Bound for Two-Qubit Werner States",
-   "summary": "Whether general quantum measurements can reveal Bell nonlocality in states that are local under projective measurements is a long-standing open question. We prove that they cannot for two-qubit Werner states: a local hidden-variable (LHV) model for arbitrary…",
-   "url": "http://arxiv.org/abs/2612.41286v1",
-   "date": "2026-12-24T17:18:12Z"
+   "title": "Quantum Antennas beyond the Chu Limit",
+   "summary": "For almost eighty years the Chu limit has told engineers how fast an antenna much smaller than the wavelength can radiate. It governs ordinary antennas, which add no power, send and receive alike, and store no energy at rest. Molecules and superconducting…",
+   "url": "http://arxiv.org/abs/2612.42218v1",
+   "date": "2026-12-25T15:17:14Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum theory from correlations",
-   "summary": "Quantum mechanics describes nature through an abstract mathematical formalism, yet experiments record only the statistics of their outcomes. Do these statistics force the formalism, or could a different theory reproduce them? Here we show that the…",
-   "url": "http://arxiv.org/abs/2612.41279v1",
-   "date": "2026-12-24T17:14:10Z"
+   "title": "On the Difficulty of Linearizing the Allen-Cahn Equation for Quantum Acceleration",
+   "summary": "Linearization is one of the main methods for efficiently simulating nonlinear systems on a quantum computer. By embedding the original state variables in a higher-dimensional space, linearization allows us to represent the time evolution as linear dynamics…",
+   "url": "http://arxiv.org/abs/2612.42189v1",
+   "date": "2026-12-25T14:43:06Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
+   "summary": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from…",
+   "url": "http://arxiv.org/abs/2612.42182v1",
+   "date": "2026-12-25T14:34:21Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "And spacetime emerges as already being",
-   "summary": "Relativistic spacetime has incredible explanatory power and survived all experiments up to date. But when one tries to combine it with quantum theory, internal tensions of quantum theory seem to be amplified in the context of a block universe, eg.…",
-   "url": "http://arxiv.org/abs/2612.41271v1",
-   "date": "2026-12-24T17:08:57Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Tunable Coupling Scheme with Control-Free Coupler for Two-Qubit Gates",
-   "summary": "The superconducting platform is a leading candidate for fault-tolerant quantum computing (FTQC), where tunable couplers are key to fast, high-fidelity two-qubit gates. Conventional tunable couplers require a dedicated control line, adding crosstalk, wiring…",
-   "url": "http://arxiv.org/abs/2612.41267v1",
-   "date": "2026-12-24T17:07:56Z"
+   "title": "Nonlocal measurement in snapshots diagnosing gapped/gapless topology in a 2D Rydberg array",
+   "summary": "Programmable Rydberg atom arrays provide a promising platform for realizing various topological phases. In this work, we study symmetry-protected topological signatures of a two-dimensional Su-Schrieffer-Heeger spin model in Rydberg arrays using the $U(1)$…",
+   "url": "http://arxiv.org/abs/2612.42166v1",
+   "date": "2026-12-25T14:13:39Z"
   },
   {
    "source": "arxiv-bio",
@@ -274,22 +314,6 @@
    "date": "2026-12-22T22:54:56+00:00"
   },
   {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QTREX Advances Compact Microwave-Optical Transducers Following 1.1 GHz Coupling Result with Northeastern University",
-   "summary": "QTREX Quantum is advancing compact microwave-optical transducer modules for quantum computers, building on a Northeastern University study that achieved 1.1 GHz microwave-to-magnon coupling. Using QTREX's Quantum Monolith Platform, the design reduces device…",
-   "url": "https://quantumcomputingreport.com/qtrex-advances-compact-microwave-optical-transducers-following-1-1-ghz-coupling-result-with-northeastern-university/",
-   "date": "2026-12-22T22:47:57+00:00"
-  },
-  {
-   "source": "qcr",
-   "sourceName": "Quantum Computing Report",
-   "title": "QTREX Quantum Closes $16M GIS Acquisition, Launches Monolith Platform, and Expands U.S., Israeli, and Japanese Partnerships",
-   "summary": "QTREX Quantum completed a $16M acquisition of Global Inkjet Systems to internalize critical production controls and commercially launched its Quantum Monolith Platform for active cryogenic devices. Additionally, the company expanded its global partnerships…",
-   "url": "https://quantumcomputingreport.com/qtrex-quantum-closes-16m-gis-acquisition-launches-monolith-platform-and-expands-u-s-israeli-and-japanese-partnerships/",
-   "date": "2026-12-22T22:47:33+00:00"
-  },
-  {
    "source": "arxiv-bio",
    "sourceName": "arXiv · 양자 바이오",
    "title": "Pricing the arrow of time in thermal processes",
@@ -312,30 +336,6 @@
    "summary": "Insider’s Brief China is expanding its national quantum technology strategy to pursue fault-tolerant quantum computing, integrated space-ground quantum communications and high-precision quantum sensing, according to a congressional commission. The commission…",
    "url": "https://thequantuminsider.com/2026/12/22/from-submarine-detection-to-stolen-data-congressional-report-outlines-chinas-growing-quantum-ambitions/",
    "date": "2026-12-22T13:28:47+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Infleqtion Agrees to Acquire Rydberg Technologies to Expand Quantum RF Sensing",
-   "summary": "Insider Brief Infleqtion has signed a definitive agreement to acquire Rydberg Technologies and its Berlin-based affiliate, Rydberg Photonics, to expand its quantum RF sensing capabilities. The proposed acquisition combines the companies&#8217; Rydberg…",
-   "url": "https://thequantuminsider.com/2026/12/22/infleqtion-agrees-acquire-rydberg-technologies/",
-   "date": "2026-12-22T13:21:19+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Aalto University Secures €16.5 Million for Quantum and Space Research",
-   "summary": "Insider Brief The Technology Industries of Finland Centennial Foundation has awarded €16.5 million to two Aalto University-led research programmes covering scalable quantum computing and very low Earth orbit satellites. The €9 million SQLab project will…",
-   "url": "https://thequantuminsider.com/2026/12/22/aalto-university-16-5-million-quantum-space-research/",
-   "date": "2026-12-22T13:04:23+00:00"
-  },
-  {
-   "source": "tqi",
-   "sourceName": "The Quantum Insider",
-   "title": "Canada Announces Second Phase of Quantum Champions Program with $200 Million in Proposed Funding",
-   "summary": "Insider Brief Canada has announced Phase 2 of its Canadian Quantum Champions Program, with up to $200 million in proposed contributions to support domestic quantum computing companies. The funding aims to help eligible companies advance towards fault-tolerant…",
-   "url": "https://thequantuminsider.com/2026/12/22/canada-quantum-champions-program-phase-2-200-million/",
-   "date": "2026-12-22T12:55:10+00:00"
   },
   {
    "source": "arxiv-bio",
@@ -392,14 +392,6 @@
    "summary": "Reconstructing protein fitness landscapes from limited experimental measurements is challenging due to the combinatorial growth of genotype space and higher-order epistatic interactions. Walsh expansions provide an established framework for modeling these…",
    "url": "http://arxiv.org/abs/2612.34612v1",
    "date": "2026-12-21T11:59:46Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Candidate Open-Quantum-System Design Principles from Biological Magnetoreceptors to Biomimetic Spin Qubits: Subnormalized Dynamics and Candidate Control Strategies",
-   "summary": "Living organisms and biomimetic quantum technologies share a central challenge: sustaining electron-spin coherence in warm, noisy environments. Photoinduced spin-correlated radical pairs (SCRPs), such as flavin--tryptophan ($\\mathrm{FAD}^{\\bullet…",
-   "url": "http://arxiv.org/abs/2612.32487v1",
-   "date": "2026-12-19T18:32:00Z"
   }
  ]
 }
