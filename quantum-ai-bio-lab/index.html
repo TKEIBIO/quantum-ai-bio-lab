@@ -121,6 +121,48 @@
     </div>
   </section>
 
+  <section class="q-story" aria-labelledby="q-story-title" id="research-story">
+    <div class="wrap">
+      <header class="q-story-head">
+        <p class="q-eyebrow">In Vivo · 2027.01.01</p>
+        <h2 id="q-story-title" data-en="From transcriptomes to quantum validation">전사체 데이터에서 양자 실증까지</h2>
+        <p data-en="Hutchinson–Gilford progeria syndrome (HGPS): a cross-dataset study and an exploratory quantum benchmark.">조로증(HGPS)의 공통 전사체 특징을 찾고 실제 양자 하드웨어에서 최적화 가능성을 검증한 연구.</p>
+      </header>
+      <div class="q-story-layout">
+        <div class="q-stage" aria-hidden="true">
+          <div class="q-stage-inner">
+            <div class="q-orbit q-orbit-one"></div><div class="q-orbit q-orbit-two"></div><div class="q-orbit q-orbit-three"></div>
+            <div class="q-stage-data">
+              <span class="q-stage-index">01 / 03</span>
+              <span class="q-stage-number">12,290</span>
+              <span class="q-stage-label">Genes evaluated</span>
+              <div class="q-stage-track"><span></span></div>
+            </div>
+            <div class="q-stage-caption">HGPS · TRANSCRIPTOMICS · QAOA</div>
+          </div>
+        </div>
+        <div class="q-steps">
+          <article class="q-step" data-number="12,290" data-label="Genes evaluated">
+            <p class="q-step-kicker" data-en="01 · Integrate">01 · 통합 분석</p>
+            <h3>12,290</h3>
+            <p data-en="Genes evaluated across three human RNA-seq datasets.">3개 인간 RNA-seq 데이터셋에서 분석 가능한 유전자 12,290개를 통합 평가.</p>
+          </article>
+          <article class="q-step" data-number="287" data-label="Concordant genes">
+            <p class="q-step-kicker" data-en="02 · Identify">02 · 공통 특징 도출</p>
+            <h3>287</h3>
+            <p data-en="Of 324 genes with meta-analytic support, 287 showed concordant effects and limited heterogeneity.">메타분석에서 지지된 324개 유전자 중 287개에서 일관된 효과와 제한된 이질성을 확인.</p>
+          </article>
+          <article class="q-step" data-number="QAOA" data-label="Real hardware benchmark">
+            <p class="q-step-kicker" data-en="03 · Benchmark">03 · 양자 실증</p>
+            <h3>QAOA</h3>
+            <p data-en="Disease-derived gene networks were executed on real quantum hardware; no computational advantage was demonstrated at the tested scale.">질환 기반 유전자 네트워크를 실제 양자 하드웨어에서 실행. 테스트 규모에서 양자 우위는 확인되지 않음.</p>
+            <a class="btn" href="https://doi.org/10.21873/invivo.14544" data-en="Read the In Vivo paper">In Vivo 논문 보기</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="block">
     <div class="wrap two-col">
       <div>
@@ -174,6 +216,7 @@
 
   <script src="assets/js/common.js"></script>
   <script src="assets/js/events.js"></script>
+  <script src="assets/js/scroll.js" defer></script>
   <script>
     (async () => {
       const [research, labNews, qNews] = await Promise.all([
