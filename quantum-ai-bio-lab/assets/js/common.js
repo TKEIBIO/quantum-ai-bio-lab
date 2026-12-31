@@ -106,6 +106,7 @@ Object.assign(EN, {
   "소식을 불러오지 못했습니다.": "Could not load news.",
   "링크": "Link",
 });
+Object.assign(EN, {"학술활동":"Activities","연구 활동 · 국제교류":"Research activity & global exchange","국제학회와 발표":"Conferences & talks","지난 학술활동":"Past activities","예정된 학술활동":"Upcoming activities","전체 활동 보기":"View all activities","국제 연구 무대":"Global research engagement","공식 발표 및 국제교류의 기록":"A record of scientific talks and international exchange","더 확인된 일정은 공개 가능한 범위에서 추가됩니다.":"Additional verified events will be added as they become available."});
 EN_RULES.push([/^매주 갱신 · 업데이트 (.+)$/, "Updated weekly · $1"], [/^업데이트 (.+)$/, "Updated $1"]);
 
 function localize(x) {
@@ -154,6 +155,7 @@ const NAV = [
   ["lab.html", "실험실"],
   ["members.html", "구성원"],
   ["publications.html", "논문"],
+  ["events.html", "학술활동"],
   ["code.html", "코드"],
   ["news.html", "뉴스"],
 ];
