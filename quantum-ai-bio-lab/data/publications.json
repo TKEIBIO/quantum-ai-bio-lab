@@ -1,6 +1,17 @@
 [
   {
     "type": "journal",
+    "year": 2027,
+    "title": "Cross-dataset Transcriptomic Analysis of Shared HGPS Features and Exploratory Quantum Network Benchmarking",
+    "authors": "Yeojeong Jeong, Jongwon Byun, Youngsim Kim, Sung-Hwan Moon, Taeho Kwon",
+    "venue": "In Vivo 41(1), 135–158",
+    "status": "동료심사 게재",
+    "status_en": "Peer-reviewed · Published",
+    "doi": "10.21873/invivo.14544",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251279/"
+  },
+  {
+    "type": "journal",
     "year": 2026,
     "title": "Quantum computing-assisted validation of a conserved macrophage suppression module shared by ASFV and PEDV",
     "authors": "Jongwon Byun, Hakjin Kim, Changhee Chandler Pyo, Kwang-Eun Choi, Seon-Kyu Kim, Sun-Uk Kim, Taeho Kwon",
