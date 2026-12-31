@@ -25,6 +25,27 @@
     ]
   },
   {
+    "area": "Quantum Rare Disease Research",
+    "title": "조로증(HGPS) 전사체 통합 분석 및 양자 네트워크 벤치마킹",
+    "summary": "세 개의 인간 RNA-seq 데이터셋에서 조로증 관련 전사체 특징을 통합 분석하고, 질환 유전자 네트워크를 실제 양자컴퓨터의 QAOA와 고전 최적화로 비교했습니다. In Vivo (2027), DOI: 10.21873/invivo.14544.",
+    "highlights": [
+      "12,290개 분석 대상 유전자 중 324개가 메타분석에서 지지되었으며, 287개가 일관된 효과 및 제한된 이질성을 보였습니다.",
+      "실제 양자 하드웨어에서 질환 기반 네트워크 최적화의 실행 가능성을 검증했습니다. 테스트 규모에서 고전 최적화 대비 양자 우위는 확인되지 않았습니다."
+    ],
+    "tags": [
+      "HGPS",
+      "Transcriptomics",
+      "QUBO",
+      "QAOA"
+    ],
+    "title_en": "HGPS transcriptomic integration and quantum network benchmarking",
+    "summary_en": "Integrated three human RNA-seq datasets and compared disease-derived gene network optimization using QAOA on real quantum hardware and classical methods. In Vivo (2027), DOI: 10.21873/invivo.14544.",
+    "highlights_en": [
+      "Of 12,290 evaluable genes, 324 had meta-analytic support; 287 also showed concordant effects and limited heterogeneity.",
+      "Real-hardware execution demonstrated feasibility, but not quantum advantage at the tested scale."
+    ]
+  },
+  {
     "area": "Quantum Drug Design",
     "title": "멀티 플랫폼 양자 시뮬레이션 기반 ADC 약물 설계",
     "summary": "HER2–Trastuzumab 결합 계면을 대상으로 여러 양자 컴퓨팅 플랫폼의 시뮬레이션 파이프라인을 구축하고, 항체-약물 접합체(ADC) 설계에 필요한 분자 상호작용을 분석합니다.",
