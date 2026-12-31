@@ -340,3 +340,22 @@ html.q-motion .q-reveal.q-visible,html.q-motion .q-reveal:focus-within { opacity
 .hero .figure { --hero-shift:0px;transform:translateY(var(--hero-shift)); }
 @media(max-width:760px){ .q-story-layout {grid-template-columns:1fr;gap:18px;} .q-stage{position:relative;top:auto;} .q-stage-inner{aspect-ratio:1.45;border-radius:18px;} .q-step{min-height:0;padding:26px 0;} .q-step>p:not(.q-step-kicker){font-size:16px;} .q-stage-number{font-size:55px;} }
 @media(prefers-reduced-motion:reduce){ .q-scroll-progress{display:none;} html.q-motion .q-reveal{opacity:1;transform:none;transition:none;} .hero .figure{transform:none;} .q-stage-track span{transition:none;} }
+
+/* Research team brand and photographic hero */
+.hero.hero-brand { padding:clamp(44px,6vw,84px) 0 clamp(48px,7vw,100px);background:radial-gradient(ellipse at 78% 28%,#e0f0fd 0,transparent 55%),linear-gradient(115deg,#fff,#f5faff); }
+.hero-brand .wrap { grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,4vw,60px);align-items:center; }
+.hero-affiliation { color:#075d9b;font-size:12px;font-weight:800;letter-spacing:.14em;margin:0 0 16px; }
+.hero-brand h1 { font-size:clamp(41px,5.2vw,72px);font-weight:760;line-height:1.03;letter-spacing:-.059em;max-width:9em; }
+.hero-brand h1 span { display:block; }
+.hero-brand .hero-lab-word { color:#087ab7; }
+.hero-team-name { font-size:clamp(16px,1.7vw,21px);font-weight:700;color:#24496e;line-height:1.5;margin:24px 0 0; }
+.hero-brand .lede { font-size:clamp(16px,1.55vw,19px);line-height:1.65;margin:12px 0 26px; }
+.hero-brand .actions { gap:18px; }
+.hero-brand .hero-visual { border:none;border-radius:19px;padding:0;background:transparent;box-shadow:none;min-width:0; }
+.hero-photo { display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:cover;border-radius:19px;box-shadow:0 19px 55px #183e6930; }
+.hero-brand .hero-visual figcaption { font-size:11px;text-align:right;margin:11px 0 0;color:#526981; }
+.research-diagram { margin-top:24px; }
+.research-diagram summary { cursor:pointer;color:#075d9b;font-weight:600;font-size:15px; }
+.research-diagram .figure { margin-top:12px;max-width:530px; }
+@media(max-width:900px){.hero-brand .wrap{grid-template-columns:1fr;gap:28px}.hero-brand h1{font-size:clamp(42px,8.5vw,66px);max-width:none}.hero-brand h1 span{display:inline}.hero-brand h1 span+span::before{content:" "}.hero-brand .hero-visual{max-width:none}.hero-brand .hero-photo{border-radius:14px}}
+@media(max-width:520px){.hero-brand h1{font-size:clamp(39px,10.5vw,54px);line-height:1.08}.hero-brand h1 span{display:block}.hero-brand h1 span+span::before{content:none}.hero-team-name{margin:18px 0 0}.hero-brand .hero-visual figcaption{text-align:left}.hero-brand .actions{gap:13px}}

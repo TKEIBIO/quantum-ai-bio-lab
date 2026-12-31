@@ -4,8 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>퀀텀AI바이오 실증실험실 · KRIBB</title>
-  <meta name="description" content="한국생명공학연구원 퀀텀AI바이오 실증실험실. 생명과학 문제를 양자컴퓨터에서 직접 풀고 고전 계산과 비교해 검증합니다.">
-  <meta property="og:title" content="퀀텀AI바이오 실증실험실">
+  <meta name="description" content="KRIBB Quantum AI Bio Research Laboratory · 한국생명공학연구원 퀀텀AI바이오 실증연구팀. Quantum computing, AI and experimental biotechnology.">
+  <meta property="og:title" content="Quantum AI Bio Research Laboratory · KRIBB">
+  <meta property="og:image" content="https://tkeibio.github.io/quantum-ai-bio-lab/assets/img/quantum-ai-bio-hero.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:description" content="생명과학 문제를 양자컴퓨터에서 직접 풀고, 고전 계산과 비교해 검증합니다.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,20 +17,88 @@
 </head>
 <body>
 <main id="main">
-  <section class="hero">
+  <section class="hero hero-brand">
     <div class="wrap">
-      <div>
-        <h1>생명과학 문제를 양자컴퓨터로 풀고, 고전 계산과 비교해 검증합니다</h1>
-        <p class="lede">한국생명공학연구원 퀀텀AI바이오 실증실험실은 유전자 네트워크, 분자 상호작용, 치료용 서열 설계를
-          CPU·GPU·QPU를 함께 쓰는 하이브리드 워크플로우로 다룹니다. 양자 하드웨어를 썼다는 사실보다
-          생물학적 의미와 재현 가능한 비교 결과를 중요하게 봅니다.</p>
+      <div class="hero-copy">
+        <p class="hero-affiliation">KRIBB · QUANTUM AI BIO</p>
+        <h1><span>Quantum AI</span><span>Bio Research</span><span class="hero-lab-word">Laboratory</span></h1>
+        <p class="hero-team-name" data-en="Korea Research Institute of Bioscience and Biotechnology">한국생명공학연구원 퀀텀AI바이오 실증연구팀</p>
+        <p class="lede" data-en="We bring artificial intelligence, quantum computing and experimental biology together to solve and validate real biotechnology problems.">AI, 양자컴퓨팅, 생명과학 실험을 연결하여 첨단바이오 문제를 해결하고 실증하는 연구팀입니다.</p>
         <div class="actions">
-          <a class="btn" href="research.html">연구 보기</a>
-          <a class="link-arrow" href="publications.html">Publications →</a>
-          <a class="link-arrow" href="events.html">학술활동</a>
+          <a class="btn" href="research.html" data-en="Explore our research">연구성과 보기</a>
+          <a class="link-arrow" href="publications.html" data-en="Publications">논문</a>
+          <a class="link-arrow" href="events.html" data-en="Global activities">국제활동</a>
         </div>
       </div>
-      <figure class="figure">
+      <figure class="figure hero-visual">
+        <img class="hero-photo" src="assets/img/quantum-ai-bio-hero.webp" width="1672" height="941" alt="Conceptual illustration of quantum computing, AI-driven molecular analysis and biotechnology research" fetchpriority="high" decoding="async">
+        <figcaption data-en="AI-generated conceptual illustration · Quantum computing × AI × Biotechnology">AI 생성 개념 이미지 · 양자컴퓨팅 × AI × 첨단바이오</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="q-story" aria-labelledby="q-story-title" id="research-story">
+    <div class="wrap">
+      <header class="q-story-head">
+        <p class="q-eyebrow">In Vivo · 2027.01.01</p>
+        <h2 id="q-story-title" data-en="From transcriptomes to quantum validation">전사체 데이터에서 양자 실증까지</h2>
+        <p data-en="Hutchinson–Gilford progeria syndrome (HGPS): a cross-dataset study and an exploratory quantum benchmark.">조로증(HGPS)의 공통 전사체 특징을 찾고 실제 양자 하드웨어에서 최적화 가능성을 검증한 연구.</p>
+      </header>
+      <div class="q-story-layout">
+        <div class="q-stage" aria-hidden="true">
+          <div class="q-stage-inner">
+            <div class="q-orbit q-orbit-one"></div><div class="q-orbit q-orbit-two"></div><div class="q-orbit q-orbit-three"></div>
+            <div class="q-stage-data">
+              <span class="q-stage-index">01 / 03</span>
+              <span class="q-stage-number">12,290</span>
+              <span class="q-stage-label">Genes evaluated</span>
+              <div class="q-stage-track"><span></span></div>
+            </div>
+            <div class="q-stage-caption">HGPS · TRANSCRIPTOMICS · QAOA</div>
+          </div>
+        </div>
+        <div class="q-steps">
+          <article class="q-step" data-number="12,290" data-label="Genes evaluated">
+            <p class="q-step-kicker" data-en="01 · Integrate">01 · 통합 분석</p>
+            <h3>12,290</h3>
+            <p data-en="Genes evaluated across three human RNA-seq datasets.">3개 인간 RNA-seq 데이터셋에서 분석 가능한 유전자 12,290개를 통합 평가.</p>
+          </article>
+          <article class="q-step" data-number="287" data-label="Concordant genes">
+            <p class="q-step-kicker" data-en="02 · Identify">02 · 공통 특징 도출</p>
+            <h3>287</h3>
+            <p data-en="Of 324 genes with meta-analytic support, 287 showed concordant effects and limited heterogeneity.">메타분석에서 지지된 324개 유전자 중 287개에서 일관된 효과와 제한된 이질성을 확인.</p>
+          </article>
+          <article class="q-step" data-number="QAOA" data-label="Real hardware benchmark">
+            <p class="q-step-kicker" data-en="03 · Benchmark">03 · 양자 실증</p>
+            <h3>QAOA</h3>
+            <p data-en="Disease-derived gene networks were executed on real quantum hardware; no computational advantage was demonstrated at the tested scale.">질환 기반 유전자 네트워크를 실제 양자 하드웨어에서 실행. 테스트 규모에서 양자 우위는 확인되지 않음.</p>
+            <a class="btn" href="https://doi.org/10.21873/invivo.14544" data-en="Read the In Vivo paper">In Vivo 논문 보기</a>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="wrap two-col">
+      <div>
+        <h2>최근 실증 결과</h2>
+        <p class="note">ASFV · PEDV 공통 대식세포 억제 네트워크의 커뮤니티 탐지</p>
+        <p class="note" lang="en">Genes &amp; Genomics (2026), 48(9), 1183–1191</p>
+        <div class="actions"><a class="btn" href="https://doi.org/10.1007/s13258-026-01796-2">Read paper · DOI</a><a class="link-arrow" href="https://pubmed.ncbi.nlm.nih.gov/42518169/">PubMed</a></div>
+      </div>
+      <div>
+        <table class="results">
+          <tbody>
+            <tr><th scope="row">입력</th><td>공통 하향조절 유전자 <span class="num">471</span>개에서 고른 <span class="num">20</span>-유전자 코어 모듈</td></tr>
+            <tr><th scope="row">정식화</th><td>모듈성 기반 QUBO, <span class="num">20</span> 큐비트</td></tr>
+            <tr><th scope="row">하드웨어</th><td>IBM Fez Heron r2 (<span class="num">156</span> 큐비트), QAOA <span class="num">p = 1–3</span></td></tr>
+            <tr><th scope="row">STRING 네트워크</th><td><span class="num">p = 3</span>에서 하드웨어 <span class="num">5</span>회 모두 정확한 최적 모듈성 <span class="num">0.499</span> 재현 (근사비 <span class="num">1.000</span>)</td></tr>
+            <tr><th scope="row">공발현 네트워크</th><td><span class="num">p = 1</span>에서 가장 좋은 평균 성능. 깊이가 커질수록 노이즈 누적으로 성능 저하</td></tr>
+          </tbody>
+        </table>
+        <p class="note">완전탐색 및 Simulated Annealing과 비교했습니다. <a href="code.html">튜토리얼 코드</a>로 같은 절차를 작은 네트워크에서 재현할 수 있습니다.</p>
+        <details class="research-diagram"><summary data-en="View the gene-network and quantum-circuit schematic">유전자 네트워크와 양자회로 모식도 보기</summary><figure class="figure">
         <svg class="fig-net" viewBox="0 0 460 300" role="img" aria-labelledby="fig1-cap">
 <line class="edge" style="--d:0.00s" x1="63" y1="56" x2="53" y2="88"/>
 <line class="edge" style="--d:0.01s" x1="63" y1="56" x2="96" y2="85"/>
@@ -117,71 +187,7 @@
         </svg>
         <figcaption id="fig1-cap"><b>그림 1.</b> 유전자 상호작용 네트워크를 두 모듈로 나누는 문제를 QUBO로 바꾸고,
           QAOA 회로로 최적 분할을 찾는 과정의 모식도. 점선은 모듈 사이를 끊는 연결입니다.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="q-story" aria-labelledby="q-story-title" id="research-story">
-    <div class="wrap">
-      <header class="q-story-head">
-        <p class="q-eyebrow">In Vivo · 2027.01.01</p>
-        <h2 id="q-story-title" data-en="From transcriptomes to quantum validation">전사체 데이터에서 양자 실증까지</h2>
-        <p data-en="Hutchinson–Gilford progeria syndrome (HGPS): a cross-dataset study and an exploratory quantum benchmark.">조로증(HGPS)의 공통 전사체 특징을 찾고 실제 양자 하드웨어에서 최적화 가능성을 검증한 연구.</p>
-      </header>
-      <div class="q-story-layout">
-        <div class="q-stage" aria-hidden="true">
-          <div class="q-stage-inner">
-            <div class="q-orbit q-orbit-one"></div><div class="q-orbit q-orbit-two"></div><div class="q-orbit q-orbit-three"></div>
-            <div class="q-stage-data">
-              <span class="q-stage-index">01 / 03</span>
-              <span class="q-stage-number">12,290</span>
-              <span class="q-stage-label">Genes evaluated</span>
-              <div class="q-stage-track"><span></span></div>
-            </div>
-            <div class="q-stage-caption">HGPS · TRANSCRIPTOMICS · QAOA</div>
-          </div>
-        </div>
-        <div class="q-steps">
-          <article class="q-step" data-number="12,290" data-label="Genes evaluated">
-            <p class="q-step-kicker" data-en="01 · Integrate">01 · 통합 분석</p>
-            <h3>12,290</h3>
-            <p data-en="Genes evaluated across three human RNA-seq datasets.">3개 인간 RNA-seq 데이터셋에서 분석 가능한 유전자 12,290개를 통합 평가.</p>
-          </article>
-          <article class="q-step" data-number="287" data-label="Concordant genes">
-            <p class="q-step-kicker" data-en="02 · Identify">02 · 공통 특징 도출</p>
-            <h3>287</h3>
-            <p data-en="Of 324 genes with meta-analytic support, 287 showed concordant effects and limited heterogeneity.">메타분석에서 지지된 324개 유전자 중 287개에서 일관된 효과와 제한된 이질성을 확인.</p>
-          </article>
-          <article class="q-step" data-number="QAOA" data-label="Real hardware benchmark">
-            <p class="q-step-kicker" data-en="03 · Benchmark">03 · 양자 실증</p>
-            <h3>QAOA</h3>
-            <p data-en="Disease-derived gene networks were executed on real quantum hardware; no computational advantage was demonstrated at the tested scale.">질환 기반 유전자 네트워크를 실제 양자 하드웨어에서 실행. 테스트 규모에서 양자 우위는 확인되지 않음.</p>
-            <a class="btn" href="https://doi.org/10.21873/invivo.14544" data-en="Read the In Vivo paper">In Vivo 논문 보기</a>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block">
-    <div class="wrap two-col">
-      <div>
-        <h2>최근 실증 결과</h2>
-        <p class="note">ASFV · PEDV 공통 대식세포 억제 네트워크의 커뮤니티 탐지</p>
-        <p class="note" lang="en">Genes &amp; Genomics (2026), 48(9), 1183–1191</p>
-        <div class="actions"><a class="btn" href="https://doi.org/10.1007/s13258-026-01796-2">Read paper · DOI</a><a class="link-arrow" href="https://pubmed.ncbi.nlm.nih.gov/42518169/">PubMed</a></div>
-      </div>
-      <div>
-        <table class="results">
-          <tbody>
-            <tr><th scope="row">입력</th><td>공통 하향조절 유전자 <span class="num">471</span>개에서 고른 <span class="num">20</span>-유전자 코어 모듈</td></tr>
-            <tr><th scope="row">정식화</th><td>모듈성 기반 QUBO, <span class="num">20</span> 큐비트</td></tr>
-            <tr><th scope="row">하드웨어</th><td>IBM Fez Heron r2 (<span class="num">156</span> 큐비트), QAOA <span class="num">p = 1–3</span></td></tr>
-            <tr><th scope="row">STRING 네트워크</th><td><span class="num">p = 3</span>에서 하드웨어 <span class="num">5</span>회 모두 정확한 최적 모듈성 <span class="num">0.499</span> 재현 (근사비 <span class="num">1.000</span>)</td></tr>
-            <tr><th scope="row">공발현 네트워크</th><td><span class="num">p = 1</span>에서 가장 좋은 평균 성능. 깊이가 커질수록 노이즈 누적으로 성능 저하</td></tr>
-          </tbody>
-        </table>
-        <p class="note">완전탐색 및 Simulated Annealing과 비교했습니다. <a href="code.html">튜토리얼 코드</a>로 같은 절차를 작은 네트워크에서 재현할 수 있습니다.</p>
+      </figure></details>
       </div>
     </div>
   </section>
