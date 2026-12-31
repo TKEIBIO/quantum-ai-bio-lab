@@ -1,24 +1,38 @@
 [
   {
+    "type": "journal",
+    "year": 2026,
+    "title": "Quantum computing-assisted validation of a conserved macrophage suppression module shared by ASFV and PEDV",
+    "authors": "Jongwon Byun, Hakjin Kim, Changhee Chandler Pyo, Kwang-Eun Choi, Seon-Kyu Kim, Sun-Uk Kim, Taeho Kwon",
+    "venue": "Genes & Genomics 48(9), 1183–1191",
+    "status": "동료심사 게재",
+    "status_en": "Peer-reviewed · Published",
+    "doi": "10.1007/s13258-026-01796-2",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42518169/",
+    "code": "code.html"
+  },
+  {
     "type": "conference",
     "year": 2026,
     "title": "Quantum computing-assisted identification of shared macrophage suppression networks in ASFV and PEDV infection",
     "authors": "Jongwon Byun, Taeho Kwon",
-    "venue": "학회명 입력",
-    "status": "발표",
+    "venue": "ICGSK 2026 · 6 November",
+    "status": "공식 프로그램",
     "code": "code.html",
-    "venue_en": "Venue to be added",
-    "status_en": "Presented"
+    "venue_en": "ICGSK 2026 · 6 November",
+    "status_en": "Official programme",
+    "url": "https://icgsk2026.kgenetics.or.kr/specialsessions_day03.asp"
   },
   {
     "type": "conference",
     "year": 2026,
     "title": "Quantum AI for advanced biotechnology",
     "authors": "Taeho Kwon",
-    "venue": "학회명 입력 (초청 강연)",
-    "status": "발표",
-    "venue_en": "Venue to be added (invited talk)",
-    "status_en": "Presented"
+    "venue": "ICGSK 2026 · 6 November",
+    "status": "좌장 및 발표자 (공식 프로그램)",
+    "venue_en": "ICGSK 2026 · 6 November",
+    "status_en": "Session chair and speaker (official programme)",
+    "url": "https://icgsk2026.kgenetics.or.kr/specialsessions_day03.asp"
   },
   {
     "type": "report",
