@@ -1,5 +1,16 @@
 [
   {
+    "date": "2027-01-01",
+    "source": "lab",
+    "sourceName": "연구성과 · 논문",
+    "title": "2027년 첫 연구성과: 조로증 전사체 통합 분석 및 양자 네트워크 벤치마킹 논문 게재",
+    "summary": "In Vivo 41(1), 135–158. 조로증(HGPS) 관련 3개 인간 RNA-seq 데이터셋을 통합하여 287개의 일관된 후보 유전자를 도출하고, 실제 양자 하드웨어에서 질환 유전자 네트워크 최적화의 실행 가능성을 검증했습니다. 테스트 규모에서는 양자 우위가 확인되지 않았습니다. DOI: 10.21873/invivo.14544",
+    "url": "https://iv.iiarjournals.org/content/41/1/135",
+    "sourceName_en": "Research achievement · Publication",
+    "title_en": "First research achievement of 2027: HGPS transcriptomic integration and quantum network benchmarking",
+    "summary_en": "In Vivo 41(1), 135–158. Integration of three human RNA-seq datasets identified 287 concordant candidate genes, and disease-derived networks were executable on real quantum hardware. No computational advantage was demonstrated at the tested scale. DOI: 10.21873/invivo.14544"
+  },
+  {
     "date": "2026-11-18",
     "source": "lab",
     "sourceName": "실험실",
