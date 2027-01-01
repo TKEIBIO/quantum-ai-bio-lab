@@ -3,6 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // A personal shortcut is configured only inside this browser.
+    (() => {
+      const key = 'qai-personal-workspace-v1';
+      const prefix = '#personal-workspace=';
+      const hash = location.hash;
+      const safeURL = (value) => {
+        try {
+          const url = new URL(value);
+          return url.origin === 'https://chatgpt.com' &&
+            /^\/space\/page_[a-zA-Z0-9_-]+$/.test(url.pathname) &&
+            !url.username && !url.password && !url.search && !url.hash ? url.href : '';
+        } catch { return ''; }
+      };
+      let shortcut = '';
+      try {
+        if (hash.startsWith(prefix)) {
+          const target = safeURL(decodeURIComponent(hash.slice(prefix.length)));
+          if (target) localStorage.setItem(key, target);
+          history.replaceState(null, '', location.pathname + location.search);
+        }
+        shortcut = safeURL(localStorage.getItem(key));
+      } catch {
+        if (hash.startsWith(prefix)) history.replaceState(null, '', location.pathname + location.search);
+      }
+      if (!shortcut) return;
+      addEventListener('DOMContentLoaded', () => {
+        const panel = document.createElement('aside');
+        panel.className = 'personal-workspace-shortcut';
+        panel.setAttribute('aria-label', '개인 작업 공간');
+        const link = document.createElement('a');
+        link.textContent = 'AI Command Center ↗';
+        link.href = shortcut;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        const remove = document.createElement('button');
+        remove.type = 'button';
+        remove.className = 'personal-workspace-remove';
+        remove.textContent = '×';
+        remove.setAttribute('aria-label', '이 브라우저에서 개인 바로가기 제거');
+        remove.addEventListener('click', () => {
+          try { localStorage.removeItem(key); } catch {}
+          panel.remove();
+        });
+        panel.append(link, remove);
+        document.body.append(panel);
+      });
+    })();
+  </script>
+  <style>
+    .personal-workspace-shortcut {
+      position: fixed; z-index: 100; bottom: max(16px, env(safe-area-inset-bottom));
+      right: max(16px, env(safe-area-inset-right)); display: flex; align-items: center;
+      background: #12314d; color: #fff; border-radius: 12px;
+      box-shadow: 0 6px 24px rgba(0,0,0,.24); padding: 4px;
+    }
+    .personal-workspace-shortcut > a {
+      color: #fff; text-decoration: none; padding: 12px 14px; font: 600 13px/1.25 system-ui,sans-serif;
+    }
+    .personal-workspace-remove {
+      color: #fff; background: transparent; border: 0; cursor: pointer;
+      min-width: 44px; min-height: 44px; font: 400 20px/1 system-ui,sans-serif;
+    }
+    .personal-workspace-shortcut a:focus-visible, .personal-workspace-remove:focus-visible {
+      outline: 2px solid #b9e1ff; outline-offset: -2px;
+    }
+  </style>
   <title>퀀텀AI바이오 실증실험실 · KRIBB</title>
   <meta name="description" content="KRIBB Quantum AI Bio Research Laboratory · 한국생명공학연구원 퀀텀AI바이오 실증연구팀. Quantum computing, AI and experimental biotechnology.">
   <meta property="og:title" content="Quantum AI Bio Research Laboratory · KRIBB">
