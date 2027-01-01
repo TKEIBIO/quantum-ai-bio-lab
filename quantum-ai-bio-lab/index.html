@@ -81,6 +81,19 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@500;600&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="assets/css/style.css?v=5b23cf66">
+<style>
+.qai-shorts { scroll-margin-top: 96px; background:#f2f7fc; padding:clamp(38px,6vw,80px) 0; }
+.qai-shorts .shorts-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,340px); gap:clamp(24px,6vw,76px); align-items:center; }
+.qai-shorts .shorts-kicker { font-size:13px; letter-spacing:.09em; font-weight:700; color:#245f94; margin:0 0 12px; }
+.qai-shorts h2 { font-size:clamp(27px,4vw,42px); line-height:1.18; margin:0 0 14px; color:#133653; }
+.qai-shorts h3 { font-size:clamp(21px,2.6vw,29px); line-height:1.4; margin:0 0 12px; color:#173c5c; }
+.qai-shorts p { max-width:560px; color:#365369; line-height:1.75; }
+.qai-shorts figure { margin:0; width:100%; max-width:340px; justify-self:center; }
+.qai-shorts video { display:block; width:100%; height:auto; aspect-ratio:9/16; background:#0c233a; border-radius:18px; box-shadow:0 14px 40px rgba(19,54,83,.16); object-fit:contain; }
+.qai-shorts figcaption { font-size:13px; margin:12px 0 0; color:#45637b; text-align:center; }
+.qai-shorts .shorts-direct { display:inline-block; margin-top:12px; color:#174f83; text-decoration:underline; padding:8px 0; }
+@media(max-width:700px){.qai-shorts .shorts-layout{grid-template-columns:1fr;gap:22px}.qai-shorts figure{max-width:min(100%,340px)}.qai-shorts{scroll-margin-top:72px}}
+</style>
 </head>
 <body>
 <main id="main">
@@ -93,6 +106,7 @@
         <p class="lede" data-en="We bring artificial intelligence, quantum computing and experimental biology together to solve and validate real biotechnology problems.">AI, 양자컴퓨팅, 생명과학 실험을 연결하여 첨단바이오 문제를 해결하고 실증하는 연구팀입니다.</p>
         <div class="actions">
           <a class="btn" href="#research-story" data-en="Explore our research results">연구성과 보기</a>
+          <a class="link-arrow" href="#shorts" data-en="Watch Shorts">쇼츠 보기</a>
           <a class="link-arrow" href="publications.html" data-en="Publications">논문</a>
           <a class="link-arrow" href="events.html" data-en="Global activities">국제활동</a>
         </div>
@@ -103,6 +117,25 @@
       </figure>
     </div>
   </section>
+
+<section id="shorts" class="qai-shorts" aria-labelledby="shorts-title">
+  <div class="wrap shorts-layout">
+    <div>
+      <p class="shorts-kicker">QUANTUM AI BIO SHORTS · EP.01</p>
+      <h2 id="shorts-title" data-en="Quantum AI Bio in 39 seconds">39초로 만나는 퀀텀AI바이오</h2>
+      <h3 data-en="Why start now if quantum advantage is still difficult to achieve?">양자 이득이 아직 어렵다면, 왜 지금 시작할까?</h3>
+      <p data-en="Quantum computing is not just for quantum specialists. Let's explore how AI, classical computing and quantum computing can work together on real research problems.">양자는 양자 전공자만의 기술이 아닙니다. 기존 연구에 AI와 양자컴퓨팅을 접목하고, 고전 계산과 비교하며 함께 가능성을 검증해 나갑니다.</p>
+      <a class="shorts-direct" href="assets/video/quantum-ai-bio-ep01.mp4" data-en="Open video directly (MP4)">영상 바로 열기 (MP4)</a>
+    </div>
+    <figure>
+      <video controls playsinline webkit-playsinline preload="metadata" poster="assets/video/quantum-ai-bio-ep01.jpg" width="720" height="1280" aria-label="Quantum AI Bio Shorts EP.01">
+        <source src="assets/video/quantum-ai-bio-ep01.mp4" type="video/mp4">
+        <a href="assets/video/quantum-ai-bio-ep01.mp4">MP4</a>
+      </video>
+      <figcaption data-en="39 seconds · Korean narration and captions">39초 · 한국어 음성 및 자막</figcaption>
+    </figure>
+  </div>
+</section>
 
 <section id="research-story" class="q-demo-intro"><div class="wrap"><h2>Quantum Bio in Action</h2><p data-en="Follow the research from biological questions to quantum validation.">질병과 바이오 연구 문제에서 출발해 양자 실증으로 이어지는 연구의 과정을 만나보세요.</p><nav aria-label="Research cases" class="q-demo-nav"><a href="#case-asfv" data-en="Infectious disease">감염병</a><a href="#case-hgps" data-en="Progeria">조로증</a><a href="#case-mrna">mRNA</a></nav></div></section>
 <section class="q-demo" id="case-asfv" aria-labelledby="title-asfv"><div class="wrap">
