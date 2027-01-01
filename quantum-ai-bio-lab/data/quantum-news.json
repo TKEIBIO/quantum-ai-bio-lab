@@ -1,125 +1,125 @@
 {
- "updated": "2027-01-01T04:46:44+00:00",
+ "updated": "2027-01-01T10:06:03+00:00",
  "items": [
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Comparing Hybrid KEM Combiners Across Component Pairs",
-   "summary": "A post-quantum/traditional hybrid KEM $Γ[Π_{\\mathrm{PQ}},Π_{\\mathrm{T}}]$ applies a combiner $Γ$ to a pair of component KEMs, and combiners are compared by what they cost and what they leave to an adversary. Such a comparison is always made at some pair. If…",
-   "url": "http://arxiv.org/abs/2612.50957v1",
-   "date": "2026-12-31T17:28:13Z"
+   "title": "Asymptotically optimal sequential unitary transposition",
+   "summary": "How many forward queries to an unknown $d$-dimensional unitary are needed to implement its transpose? We prove that exact deterministic transposition requires $(1/4+o(1))d\\ln d$ sequential queries. Resetting all auxiliary registers raises the minimum to…",
+   "url": "http://arxiv.org/abs/2612.51182v1",
+   "date": "2026-12-31T18:57:09Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory",
-   "summary": "In one spatial dimension, solving Gauss's law on a periodic lattice leaves a global gauge degree of freedom associated with the spatial holonomy. We establish an explicit analytical correspondence between the holonomy and electric representations of SU(2)…",
-   "url": "http://arxiv.org/abs/2612.50955v1",
-   "date": "2026-12-31T17:27:27Z"
+   "title": "Data analytics via quantum optimization algorithms",
+   "summary": "In time-resolved measurements, standard practices involve collecting data sequentially over a specified period of time. In addition to features within a single data frame, temporal correlation features across data frames offer critical information. In this…",
+   "url": "http://arxiv.org/abs/2612.51174v1",
+   "date": "2026-12-31T18:55:55Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum codes from noncommuting product checks",
-   "summary": "We investigate how large a quantum code can be if it is the common fixed space of a group of products of single-qubit unitaries that need not commute. At distance at least two, commuting checks of this form give only Pauli stabilizer codes up to local…",
-   "url": "http://arxiv.org/abs/2612.50904v1",
-   "date": "2026-12-31T17:02:46Z"
+   "title": "Activation of Network Steering for Two Qubits",
+   "summary": "Quantum steering is a nonlocal effect that has recently been studied in networks with multiple entanglement sources. Interestingly, it is possible for the joint network state to be steered using source states that are unsteerable themselves, an effect known…",
+   "url": "http://arxiv.org/abs/2612.51165v1",
+   "date": "2026-12-31T18:54:03Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Nonclassicality and noise-induced coherences in coordinate-resolved vibronic motion",
+   "summary": "Noise-induced coherences (NICs) represent departures from classical kinetics between energy eigenstates, but it remains unclear when they represent nonclassical molecular motion. We address this question through a combined vibronic and phase-space analysis of…",
+   "url": "http://arxiv.org/abs/2612.51159v1",
+   "date": "2026-12-31T18:52:53Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum Memory for Learning to Decode a Qubit",
-   "summary": "How much quantum memory is needed to learn a qubit decoder? We allow joint training on $n$ pairs and unlimited classical storage. For Haar encodings with accessible and erased dimensions $d,e$, the optimal mean entanglement fidelity is $(n+de/2)/(n+2de)+o(1)$…",
-   "url": "http://arxiv.org/abs/2612.50897v1",
-   "date": "2026-12-31T16:58:18Z"
+   "title": "Supervised extrapolation of quantum many-body eigenstates with neural networks",
+   "summary": "Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which…",
+   "url": "http://arxiv.org/abs/2612.51148v1",
+   "date": "2026-12-31T18:50:58Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Fast multi-qubit gates compilation via global interactions",
-   "summary": "Some quantum computing platforms natively support interactions between more than two qubits. Compilation strategies can exploit this capability to achieve more shallow and faster circuits, important criteria that themselves mitigate relevant noise sources in…",
-   "url": "http://arxiv.org/abs/2612.50877v1",
-   "date": "2026-12-31T16:51:37Z"
+   "title": "A Zero-Sum Characterization of Conference Key Distillation from Stabilizer Codes",
+   "summary": "We connect conference key distillation from stabilizer codes to zero-sum combinatorics, resolving two conjectures of Makuta, Kuzaka, and Augusiak on genuinely entangled stabilizer subspaces. For normalized projectors of pure distance-two quantum maximum…",
+   "url": "http://arxiv.org/abs/2612.51143v1",
+   "date": "2026-12-31T18:50:20Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
-   "summary": "Machine learning has attracted considerable interest as a potential application of quantum computing. However, training variational quantum models remains challenging and often computationally expensive. Here, we introduce quantum jump learning (QJL), a…",
-   "url": "http://arxiv.org/abs/2612.50858v1",
-   "date": "2026-12-31T16:43:17Z"
+   "title": "Optimal fermionic overlap estimation without classical shadows",
+   "summary": "Many quantum algorithms for chemistry and materials need only the overlaps of a trial state, prepared on a quantum computer, with many classically known Slater determinants, often chosen only after the experiment. Most approaches to overlap estimation rely on…",
+   "url": "http://arxiv.org/abs/2612.51129v1",
+   "date": "2026-12-31T18:44:49Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Uniform stability of self-correcting quantum memories",
-   "summary": "A self-correcting quantum memory is an error-correcting code that passively protects encoded quantum information when coupled to a thermal bath. We show that three such code families, namely the 4D toric code, a class of linearly confined qLDPC codes…",
-   "url": "http://arxiv.org/abs/2612.50839v1",
-   "date": "2026-12-31T16:36:30Z"
+   "title": "Violation of classical inequalities in space (and time)",
+   "summary": "We study the violation of Cauchy--Schwarz inequalities (CSI) and Bell inequalities (BI) for structured spatial fields, focusing on bimodal (Schmidt rank~2) interference of Laguerre- and Hermite-Gaussian beams. We provide sufficient and necessary conditions…",
+   "url": "http://arxiv.org/abs/2612.51099v1",
+   "date": "2026-12-31T18:34:51Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Circulation of attracting and repelling limit cycles in Liouvillian eigenoperators",
-   "summary": "In driven nonlinear resonators, multiple self-sustained oscillations can coexist, each an attracting limit cycle in the semiclassical limit. A repelling limit cycle can decide which one an initial state reaches, yet for weak quantum fluctuations leaves little…",
-   "url": "http://arxiv.org/abs/2612.50838v1",
-   "date": "2026-12-31T16:36:20Z"
+   "title": "Weather-Dependent Wavelength-Protocol Selection for Satellite Quantum Key Distribution",
+   "summary": "Satellite quantum key distribution (QKD) offers a route towards global-scale quantum-secure communication, yet link availability and performance depend strongly on wavelength-dependent atmospheric loss. Here, we investigate joint wavelength and protocol…",
+   "url": "http://arxiv.org/abs/2612.51091v1",
+   "date": "2026-12-31T18:30:58Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Task-dependent optimality in reservoir-engineered quantum batteries",
-   "summary": "We study how the optimal coupling of a harmonic charger and battery depends on the charging task when both couple to local and common vacuum reservoirs. We derive an exact bound for stationary extractable work for a constant coherent drive. With equal local…",
-   "url": "http://arxiv.org/abs/2612.50812v1",
-   "date": "2026-12-31T16:22:37Z"
+   "title": "$\\mathcal{R}(p,q)-$deformed Bose-Einstein and Fermi-Dirac statistics of two quantum gases of spin $\\left(\\frac{1}{2}\\right)$ type: hypergeometric representation, probability distributions and conditional entropies",
+   "summary": "In our previous study of the $\\mathcal{R}(p,q)-$deformed beta functions of the first and second kind, we established their closed forms and the probability laws that they define. In this article, we show that these two functions describe the statistical…",
+   "url": "http://arxiv.org/abs/2612.51080v1",
+   "date": "2026-12-31T18:26:45Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Trapped-ion quantum simulation of the traversable wormhole protocol in a binary sparse SYK model with symmetry verification",
-   "summary": "The traversable-wormhole (TW) protocol allows us to experimentally probe wormhole-like phenomena by simulating the Sachdev--Ye--Kitaev (SYK) model on quantum processors. The deep quantum circuits involved make the TW protocol highly sensitive to hardware…",
-   "url": "http://arxiv.org/abs/2612.50811v1",
-   "date": "2026-12-31T16:22:22Z"
+   "title": "Quantum Schur transform for the partition algebra",
+   "summary": "Schur-Weyl duality pairs the action of the unitary group on $n$ qudits with the permutations of the qudits, and the quantum Schur transform is the change of basis that separates them. This transform is a foundational primitive in quantum information and…",
+   "url": "http://arxiv.org/abs/2612.51078v1",
+   "date": "2026-12-31T18:25:43Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
-   "summary": "An ablation is only as good as its control. The entangling gates of a variational quantum model are usually credited by comparing the full circuit with one whose parameters are all zero, which also removes the trainable single-qubit rotations. We train one…",
-   "url": "http://arxiv.org/abs/2612.50810v1",
-   "date": "2026-12-31T16:22:09Z"
+   "title": "Hubbard Models with Higher Symmetries: Tractable Mott Transitions to Kitaev Spin Liquids",
+   "summary": "While the study of generalized symmetries has shed new light on phases of matter, a systematic understanding of their relevance to fermionic models with realistic two-body interactions has remained unclear. In this work, we bridge this gap with a framework…",
+   "url": "http://arxiv.org/abs/2612.51077v1",
+   "date": "2026-12-31T18:25:39Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "AtomLossFEED: decoding delayed erasures with an effective energy",
-   "summary": "Atom loss is a leading source of errors in neutral-atom quantum computers. In many experiments, it constitutes a delayed erasure: the lost atoms are identified only at readout, and the loss times remain unknown. To find the most probable logical class, the…",
-   "url": "http://arxiv.org/abs/2612.50799v1",
-   "date": "2026-12-31T16:11:48Z"
+   "title": "Depth-Optimal Circuits for Coined Quantum Walks on Arbitrary Graphs",
+   "summary": "Quantum walks generalize classical random walks on graphs by allowing different paths to interfere. In a discrete-time coined walk, a coin at each vertex mixes the amplitudes for outgoing directions, and a shift carries them to neighboring vertices. Such…",
+   "url": "http://arxiv.org/abs/2612.51063v1",
+   "date": "2026-12-31T18:18:27Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Exact Edges of Thermal Entanglement Invisible to Every Bipartition in Spin Clusters",
-   "summary": "A multipartite quantum state may be separable across every bipartition yet not fully separable, meaning it cannot be expressed as a convex mixture of fully product states. We investigate this distinction in thermal states of all-to-all Heisenberg spin-1/2…",
-   "url": "http://arxiv.org/abs/2612.50792v1",
-   "date": "2026-12-31T16:07:59Z"
+   "title": "Lieb-Schultz-Mattis Anomalies in Aperiodic Systems: Gauging Obstructions and Renormalization",
+   "summary": "Lieb-Schultz-Mattis (LSM) anomalies can be understood as a kinematic obstruction to gauging while respecting the lattice symmetry. In aperiodic lattices, it is natural to generalize lattice symmetries to (weak) pattern equivariance. Here we consider spin…",
+   "url": "http://arxiv.org/abs/2612.51031v1",
+   "date": "2026-12-31T18:06:57Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Filtered separable balls: Exact separability certificates and thermal multipartite bound entanglement",
-   "summary": "Beyond the size-by-size certificates, the Kac-normalized model $H=(J/N)\\sum_{i<j}\\mathbf s_i\\cdot\\mathbf s_j$ admits a size-uniform window: for every $N\\ge10^{12}$ and every $t=T/J\\in[49/100,99/200]$, the Gibbs state is separable across every bipartition…",
-   "url": "http://arxiv.org/abs/2612.50766v1",
-   "date": "2026-12-31T15:58:09Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Logarithmic-depth quantum circuits for symmetric functions on a tree",
-   "summary": "With all-to-all connectivity, unitary circuits can evaluate any symmetric Boolean function exactly in logarithmic depth. On a nearest-neighbor chain or square grid, propagation delays rule out this depth for every nonconstant function. This paper shows that a…",
-   "url": "http://arxiv.org/abs/2612.50751v1",
-   "date": "2026-12-31T15:52:07Z"
+   "title": "Criticality enables optimal quantum sensing with noisy detectors",
+   "summary": "Critical quantum metrology exploits the enhanced susceptibility of quantum systems near a phase transition to improve parameter estimation, yet its practical advantage over noncritical strategies remains an open question. Indeed, in the presence of intrinsic…",
+   "url": "http://arxiv.org/abs/2612.51024v1",
+   "date": "2026-12-31T18:05:37Z"
   },
   {
    "source": "arxiv-bio",
@@ -392,14 +392,6 @@
    "summary": "Night-migratory songbirds can detect Earth's magnetic field within minutes of takeoff, even on moonless nights. The leading explanation is a light-driven radical-pair reaction in the retinal protein cryptochrome 4a (CRY4a). Earlier theory bounded the…",
    "url": "http://arxiv.org/abs/2612.41083v1",
    "date": "2026-12-24T14:54:21Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
-   "summary": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a…",
-   "url": "http://arxiv.org/abs/2612.40258v1",
-   "date": "2026-12-24T03:47:02Z"
   }
  ]
 }
