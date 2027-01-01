@@ -1,6 +1,134 @@
 {
- "updated": "2027-01-01T04:38:18+00:00",
+ "updated": "2027-01-01T04:45:53+00:00",
  "items": [
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Comparing Hybrid KEM Combiners Across Component Pairs",
+   "summary": "A post-quantum/traditional hybrid KEM $Γ[Π_{\\mathrm{PQ}},Π_{\\mathrm{T}}]$ applies a combiner $Γ$ to a pair of component KEMs, and combiners are compared by what they cost and what they leave to an adversary. Such a comparison is always made at some pair. If…",
+   "url": "http://arxiv.org/abs/2612.50957v1",
+   "date": "2026-12-31T17:28:13Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "From holonomy to electric flux: Analytical construction and tensor networks for periodic SU(2) lattice gauge theory",
+   "summary": "In one spatial dimension, solving Gauss's law on a periodic lattice leaves a global gauge degree of freedom associated with the spatial holonomy. We establish an explicit analytical correspondence between the holonomy and electric representations of SU(2)…",
+   "url": "http://arxiv.org/abs/2612.50955v1",
+   "date": "2026-12-31T17:27:27Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum codes from noncommuting product checks",
+   "summary": "We investigate how large a quantum code can be if it is the common fixed space of a group of products of single-qubit unitaries that need not commute. At distance at least two, commuting checks of this form give only Pauli stabilizer codes up to local…",
+   "url": "http://arxiv.org/abs/2612.50904v1",
+   "date": "2026-12-31T17:02:46Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum Memory for Learning to Decode a Qubit",
+   "summary": "How much quantum memory is needed to learn a qubit decoder? We allow joint training on $n$ pairs and unlimited classical storage. For Haar encodings with accessible and erased dimensions $d,e$, the optimal mean entanglement fidelity is $(n+de/2)/(n+2de)+o(1)$…",
+   "url": "http://arxiv.org/abs/2612.50897v1",
+   "date": "2026-12-31T16:58:18Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Fast multi-qubit gates compilation via global interactions",
+   "summary": "Some quantum computing platforms natively support interactions between more than two qubits. Compilation strategies can exploit this capability to achieve more shallow and faster circuits, important criteria that themselves mitigate relevant noise sources in…",
+   "url": "http://arxiv.org/abs/2612.50877v1",
+   "date": "2026-12-31T16:51:37Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Quantum Machine Learning through Quantum Jumps with Provable Guarantees",
+   "summary": "Machine learning has attracted considerable interest as a potential application of quantum computing. However, training variational quantum models remains challenging and often computationally expensive. Here, we introduce quantum jump learning (QJL), a…",
+   "url": "http://arxiv.org/abs/2612.50858v1",
+   "date": "2026-12-31T16:43:17Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Uniform stability of self-correcting quantum memories",
+   "summary": "A self-correcting quantum memory is an error-correcting code that passively protects encoded quantum information when coupled to a thermal bath. We show that three such code families, namely the 4D toric code, a class of linearly confined qLDPC codes…",
+   "url": "http://arxiv.org/abs/2612.50839v1",
+   "date": "2026-12-31T16:36:30Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Circulation of attracting and repelling limit cycles in Liouvillian eigenoperators",
+   "summary": "In driven nonlinear resonators, multiple self-sustained oscillations can coexist, each an attracting limit cycle in the semiclassical limit. A repelling limit cycle can decide which one an initial state reaches, yet for weak quantum fluctuations leaves little…",
+   "url": "http://arxiv.org/abs/2612.50838v1",
+   "date": "2026-12-31T16:36:20Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Task-dependent optimality in reservoir-engineered quantum batteries",
+   "summary": "We study how the optimal coupling of a harmonic charger and battery depends on the charging task when both couple to local and common vacuum reservoirs. We derive an exact bound for stationary extractable work for a constant coherent drive. With equal local…",
+   "url": "http://arxiv.org/abs/2612.50812v1",
+   "date": "2026-12-31T16:22:37Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Trapped-ion quantum simulation of the traversable wormhole protocol in a binary sparse SYK model with symmetry verification",
+   "summary": "The traversable-wormhole (TW) protocol allows us to experimentally probe wormhole-like phenomena by simulating the Sachdev--Ye--Kitaev (SYK) model on quantum processors. The deep quantum circuits involved make the TW protocol highly sensitive to hardware…",
+   "url": "http://arxiv.org/abs/2612.50811v1",
+   "date": "2026-12-31T16:22:22Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Evaluating the Contribution of Entangling Gates to Variational Quantum Machine Learning: Controlled Ablations and 145-Qubit Hardware Validation",
+   "summary": "An ablation is only as good as its control. The entangling gates of a variational quantum model are usually credited by comparing the full circuit with one whose parameters are all zero, which also removes the trainable single-qubit rotations. We train one…",
+   "url": "http://arxiv.org/abs/2612.50810v1",
+   "date": "2026-12-31T16:22:09Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "AtomLossFEED: decoding delayed erasures with an effective energy",
+   "summary": "Atom loss is a leading source of errors in neutral-atom quantum computers. In many experiments, it constitutes a delayed erasure: the lost atoms are identified only at readout, and the loss times remain unknown. To find the most probable logical class, the…",
+   "url": "http://arxiv.org/abs/2612.50799v1",
+   "date": "2026-12-31T16:11:48Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Exact Edges of Thermal Entanglement Invisible to Every Bipartition in Spin Clusters",
+   "summary": "A multipartite quantum state may be separable across every bipartition yet not fully separable, meaning it cannot be expressed as a convex mixture of fully product states. We investigate this distinction in thermal states of all-to-all Heisenberg spin-1/2…",
+   "url": "http://arxiv.org/abs/2612.50792v1",
+   "date": "2026-12-31T16:07:59Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Filtered separable balls: Exact separability certificates and thermal multipartite bound entanglement",
+   "summary": "Beyond the size-by-size certificates, the Kac-normalized model $H=(J/N)\\sum_{i<j}\\mathbf s_i\\cdot\\mathbf s_j$ admits a size-uniform window: for every $N\\ge10^{12}$ and every $t=T/J\\in[49/100,99/200]$, the Gibbs state is separable across every bipartition…",
+   "url": "http://arxiv.org/abs/2612.50766v1",
+   "date": "2026-12-31T15:58:09Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Logarithmic-depth quantum circuits for symmetric functions on a tree",
+   "summary": "With all-to-all connectivity, unitary circuits can evaluate any symmetric Boolean function exactly in logarithmic depth. On a nearest-neighbor chain or square grid, propagation delays rule out this depth for every nonconstant function. This paper shows that a…",
+   "url": "http://arxiv.org/abs/2612.50751v1",
+   "date": "2026-12-31T15:52:07Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Lattice phase cycling",
+   "summary": "The ability of nuclear magnetic resonance (NMR) spectroscopy to probe the structure and dynamics of molecular systems relies in large part on the targeted manipulation and observation of spin coherences. Many NMR experiments therefore require the selection of…",
+   "url": "http://arxiv.org/abs/2612.50621v1",
+   "date": "2026-12-31T14:50:50Z"
+  },
   {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
@@ -8,6 +136,14 @@
    "summary": "EigenQ Holdings completed its SPAC merger and began trading on Nasdaq under EIGQ, securing $22.2 million in senior secured debt rather than traditional equity. Despite partnerships for federal server pilots, the pre-revenue cybersecurity firm faces heavy…",
    "url": "https://quantumcomputingreport.com/eigenq-enters-nasdaq-as-eigq-backed-by-22-2m-secured-debt-facing-pre-revenue-commercialization-hurdles/",
    "date": "2026-12-31T12:35:26+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "A genetically encoded quantum voltage sensor based on a fluorescent-protein spin qubit",
+   "summary": "The transmembrane potential is a primary state variable of living cells, yet no established technique measures it on an absolute scale at a defined molecular position without perturbing the cell. Optical indicators report voltage as a brightness, which also…",
+   "url": "http://arxiv.org/abs/2612.50374v1",
+   "date": "2026-12-31T12:31:44Z"
   },
   {
    "source": "qcr",
@@ -74,6 +210,22 @@
    "date": "2026-12-31T09:36:35+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "The phase operator",
+   "summary": "There exists geometric phase and dynamical phase during the evolution of wavefunction in quantum systems. We show in this manuscript that both of them are the representation of the phase operator under certain eigen-basis. The phase operator is just the time…",
+   "url": "http://arxiv.org/abs/2612.50013v1",
+   "date": "2026-12-31T07:52:37Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Photonic Quantum Computing: Architectures, Error Correction and Applications",
+   "summary": "Photons interact weakly with their environment, making them attractive carriers of quantum information. This chapter begins by explaining how quantum information is encoded in optical modes and manipulated using optical elements. The weak interactions of…",
+   "url": "http://arxiv.org/abs/2612.49591v1",
+   "date": "2026-12-31T02:18:43Z"
+  },
+  {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
    "title": "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures",
@@ -98,6 +250,14 @@
    "date": "2026-12-30T13:14:38+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Fault-Tolerant Resource Estimates for the Complete Orbital Spaces of Cytochrome P450 and FeMoco",
+   "summary": "Fault-tolerant quantum resource estimates for molecules are almost always reported for small active-space models. However, the dynamic correlation outside them matters for chemistry, and a scheme that recovers it is worth using only if it costs less than…",
+   "url": "http://arxiv.org/abs/2612.48234v1",
+   "date": "2026-12-30T11:09:06Z"
+  },
+  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "European Commission Awards €25 Million Contract to Test Quantum Key Distribution in Space",
@@ -112,6 +272,14 @@
    "summary": "Insider Brief UC San Diego received $6 million to establish the Quantum California Innovation Center as part of California’s $30 million statewide investment in quantum science and technology. Based at UC San Diego’s Qualcomm Institute, the center will expand…",
    "url": "https://thequantuminsider.com/2026/12/30/uc-san-diego-to-lead-6-million-statewide-quantum-computing-initiative/",
    "date": "2026-12-30T09:30:12+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Practical Lindbladian simulation via interpolated collision models",
+   "summary": "Markovian open quantum dynamics govern processes across quantum optics, condensed-matter physics, chemistry, and biology, from radiative decay and spin transport to energy transfer in photosynthetic complexes. Accurate simulation of these dynamics remains a…",
+   "url": "http://arxiv.org/abs/2612.47783v1",
+   "date": "2026-12-30T05:19:37Z"
   },
   {
    "source": "qcr",
@@ -130,12 +298,28 @@
    "date": "2026-12-29T21:33:34+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "A Brief Full of BLUs: Quantum Computing-Enhanced Parameterization of Ensemble Kohn-Sham Density Functional Approximations for Molecular Excited States",
+   "summary": "We present a hybrid quantum-classical workflow for computing molecular ground- and excited-state energies within ensemble Kohn-Sham density functional theory (DFT). We use data obtained from simulations of variational quantum deflation (VQD) to parameterize…",
+   "url": "http://arxiv.org/abs/2612.47232v1",
+   "date": "2026-12-29T19:00:08Z"
+  },
+  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "Quantum computer errors are down to five in a million. Will they ever reach zero?",
    "summary": "Insider brief In October, Quantinuum reported about five errors per million on its Helios quantum computer. For the long calculations companies are planning, that’s still far too many. Some errors come from outside the machine: cosmic rays hit one set of test…",
    "url": "https://thequantuminsider.com/2026/12/29/quantum-computer-errors-are-down-to-five-in-a-million-will-they-ever-reach-zero/",
    "date": "2026-12-29T17:44:02+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Voltage Tunable Resonant Transport across MoTe2/WSe2 Heterostructure at Room Temperature",
+   "summary": "In this work, we investigate resonant tunneling in a TMDC-heterostructure integrating molecular beam epitaxy (MBE) grown trilayer MoTe2 with chemical vapor deposition (CVD) grown multilayer WSe2. Electrical characterization reveals pronounced a significant…",
+   "url": "http://arxiv.org/abs/2612.46566v1",
+   "date": "2026-12-29T13:18:52Z"
   },
   {
    "source": "tqi",
@@ -154,12 +338,68 @@
    "date": "2026-12-29T09:22:55+00:00"
   },
   {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Independent control and programmable assembly of alkali and alkaline-earth-like atoms in optical tweezer arrays",
+   "summary": "Combining atomic species with complementary properties in optical tweezer arrays offers new opportunities for hybrid quantum information processing, quantum simulation, and molecular assembly. Here, we demonstrate independent control and programmable assembly…",
+   "url": "http://arxiv.org/abs/2612.46154v1",
+   "date": "2026-12-29T08:02:03Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Learning Fermion-to-Qubit Mappings with Stochastic Invertible Circuits",
+   "summary": "The choice of fermion-to-qubit mapping can substantially affect the resources required to simulate a fermionic Hamiltonian on a quantum computer. We formulate mapping design as a discrete learning problem in which the encoding is tailored to the Hamiltonian…",
+   "url": "http://arxiv.org/abs/2612.44958v1",
+   "date": "2026-12-28T14:52:23Z"
+  },
+  {
    "source": "tqi",
    "sourceName": "The Quantum Insider",
    "title": "SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments",
    "summary": "Insider Brief SEALSQ plans to allocate $150 million in 2027 to expand its U.S. semiconductor operations and pursue quantum technology investments and acquisitions. The company has earmarked $100 million for U.S. expansion, including semiconductor design,…",
    "url": "https://thequantuminsider.com/2026/12/28/sealsq-earmarks-150-million-for-u-s-expansion-and-quantum-investments/",
    "date": "2026-12-28T09:12:11+00:00"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Radical-pair spin dynamics as an exactly verifiable hardware benchmark for open-system quantum simulation",
+   "summary": "Benchmarks for open-system quantum simulation need a reference that is exact and a score that asks whether a physical prediction came out right. The radical pair of spin chemistry provides both. Two electron spins coupled to spin-1/2 nuclei and recombining…",
+   "url": "http://arxiv.org/abs/2612.43852v1",
+   "date": "2026-12-27T18:12:21Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Adaptive estimation of quantum subspace energies under readout drift",
+   "summary": "Readout drift can compromise quantum subspace energy estimation by affecting both the selection of a trial state and the subsequent measurement of its energy. We develop an adaptive measurement framework that combines calibration budgeting,…",
+   "url": "http://arxiv.org/abs/2612.43670v1",
+   "date": "2026-12-27T15:09:08Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "A Quantum-Accelerated Grassmannian Framework for Data Analysis",
+   "summary": "Grassmannian representations take data analysis beyond Euclidean space: each data object is encoded as a linear subspace, a point on the Grassmannian, and objects are compared through the geometry of this curved space. When the subspaces are built from…",
+   "url": "http://arxiv.org/abs/2612.42182v1",
+   "date": "2026-12-25T14:34:21Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Is Retinal Cryptochrome 4a Absorption Sufficient for Moonless-Night Magnetoreception in Migratory Songbirds?",
+   "summary": "Night-migratory songbirds can detect Earth's magnetic field within minutes of takeoff, even on moonless nights. The leading explanation is a light-driven radical-pair reaction in the retinal protein cryptochrome 4a (CRY4a). Earlier theory bounded the…",
+   "url": "http://arxiv.org/abs/2612.41083v1",
+   "date": "2026-12-24T14:54:21Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "DQI-Inspired Polynomial Filters for Molecular Trial States",
+   "summary": "We construct molecular trial states by weighting basis states with a polynomial of their diagonal energies. At fixed label probabilities, we bound the energy gain obtainable by changing relative signs with Pauli $Z$ gates. For a degree-four diagonal fit in a…",
+   "url": "http://arxiv.org/abs/2612.40258v1",
+   "date": "2026-12-24T03:47:02Z"
   }
  ]
 }
