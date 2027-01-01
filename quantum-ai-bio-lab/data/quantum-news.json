@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:27:14+00:00",
+ "updated": "2027-01-01T02:26:07+00:00",
  "items": [
   {
    "source": "qcr",
@@ -74,12 +74,92 @@
    "date": "2026-12-31T09:36:35+00:00"
   },
   {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "The Schwarzian limit of the hyperbolic quantum rotor",
+   "summary": "The quantum mechanics of a nonrelativistic $n$-component particle on hyperbolic space (the hyperbolic quantum rotor) is shown to admit a Schwarzian description in the large-$n$ limit. The Schwarzian field is related to the Lagrange multiplier field enforcing…",
+   "url": "http://arxiv.org/abs/2612.49697v1",
+   "date": "2026-12-31T03:39:07Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Perfect Quantum Encrypted Cloning: Share Dimension and Clifford Realizations",
+   "summary": "For any positive integer $n$, quantum encrypted cloning maps an unknown quantum state into $2n$ shares arranged in $n$ copy-key pairs. The $n$ key subsystems form a single-use decryption key that allows recovery of the state from any one encrypted copy. A…",
+   "url": "http://arxiv.org/abs/2612.49666v1",
+   "date": "2026-12-31T03:16:46Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Separability probability of two-qubit states with a fixed spectrum",
+   "summary": "We determine the probability $P_{\\mathrm{sep}}(Λ)$ that a two-qubit state with prescribed spectrum $Λ$ is separable when its eigenbasis is drawn from the Haar measure. For every spectrum, $P_{\\mathrm{sep}}$ is an explicit elementary function of the…",
+   "url": "http://arxiv.org/abs/2612.49649v1",
+   "date": "2026-12-31T03:01:01Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Coupled Tensor Networks for Dynamical Phase Transitions",
+   "summary": "In stochastic many-body dynamics, ensembles of rare trajectories undergo dynamical phase transitions, from active-inactive coexistence in glass formers to criticality in particle transport. Their long-time statistics are encoded in the leading eigenstates of…",
+   "url": "http://arxiv.org/abs/2612.49611v1",
+   "date": "2026-12-31T02:29:53Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "ultrafastQ: an open-source library for strong-field and attosecond quantum optics",
+   "summary": "Strong-field and attosecond physics are entering a regime in which the quantum statistics of light can influence the nonlinear response of matter as profoundly as its mean intensity. Here we introduce \\uq{}, an open-source Python library that bridges quantum…",
+   "url": "http://arxiv.org/abs/2612.49608v1",
+   "date": "2026-12-31T02:28:18Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Certifying a Frozen Dynamic Quantum Circuit with Deferred Corrections in Lean",
+   "summary": "Measurement-based uncomputation reduces the cost of fault-tolerant arithmetic circuits: an ancilla is erased by a mid-circuit measurement, and the sign that the measurement may leave on the state is corrected afterwards. Automated search now finds compact…",
+   "url": "http://arxiv.org/abs/2612.49592v1",
+   "date": "2026-12-31T02:18:53Z"
+  },
+  {
+   "source": "arxiv-bio",
+   "sourceName": "arXiv · 양자 바이오",
+   "title": "Photonic Quantum Computing: Architectures, Error Correction and Applications",
+   "summary": "Photons interact weakly with their environment, making them attractive carriers of quantum information. This chapter begins by explaining how quantum information is encoded in optical modes and manipulated using optical elements. The weak interactions of…",
+   "url": "http://arxiv.org/abs/2612.49591v1",
+   "date": "2026-12-31T02:18:43Z"
+  },
+  {
    "source": "qcr",
    "sourceName": "Quantum Computing Report",
    "title": "U.S. Government Issues Accelerated PQC Migration Timelines and Specific Algorithm Warnings Following Frontier SI Lab Disclosures",
    "summary": "A coalition of U.S. federal agencies and the National Institute of Standards and Technology (NIST) have released detailed implementation guidance and newly accelerated deprecation timelines for traditional public-key cryptography. Source",
    "url": "https://quantumcomputingreport.com/u-s-government-issues-accelerated-pqc-migration-timelines-and-specific-algorithm-warnings-following-frontier-si-lab-disclosures/",
    "date": "2026-12-31T01:12:07+00:00"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "QU-MERGE: A Unitary Parallel Quantum State Preparation Algorithm",
+   "summary": "Preparing an amplitude-encoded quantum state is a costly input step for many quantum algorithms. Optimisation-based methods can find shallow preparation circuits for small states, but often stall on large datasets. This motivates splitting the data into…",
+   "url": "http://arxiv.org/abs/2612.49524v1",
+   "date": "2026-12-31T00:51:56Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "A convergence theorem for quantum feedback networks",
+   "summary": "This paper shows that strong convergence of a sequence of cocycles, e.g. the solutions of a sequence of quantum stochastic differential equations, can be lifted to strong convergence of the network dynamics, uniformly on compact time intervals. In particular…",
+   "url": "http://arxiv.org/abs/2612.49507v1",
+   "date": "2026-12-31T00:20:54Z"
+  },
+  {
+   "source": "arxiv",
+   "sourceName": "arXiv · quant-ph",
+   "title": "Reducing master-clock phase-noise infidelity in quantum processors with a room-temperature sapphire oscillator",
+   "summary": "The phase noise of the master clock, which sets the time base for all control signals, directly induces qubit dephasing and degrades gate fidelity in quantum processors. In this paper, we use the filter-function formalism to quantify master-clock-induced…",
+   "url": "http://arxiv.org/abs/2612.49501v1",
+   "date": "2026-12-31T00:06:52Z"
   },
   {
    "source": "qcr",
@@ -92,122 +172,42 @@
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Azimuthal Hanbury Brown--Twiss effect",
-   "summary": "We provide a comprehensive description of the founding effect of quantum optics---the Hanbury Brown--Twiss (HBT) effect of photon bunching from thermal light---in terms of a coalition of statistical confounders, as opposed to the textbook picture of bosonic…",
-   "url": "http://arxiv.org/abs/2612.49158v1",
-   "date": "2026-12-30T18:59:53Z"
+   "title": "Thin-film x-ray nanostructures with multiple resonant layers in resonant beam coupling geometry",
+   "summary": "The recently demonstrated resonant beam coupling to thin-film nanostructures with embedded layers of Mössbauer nuclei combines grazing-incidence illumination with x-ray waveguide light propagation. We develop a general theoretical formalism to model resonant…",
+   "url": "http://arxiv.org/abs/2612.49491v1",
+   "date": "2026-12-30T23:40:30Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "The Full Diagonal Clifford Hierarchy for Any Prime-Dimensional Qudit from Cyclotomic Quantum Double Codes",
-   "summary": "We realize the full diagonal Clifford hierarchy of a single logical qudit of arbitrary prime dimension $p$ using a family of two-dimensional quantum double codes. Our construction is based on a cyclotomic family of finite $p$-groups $G_{p,r}$, indexed by an…",
-   "url": "http://arxiv.org/abs/2612.49147v1",
-   "date": "2026-12-30T18:57:58Z"
+   "title": "Multi-mode QED for x-ray waveguides with multiple layers of Mössbauer nuclei",
+   "summary": "A waveguide quantum electrodynamics (QED) framework for x-ray waveguides containing multiple layers of Mössbauer nuclei interacting with several guided modes is developed. While previous theoretical descriptions were restricted to a single resonant layer, our…",
+   "url": "http://arxiv.org/abs/2612.49476v1",
+   "date": "2026-12-30T23:18:38Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Agentic exploration of topological quantum matter",
-   "summary": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in…",
-   "url": "http://arxiv.org/abs/2612.49146v1",
-   "date": "2026-12-30T18:57:32Z"
+   "title": "Fast Algorithms for Approximating Quantum Partition Functions",
+   "summary": "We establish a fast algorithm for approximating partition functions of quantum spin systems at high temperature. In particular, we obtain a fully polynomial randomised approximation scheme whose runtime after linear-time preprocessing is quadratic in both the…",
+   "url": "http://arxiv.org/abs/2612.49441v1",
+   "date": "2026-12-30T22:47:59Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Spacetime states, temporal entanglement and the Unruh effect",
-   "summary": "We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact…",
-   "url": "http://arxiv.org/abs/2612.49144v1",
-   "date": "2026-12-30T18:57:16Z"
+   "title": "Reference-Specific Quantum Flow States in a Dual-Space Variational Framework",
+   "summary": "The accurate description of strongly correlated many-body systems remains a major challenge for classical and quantum computing. We introduce the dual-space quantum flow (DS-QFlow) formalism, which combines the dimensionality reduction capabilities of quantum…",
+   "url": "http://arxiv.org/abs/2612.49435v1",
+   "date": "2026-12-30T22:41:17Z"
   },
   {
    "source": "arxiv",
    "sourceName": "arXiv · quant-ph",
-   "title": "Against PVM-fundamentalism: On the philosophy of generalized measurements",
-   "summary": "This article examines the claim that POVMs are reducible to projective measurements (PVMs). The classic textbook presentation of quantum mechanics poses two forms of state update: continuous unitary evolution and discontinuous projection conditional on a…",
-   "url": "http://arxiv.org/abs/2612.49137v1",
-   "date": "2026-12-30T18:56:37Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "When Do Topological $\\mathbb Z_N$ CSS Codes Decompose into Toric Codes?",
-   "summary": "Under what conditions can a finite-depth local unitary (FDLU) circuit convert a translation-invariant topological Calderbank-Shor-Steane (CSS) code on cyclic $\\mathbb Z_N$ qudits into decoupled toric codes? We prove that whenever a stable decomposition…",
-   "url": "http://arxiv.org/abs/2612.49127v1",
-   "date": "2026-12-30T18:53:43Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Accelerating Neural Quantum States learning with Hamiltonian geometry",
-   "summary": "Neural Quantum States have achieved state-of-the-art accuracy in solving quantum many-body problems. To accelerate calculations, optimization algorithms are undergoing renewed scrutiny. In this work, we design a novel geometry capturing the global shape of…",
-   "url": "http://arxiv.org/abs/2612.49122v1",
-   "date": "2026-12-30T18:52:19Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "On the Problem of Three-Qubit Unitary Synthesis with CNOT Gates",
-   "summary": "Exact synthesis of an arbitrary three-qubit unitary using CNOT and single-qubit gates requires 14 CNOTs in the worst case---a sharp bound recently proved for two fixed patterns---whereas constructive methods still require at least 17. Here we lower the…",
-   "url": "http://arxiv.org/abs/2612.49110v1",
-   "date": "2026-12-30T18:49:58Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Quantum limit on fringe narrowing in interferometry with photon-number-resolving detection",
-   "summary": "Photon-number-resolving, parity and on-off detection can make interference fringes much narrower than the classical fringe. This is called super-resolution. We ask how narrow a fringe can be and what the narrowing is good for. The width of any detection…",
-   "url": "http://arxiv.org/abs/2612.49108v1",
-   "date": "2026-12-30T18:49:48Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "The Steep Approach to Haar: Resource flows of typical superpositions",
-   "summary": "We develop a general framework that describes how quantum resources grow when random states are superposed. We apply this framework to typical superpositions of three classes of states: product, stabilizer, and fermionic Gaussian states. From a few…",
-   "url": "http://arxiv.org/abs/2612.49096v1",
-   "date": "2026-12-30T18:44:56Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Efficient design of quantum repeater protocols under realistic noise",
-   "summary": "Quantum repeater chains form the backbone of quantum networks, motivating the study of their performance in realistic settings. Such studies typically resort to simplified error models or to computationally expensive simulations. This makes it challenging to…",
-   "url": "http://arxiv.org/abs/2612.49084v1",
-   "date": "2026-12-30T18:41:38Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Optimal quantum dissipative linear ordinary differential equation solver",
-   "summary": "Simulating dissipative linear ordinary differential equations is an important application of quantum computing across classical and quantum dynamical systems. Given block-encodings of a Hamiltonian and a factor of a positive-semidefinite dissipation operator,…",
-   "url": "http://arxiv.org/abs/2612.49078v1",
-   "date": "2026-12-30T18:40:38Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Optimal sequential unitary inversion",
-   "summary": "How many applications of a black-box unitary does one need to reverse it exactly? This has been a fundamental question in the theory of higher-order quantum transformations, and while the quadratic scaling with dimension was known, the exact minimum remained…",
-   "url": "http://arxiv.org/abs/2612.49065v1",
-   "date": "2026-12-30T18:37:12Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "Lieb-Schultz-Mattis-Oshikawa-Hastings anomalies in quasicrystalline quantum magnets",
-   "summary": "The presence of a projective symmetry charge in a unit cell obstructs the realization of a featureless ground state in crystalline systems due to the presence of a Lieb-Schultz-Mattis-Oshikawa-Hastings anomaly. What replaces the projective charge per unit…",
-   "url": "http://arxiv.org/abs/2612.49059v1",
-   "date": "2026-12-30T18:34:39Z"
-  },
-  {
-   "source": "arxiv",
-   "sourceName": "arXiv · quant-ph",
-   "title": "When error detection beats error mitigation in Hamiltonian simulation",
-   "summary": "Simulating quantum dynamics on near-term and early fault-tolerant processors requires suppressing gate noise without the heavy qubit cost of full error correction. Two common approaches are quantum error detection (QED), which adds check gates and discards…",
-   "url": "http://arxiv.org/abs/2612.49029v1",
-   "date": "2026-12-30T18:19:56Z"
+   "title": "Power law of SU(2) symmetry restoration set by the initial state",
+   "summary": "Random circuits that conserve total spin restore a broken SU(2) symmetry locally as a power of time. We show that the initial state sets the exponent. Qubits start in clusters in the same entangled state; $l$ is the smallest number of qubits of a cluster…",
+   "url": "http://arxiv.org/abs/2612.49408v1",
+   "date": "2026-12-30T22:10:04Z"
   },
   {
    "source": "tqi",
@@ -392,14 +392,6 @@
    "summary": "As an application of quantum computing to exotic hadrons, $N Ω$ dibaryons are investigated by using phenomenological potentials describing the $N$ and $Ω$ interaction. This work is not intended to show a supremacy of quantum computers over the classical ones,…",
    "url": "http://arxiv.org/abs/2612.38289v1",
    "date": "2026-12-23T04:20:24Z"
-  },
-  {
-   "source": "arxiv-bio",
-   "sourceName": "arXiv · 양자 바이오",
-   "title": "Pricing the arrow of time in thermal processes",
-   "summary": "Even when a process preserves the Gibbs state, two successive configurations can occur more often in one order than in the other, and this preference gives the process an arrow of time. Here we determine what a battery must supply to create this arrow through…",
-   "url": "http://arxiv.org/abs/2612.37826v1",
-   "date": "2026-12-22T19:09:53Z"
   }
  ]
 }
